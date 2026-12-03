@@ -1,0 +1,491 @@
+#!/usr/bin/env python3
+"""Fanta NBA nightly: migliori e peggiori prestazioni della notte, valutate a 8 categorie.
+
+Fonte dati: API pubbliche (non documentate) di ESPN, solo libreria standard Python.
+
+Uso:
+  python fanta_nightly.py run                 # notte appena passata (data USA/Eastern di ieri)
+  python fanta_nightly.py run --date 2026-12-02
+  python fanta_nightly.py backfill --from 2026-10-20 --to 2026-12-02   # popola lo storico stagionale
+
+Variabili d'ambiente opzionali (lega ESPN privata):
+  ESPN_LEAGUE_ID, ESPN_S2, ESPN_SWID   -> legge i roster: segna i tuoi giocatori e i free agent
+  ESPN_TEAM_ID                         -> forza l'id della tua squadra (altrimenti dedotto da SWID)
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import math
+import os
+import statistics
+import sys
+import time
+import unicodedata
+import urllib.error
+import urllib.request
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parent
+DATA_DIR = ROOT / "data"
+OUT_DIR = ROOT / "docs"
+SEASON_LOG = DATA_DIR / "season_log.csv"
+BASELINES_FILE = DATA_DIR / "baselines.json"
+CONFIG_FILE = ROOT / "config.json"
+
+ESPN_SCOREBOARD = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={d}"
+ESPN_SUMMARY = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event={gid}"
+ESPN_FANTASY = ("https://lm-api-reads.fantasy.espn.com/apis/v3/games/fba/seasons/{season}"
+                "/segments/0/leagues/{league}?view=mRoster&view=mTeam")
+
+ET = ZoneInfo("America/New_York")
+USER_AGENT = "fanta-nba-nightly/1.0"
+
+# Categorie della lega: 8-cat (niente palle perse).
+COUNTING = ["pts", "reb", "ast", "stl", "blk", "tpm"]
+PCT = {"fg": ("fgm", "fga"), "ft": ("ftm", "fta")}
+CATEGORIES = COUNTING + list(PCT)
+CAT_LABELS = {"pts": "PTS", "reb": "REB", "ast": "AST", "stl": "STL", "blk": "BLK",
+              "tpm": "3PM", "fg": "FG%", "ft": "FT%"}
+
+LOG_FIELDS = ["date", "game_id", "player_id", "name", "short", "team", "opp", "min",
+              "pts", "reb", "ast", "stl", "blk", "tpm", "tpa", "fgm", "fga", "ftm", "fta", "to"]
+INT_FIELDS = LOG_FIELDS[7:]
+
+# Baseline di riserva (media e dev. std delle singole partite dei ~150 giocatori più utili,
+# misurate sulla stagione 2026-27 fino al 2 dicembre). Si usano solo se lo storico è troppo corto.
+DEFAULT_BASELINES = {
+    "source": "default",
+    "players": 0,
+    "pool_size": 150,
+    "mean": {"pts": 16.29, "reb": 5.58, "ast": 3.84, "stl": 1.08, "blk": 0.66, "tpm": 1.76,
+             "fg": 0.0, "ft": 0.0},
+    "sd": {"pts": 8.60, "reb": 3.53, "ast": 2.86, "stl": 1.13, "blk": 0.96, "tpm": 1.66,
+           "fg": 1.76, "ft": 0.83},
+    "pct": {"fg": 0.473, "ft": 0.801},
+}
+
+
+# ---------------------------------------------------------------- utilità
+
+def http_json(url: str, cookies: dict | None = None, retries: int = 3) -> dict:
+    headers = {"User-Agent": USER_AGENT, "Accept": "application/json"}
+    if cookies:
+        headers["Cookie"] = "; ".join(f"{k}={v}" for k, v in cookies.items())
+    last_err: Exception | None = None
+    for attempt in range(retries):
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.load(resp)
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as err:
+            last_err = err
+            time.sleep(2 * (attempt + 1))
+    raise RuntimeError(f"Richiesta fallita: {url}: {last_err}")
+
+
+def norm_name(name: str) -> str:
+    s = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
+    for suffix in (" jr.", " jr", " sr.", " iii", " ii", " iv"):
+        if s.endswith(suffix):
+            s = s[: -len(suffix)]
+    return "".join(ch for ch in s if ch.isalnum())
+
+
+def to_int(value: str) -> int:
+    try:
+        return int(str(value).replace("+", ""))
+    except ValueError:
+        return 0
+
+
+def split_made(value: str) -> tuple[int, int]:
+    made, _, att = str(value).partition("-")
+    return to_int(made), to_int(att)
+
+
+def last_night_et() -> date:
+    return (datetime.now(ET) - timedelta(days=1)).date()
+
+
+def load_config() -> dict:
+    if CONFIG_FILE.exists():
+        return json.loads(CONFIG_FILE.read_text(encoding="utf-8"))
+    return {}
+
+
+# ---------------------------------------------------------------- dati ESPN
+
+def fetch_games(night: date) -> list[dict]:
+    data = http_json(ESPN_SCOREBOARD.format(d=night.strftime("%Y%m%d")))
+    games = []
+    for ev in data.get("events", []):
+        comp = ev["competitions"][0]
+        teams = {c["homeAway"]: c for c in comp["competitors"]}
+        games.append({
+            "id": ev["id"],
+            "away": teams["away"]["team"]["abbreviation"],
+            "home": teams["home"]["team"]["abbreviation"],
+            "away_score": to_int(teams["away"].get("score", 0)),
+            "home_score": to_int(teams["home"].get("score", 0)),
+            "final": ev["status"]["type"].get("completed", False),
+            "status": ev["status"]["type"].get("shortDetail", ""),
+        })
+    return games
+
+
+def fetch_box(game: dict, night: date) -> list[dict]:
+    data = http_json(ESPN_SUMMARY.format(gid=game["id"]))
+    rows = []
+    teams = [p["team"]["abbreviation"] for p in data["boxscore"]["players"]]
+    for side in data["boxscore"]["players"]:
+        team = side["team"]["abbreviation"]
+        opp = next((t for t in teams if t != team), "")
+        stat_block = side["statistics"][0]
+        keys = stat_block["keys"]
+        for a in stat_block["athletes"]:
+            if a.get("didNotPlay") or not a.get("stats"):
+                continue
+            s = dict(zip(keys, a["stats"]))
+            minutes = to_int(s.get("minutes", 0))
+            if minutes <= 0:
+                continue
+            fgm, fga = split_made(s.get("fieldGoalsMade-fieldGoalsAttempted", "0-0"))
+            tpm, tpa = split_made(s.get("threePointFieldGoalsMade-threePointFieldGoalsAttempted", "0-0"))
+            ftm, fta = split_made(s.get("freeThrowsMade-freeThrowsAttempted", "0-0"))
+            ath = a["athlete"]
+            rows.append({
+                "date": night.isoformat(), "game_id": game["id"], "player_id": ath["id"],
+                "name": ath["displayName"], "short": ath.get("shortName", ath["displayName"]),
+                "team": team, "opp": opp, "min": minutes,
+                "pts": to_int(s.get("points")), "reb": to_int(s.get("rebounds")),
+                "ast": to_int(s.get("assists")), "stl": to_int(s.get("steals")),
+                "blk": to_int(s.get("blocks")), "tpm": tpm, "tpa": tpa,
+                "fgm": fgm, "fga": fga, "ftm": ftm, "fta": fta,
+                "to": to_int(s.get("turnovers")),
+            })
+    return rows
+
+
+def fetch_league(season: int) -> dict | None:
+    """Roster della lega ESPN privata. Ritorna None se mancano le credenziali."""
+    league = os.environ.get("ESPN_LEAGUE_ID")
+    s2 = os.environ.get("ESPN_S2")
+    swid = os.environ.get("ESPN_SWID")
+    if not (league and s2 and swid):
+        return None
+    data = http_json(ESPN_FANTASY.format(season=season, league=league),
+                     cookies={"espn_s2": s2, "SWID": swid})
+    teams = data.get("teams", [])
+    forced_team = os.environ.get("ESPN_TEAM_ID")
+    swid_norm = swid.strip().upper()
+    if forced_team:
+        my_team_id = int(forced_team)
+    else:
+        my_team_id = next((t["id"] for t in teams
+                           if swid_norm in [o.upper() for o in t.get("owners", [])]), None)
+    rostered: dict[str, str] = {}
+    mine: set[str] = set()
+    team_names = {}
+    for team in teams:
+        tname = team.get("name") or f"{team.get('location', '')} {team.get('nickname', '')}".strip()
+        team_names[team["id"]] = tname
+        for entry in team.get("roster", {}).get("entries", []):
+            pid = str(entry["playerPoolEntry"]["player"]["id"])
+            rostered[pid] = tname
+            if team["id"] == my_team_id:
+                mine.add(pid)
+    return {"rostered": rostered, "mine": mine,
+            "my_team": team_names.get(my_team_id) if my_team_id is not None else None}
+
+
+# ---------------------------------------------------------------- storico stagionale
+
+def read_log() -> list[dict]:
+    if not SEASON_LOG.exists():
+        return []
+    with SEASON_LOG.open(newline="", encoding="utf-8") as fh:
+        rows = list(csv.DictReader(fh))
+    for r in rows:
+        for f in INT_FIELDS:
+            r[f] = to_int(r[f])
+    return rows
+
+
+def write_log(rows: list[dict]) -> None:
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
+    rows = sorted(rows, key=lambda r: (r["date"], r["game_id"], r["team"], -r["min"]))
+    with SEASON_LOG.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=LOG_FIELDS)
+        w.writeheader()
+        w.writerows(rows)
+
+
+def merge_log(existing: list[dict], new_rows: list[dict]) -> list[dict]:
+    by_key = {(r["game_id"], r["player_id"]): r for r in existing}
+    for r in new_rows:
+        by_key[(r["game_id"], r["player_id"])] = r
+    return list(by_key.values())
+
+
+# ---------------------------------------------------------------- valutazione
+
+def z_scores(line: dict, b: dict) -> dict:
+    z = {}
+    for cat in COUNTING:
+        z[cat] = (line[cat] - b["mean"][cat]) / b["sd"][cat]
+    for cat, (made, att) in PCT.items():
+        impact = line[made] - b["pct"][cat] * line[att]
+        z[cat] = (impact - b["mean"][cat]) / b["sd"][cat]
+    return z
+
+
+def compute_baselines(log: list[dict], pool_size: int = 150, min_games: int = 5) -> dict:
+    """Baseline per valutare una singola partita, stile Basketball Monster.
+
+    1. Si sceglie il pool dei ~150 giocatori più utili in stagione (prima per minuti,
+       poi iterando sul valore 8-cat delle loro medie).
+    2. Media e dev. std si calcolano sulle *singole partite* di quel pool, così ogni
+       categoria pesa allo stesso modo in una notte (5 rubate non valgono il doppio di 45 punti).
+    """
+    games_by_player: dict[str, list[dict]] = {}
+    for r in log:
+        games_by_player.setdefault(r["player_id"], []).append(r)
+    avgs = {}
+    for pid, games in games_by_player.items():
+        if len(games) >= min_games:
+            avgs[pid] = {f: sum(g[f] for g in games) / len(games) for f in INT_FIELDS}
+    if len(avgs) < pool_size:
+        return dict(DEFAULT_BASELINES)
+
+    def stats_for(lines: list[dict]) -> dict:
+        b = {"mean": {}, "sd": {}, "pct": {}}
+        for cat in COUNTING:
+            vals = [p[cat] for p in lines]
+            b["mean"][cat] = statistics.fmean(vals)
+            b["sd"][cat] = statistics.pstdev(vals) or 1.0
+        for cat, (made, att) in PCT.items():
+            pct = sum(p[made] for p in lines) / max(sum(p[att] for p in lines), 1e-9)
+            impacts = [p[made] - pct * p[att] for p in lines]
+            b["pct"][cat] = pct
+            b["mean"][cat] = statistics.fmean(impacts)
+            b["sd"][cat] = statistics.pstdev(impacts) or 1.0
+        return b
+
+    ids = sorted(avgs, key=lambda i: avgs[i]["min"], reverse=True)[:pool_size]
+    b = stats_for([avgs[i] for i in ids])
+    for _ in range(3):
+        ids = sorted(avgs, key=lambda i: sum(z_scores(avgs[i], b).values()), reverse=True)[:pool_size]
+        b = stats_for([avgs[i] for i in ids])
+    b = stats_for([g for i in ids for g in games_by_player[i]])
+    return {"source": "season", "players": len(avgs), "pool_size": pool_size,
+            "pool_games": sum(len(games_by_player[i]) for i in ids),
+            "mean": {k: round(v, 4) for k, v in b["mean"].items()},
+            "sd": {k: round(v, 4) for k, v in b["sd"].items()},
+            "pct": {k: round(v, 4) for k, v in b["pct"].items()}}
+
+
+def stat_line(r: dict) -> str:
+    extras = []
+    if r["stl"]:
+        extras.append(f"{r['stl']}stl")
+    if r["blk"]:
+        extras.append(f"{r['blk']}blk")
+    if r["tpm"]:
+        extras.append(f"{r['tpm']}×3")
+    core = f"{r['pts']}/{r['reb']}/{r['ast']}"
+    shots = f"{r['fgm']}-{r['fga']} FG, {r['ftm']}-{r['fta']} FT"
+    return " ".join([core, *extras]) + f" · {shots}"
+
+
+def compact_line(r: dict) -> str:
+    extras = "".join(f" {r[k]}{s}" for k, s in (("stl", "s"), ("blk", "b"), ("tpm", "t")) if r[k])
+    return f"{r['pts']}/{r['reb']}/{r['ast']}{extras} {r['fgm']}-{r['fga']}"
+
+
+def evaluate(rows: list[dict], b: dict, league: dict | None, my_names: set[str],
+             my_ids: set[str]) -> list[dict]:
+    out = []
+    for r in rows:
+        z = z_scores(r, b)
+        pid = str(r["player_id"])
+        mine = (pid in my_ids or norm_name(r["name"]) in my_names
+                or bool(league and pid in league["mine"]))
+        out.append({
+            **{k: r[k] for k in ("player_id", "name", "short", "team", "opp", "min", "pts", "reb",
+                                 "ast", "stl", "blk", "tpm", "tpa", "fgm", "fga", "ftm", "fta", "to")},
+            "value": round(sum(z.values()) / len(z), 2),  # media degli z (scala tipo BBM)
+            "z": {k: round(v, 2) for k, v in z.items()},
+            "line": stat_line(r),
+            "compact": compact_line(r),
+            "mine": mine,
+            "fa": (pid not in league["rostered"]) if league else None,
+            "owner": league["rostered"].get(pid) if league else None,
+        })
+    out.sort(key=lambda p: p["value"], reverse=True)
+    for i, p in enumerate(out, 1):
+        p["rank"] = i
+    return out
+
+
+def team_totals(players: list[dict]) -> dict:
+    t = {k: sum(p[k] for p in players) for k in ("pts", "reb", "ast", "stl", "blk", "tpm",
+                                                   "fgm", "fga", "ftm", "fta", "to")}
+    t["fg_pct"] = round(t["fgm"] / t["fga"], 3) if t["fga"] else None
+    t["ft_pct"] = round(t["ftm"] / t["fta"], 3) if t["fta"] else None
+    t["value"] = round(sum(p["value"] for p in players), 2)
+    return t
+
+
+def widget_row(p: dict, idx: int) -> str:
+    tag = "★" if p["mine"] else ("+" if p["fa"] else " ")
+    return f"{idx:>2} {tag} {p['short']} {p['team']}  {p['compact']}  {p['value']:+.2f}"
+
+
+# ---------------------------------------------------------------- comandi
+
+def collect_night(night: date, verbose: bool = True) -> tuple[list[dict], list[dict]]:
+    games = fetch_games(night)
+    rows: list[dict] = []
+    for g in games:
+        if not g["final"]:
+            continue
+        rows.extend(fetch_box(g, night))
+        time.sleep(0.3)
+    if verbose:
+        done = sum(g["final"] for g in games)
+        print(f"{night}: {done}/{len(games)} partite finite, {len(rows)} prestazioni")
+    return games, rows
+
+
+def cmd_run(args: argparse.Namespace) -> int:
+    cfg = load_config()
+    night = date.fromisoformat(args.date) if args.date else last_night_et()
+    games, rows = collect_night(night)
+
+    log = merge_log(read_log(), rows)
+    write_log(log)
+    baselines = compute_baselines(log, pool_size=cfg.get("pool_size", 150))
+    BASELINES_FILE.write_text(json.dumps(baselines, indent=2), encoding="utf-8")
+
+    season = night.year + 1 if night.month >= 8 else night.year
+    league = None
+    try:
+        league = fetch_league(season)
+    except RuntimeError as err:
+        print(f"Attenzione: roster ESPN non disponibili ({err})", file=sys.stderr)
+
+    my_names = {norm_name(n) for n in cfg.get("my_players", [])}
+    my_ids = {str(i) for i in cfg.get("my_player_ids", [])}
+    players = evaluate(rows, baselines, league, my_names, my_ids)
+
+    top_n = cfg.get("top_n", 15)
+    min_minutes_flop = cfg.get("flop_min_minutes", 20)
+    if league:
+        flop_pool = [p for p in players if not p["fa"]]
+    else:
+        flop_pool = [p for p in players if p["min"] >= min_minutes_flop]
+    flops = sorted((p for p in flop_pool if p["value"] < 0),
+                   key=lambda p: p["value"])[: cfg.get("flop_n", 5)]
+    mine = [p for p in players if p["mine"]]
+    free_agents = [p for p in players if p["fa"]][: cfg.get("fa_n", 5)] if league else []
+
+    finals = [g for g in games if g["final"]]
+    widget_lines = [widget_row(p, i) for i, p in enumerate(players[: cfg.get("widget_rows", 8)], 1)]
+    if flops:
+        f = flops[0]
+        widget_lines.append(f"Flop: {f['short']} {f['team']}  {f['compact']}  {f['value']:+.2f}")
+    if mine:
+        widget_lines.append(f"La mia squadra: {len(mine)} in campo, valore {team_totals(mine)['value']:+.2f}")
+
+    output = {
+        "night": night.isoformat(),
+        "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "games_final": len(finals),
+        "games_total": len(games),
+        "categories": [CAT_LABELS[c] for c in CATEGORIES],
+        "baseline": {"source": baselines["source"], "players": baselines["players"]},
+        "league_connected": league is not None,
+        "my_team_name": league["my_team"] if league else None,
+        "games": games,
+        "top": players[:top_n],
+        "flops": flops,
+        "my_team": {"players": mine, "totals": team_totals(mine) if mine else None},
+        "free_agents": free_agents,
+        "all": players,
+        "widget": {
+            "title": f"Notte {night.strftime('%d/%m')} · {len(finals)} partite",
+            "lines": widget_lines,
+            "text": "\n".join(widget_lines),
+        },
+    }
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    (OUT_DIR / "nightly.json").write_text(json.dumps(output, ensure_ascii=False, indent=1),
+                                          encoding="utf-8")
+    widget = {
+        "title": output["widget"]["title"],
+        "updated": datetime.now(ZoneInfo("Europe/Rome")).strftime("%H:%M"),
+        "lines": widget_lines,
+        "top": [{"n": p["short"], "t": p["team"], "l": p["compact"], "v": f"{p['value']:+.2f}",
+                 "mine": p["mine"], "fa": bool(p["fa"])} for p in players[: cfg.get("widget_rows", 8)]],
+        "flop": ({"n": flops[0]["short"], "t": flops[0]["team"], "l": flops[0]["compact"],
+                  "v": f"{flops[0]['value']:+.2f}"} if flops else None),
+        "my_value": f"{team_totals(mine)['value']:+.2f}" if mine else None,
+        "my_count": len(mine),
+    }
+    (OUT_DIR / "widget.json").write_text(json.dumps(widget, ensure_ascii=False, indent=1),
+                                         encoding="utf-8")
+    archive = OUT_DIR / "nights"
+    archive.mkdir(exist_ok=True)
+    (archive / f"{night.isoformat()}.json").write_text(
+        json.dumps({k: v for k, v in output.items() if k != "all"}, ensure_ascii=False),
+        encoding="utf-8")
+
+    print(output["widget"]["title"])
+    print(output["widget"]["text"])
+    return 0
+
+
+def cmd_backfill(args: argparse.Namespace) -> int:
+    start, end = date.fromisoformat(args.from_), date.fromisoformat(args.to)
+    log = read_log()
+    known_dates = {r["date"] for r in log}
+    d = start
+    while d <= end:
+        if d.isoformat() in known_dates and not args.force:
+            d += timedelta(days=1)
+            continue
+        try:
+            _, rows = collect_night(d)
+            log = merge_log(log, rows)
+            write_log(log)
+        except RuntimeError as err:
+            print(f"{d}: errore, salto ({err})", file=sys.stderr)
+        d += timedelta(days=1)
+    b = compute_baselines(log)
+    BASELINES_FILE.write_text(json.dumps(b, indent=2), encoding="utf-8")
+    print(f"Storico: {len(log)} prestazioni; baseline da {b['source']} ({b['players']} giocatori)")
+    return 0
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    run = sub.add_parser("run", help="calcola la notte e scrive docs/nightly.json")
+    run.add_argument("--date", help="data della notte (fuso USA/Eastern), YYYY-MM-DD")
+    run.set_defaults(func=cmd_run)
+    bf = sub.add_parser("backfill", help="scarica le notti passate per lo storico stagionale")
+    bf.add_argument("--from", dest="from_", required=True)
+    bf.add_argument("--to", required=True)
+    bf.add_argument("--force", action="store_true", help="riscarica anche le date già presenti")
+    bf.set_defaults(func=cmd_backfill)
+    args = ap.parse_args()
+    return args.func(args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

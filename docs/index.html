@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f1115">
+<title>Fanta NBA · La notte</title>
+<style>
+  :root {
+    --bg: #0f1115; --card: #181b22; --line: #262a33; --text: #e8eaee; --muted: #8b93a1;
+    --pos: #3fb67c; --neg: #e5604f; --accent: #f5a524;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { padding: 18px 16px 8px; }
+  h1 { margin: 0; font-size: 20px; }
+  .sub { color: var(--muted); font-size: 13px; margin-top: 2px; }
+  nav { display: flex; gap: 6px; padding: 8px 16px; overflow-x: auto; position: sticky; top: 0;
+        background: var(--bg); z-index: 2; border-bottom: 1px solid var(--line); }
+  nav button { flex: none; background: var(--card); color: var(--muted); border: 1px solid var(--line);
+               border-radius: 999px; padding: 6px 14px; font: inherit; font-size: 14px; cursor: pointer; }
+  nav button.on { color: var(--bg); background: var(--text); border-color: var(--text); }
+  main { padding: 8px 12px 40px; max-width: 720px; margin: 0 auto; }
+  .row { display: grid; grid-template-columns: 28px 1fr auto; gap: 4px 10px; align-items: center;
+         background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+         padding: 10px 12px; margin: 8px 0; }
+  .rank { color: var(--muted); font-variant-numeric: tabular-nums; text-align: right; }
+  .name { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .name small { color: var(--muted); font-weight: 400; margin-left: 4px; }
+  .tag { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 6px;
+         margin-left: 6px; vertical-align: 1px; }
+  .tag.mine { background: var(--accent); color: #111; }
+  .tag.fa { background: #2b4a7a; color: #cfe0ff; }
+  .val { font-weight: 700; font-variant-numeric: tabular-nums; font-size: 17px; }
+  .val.p { color: var(--pos); } .val.n { color: var(--neg); }
+  .line { grid-column: 2 / 4; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+  .cats { grid-column: 2 / 4; display: grid; grid-template-columns: repeat(8, 1fr); gap: 3px; margin-top: 4px; }
+  .cat { font-size: 10px; text-align: center; border-radius: 4px; padding: 2px 0; color: var(--text); }
+  .cat b { display: block; font-size: 11px; font-variant-numeric: tabular-nums; }
+  .empty { color: var(--muted); text-align: center; padding: 40px 16px; }
+  .totals { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 8px 0 4px; }
+  .tot { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px; text-align: center; }
+  .tot span { display: block; color: var(--muted); font-size: 11px; }
+  .tot b { font-size: 17px; font-variant-numeric: tabular-nums; }
+  .game { display: flex; justify-content: space-between; background: var(--card); border: 1px solid var(--line);
+          border-radius: 10px; padding: 10px 14px; margin: 6px 0; font-variant-numeric: tabular-nums; }
+  .game .w { font-weight: 700; }
+  footer { color: var(--muted); font-size: 12px; text-align: center; padding: 0 16px 24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">La notte NBA</h1>
+  <div class="sub" id="sub">Caricamento…</div>
+</header>
+<nav id="tabs">
+  <button data-tab="top" class="on">Top</button>
+  <button data-tab="mine">La mia squadra</button>
+  <button data-tab="fa">Free agent</button>
+  <button data-tab="flops">Flop</button>
+  <button data-tab="games">Partite</button>
+</nav>
+<main id="main"></main>
+<footer id="foot"></footer>
+
+<script>
+const CATS = [["pts","PTS"],["reb","REB"],["ast","AST"],["stl","STL"],["blk","BLK"],["tpm","3PM"],["fg","FG%"],["ft","FT%"]];
+let data = null, tab = "top";
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const sign = (v, d = 2) => { const s = v.toFixed(d); return /^-0\.0+$/.test(s) ? s.slice(1) : (v > 0 ? "+" : "") + s; };
+
+function catColor(z) {
+  const a = Math.min(Math.abs(z) / 3, 1) * 0.85;
+  return z >= 0 ? `rgba(63,182,124,${a})` : `rgba(229,96,79,${a})`;
+}
+
+function playerRow(p, idx) {
+  const tags = (p.mine ? '<span class="tag mine">MIO</span>' : "") +
+               (p.fa ? '<span class="tag fa">FA</span>' : "");
+  const cats = CATS.map(([k, l]) =>
+    `<div class="cat" style="background:${catColor(p.z[k])}">${l}<b>${sign(p.z[k], 1)}</b></div>`).join("");
+  return `<div class="row">
+    <div class="rank">${idx}</div>
+    <div class="name">${esc(p.name)}<small>${esc(p.team)} vs ${esc(p.opp)} · ${p.min}'</small>${tags}</div>
+    <div class="val ${p.value >= 0 ? "p" : "n"}">${sign(p.value)}</div>
+    <div class="line">${esc(p.line)}</div>
+    <div class="cats">${cats}</div>
+  </div>`;
+}
+
+function list(players, empty, ranked = true) {
+  if (!players.length) return `<div class="empty">${empty}</div>`;
+  return players.map((p, i) => playerRow(p, ranked ? p.rank : i + 1)).join("");
+}
+
+function render() {
+  const m = document.getElementById("main");
+  if (!data) return;
+  if (tab === "top") m.innerHTML = list(data.top, "Nessuna partita finita.");
+  if (tab === "flops") m.innerHTML = list(data.flops, "Nessun flop da segnalare.");
+  if (tab === "fa") m.innerHTML = data.league_connected
+      ? list(data.free_agents, "Nessun free agent rilevante stanotte.")
+      : `<div class="empty">Collega la lega ESPN (vedi README) per vedere i free agent.</div>`;
+  if (tab === "mine") {
+    const t = data.my_team.totals;
+    const totals = t ? `<div class="totals">
+        <div class="tot"><span>PTS</span><b>${t.pts}</b></div><div class="tot"><span>REB</span><b>${t.reb}</b></div>
+        <div class="tot"><span>AST</span><b>${t.ast}</b></div><div class="tot"><span>3PM</span><b>${t.tpm}</b></div>
+        <div class="tot"><span>STL</span><b>${t.stl}</b></div><div class="tot"><span>BLK</span><b>${t.blk}</b></div>
+        <div class="tot"><span>FG%</span><b>${t.fg_pct != null ? (t.fg_pct * 100).toFixed(1) : "–"}</b></div>
+        <div class="tot"><span>FT%</span><b>${t.ft_pct != null ? (t.ft_pct * 100).toFixed(1) : "–"}</b></div>
+      </div>` : "";
+    m.innerHTML = totals + list(data.my_team.players, "Nessun tuo giocatore in campo stanotte.");
+  }
+  if (tab === "games") {
+    m.innerHTML = data.games.map(g => {
+      const aw = g.away_score > g.home_score;
+      return `<div class="game"><span class="${aw ? "w" : ""}">${esc(g.away)} ${g.away_score}</span>
+        <span style="color:var(--muted)">${g.final ? "Finale" : esc(g.status)}</span>
+        <span class="${aw ? "" : "w"}">${g.home_score} ${esc(g.home)}</span></div>`;
+    }).join("") || '<div class="empty">Nessuna partita.</div>';
+  }
+}
+
+document.getElementById("tabs").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  tab = b.dataset.tab;
+  document.querySelectorAll("#tabs button").forEach(x => x.classList.toggle("on", x === b));
+  render();
+});
+
+const night = new URLSearchParams(location.search).get("notte");
+fetch(night ? `nights/${encodeURIComponent(night)}.json` : "nightly.json", {cache: "no-store"})
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(d => {
+    data = d;
+    const n = new Date(d.night + "T12:00:00");
+    document.getElementById("title").textContent =
+      "La notte del " + n.toLocaleDateString("it-IT", {weekday: "long", day: "numeric", month: "long"});
+    document.getElementById("sub").textContent =
+      `${d.games_final}/${d.games_total} partite finite · valore 8-cat (media z-score)` +
+      (d.my_team_name ? ` · ${d.my_team_name}` : "");
+    const upd = new Date(d.generated_at);
+    document.getElementById("foot").textContent =
+      `Aggiornato ${upd.toLocaleString("it-IT")} · baseline ${d.baseline.source === "season" ? "stagionale (" + d.baseline.players + " giocatori)" : "di riserva"} · dati ESPN`;
+    render();
+  })
+  .catch(err => { document.getElementById("sub").textContent = "Dati non disponibili (" + err.message + ")"; });
+</script>
+</body>
+</html>
