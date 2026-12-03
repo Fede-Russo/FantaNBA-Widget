@@ -289,6 +289,24 @@ def compute_baselines(log: list[dict], pool_size: int = 150, min_games: int = 5)
             "pct": {k: round(v, 4) for k, v in b["pct"].items()}}
 
 
+def impact_color(z: float, scale: float = 2.5) -> str:
+    """Colore dell'impatto di una statistica: grigio se neutra, verde/rosso sempre più accesi.
+
+    Con |z| >= scale il colore è pieno (es. 17/17 ai liberi = verde pieno, 1/10 = rosso pieno).
+    """
+    t = max(-1.0, min(1.0, z / scale))
+    neutral = (0xC4, 0xC9, 0xD2)
+    target = (0x2E, 0xE0, 0x7A) if t >= 0 else (0xFF, 0x3B, 0x30)
+    a = abs(t) ** 0.8
+    return "#{:02X}{:02X}{:02X}".format(*(round(n + (g - n) * a) for n, g in zip(neutral, target)))
+
+
+def stat_strings(r: dict) -> dict:
+    return {"pts": str(r["pts"]), "reb": str(r["reb"]), "ast": str(r["ast"]),
+            "stl": str(r["stl"]), "blk": str(r["blk"]), "tpm": str(r["tpm"]),
+            "fg": f"{r['fgm']}/{r['fga']}", "ft": f"{r['ftm']}/{r['fta']}"}
+
+
 def stat_line(r: dict) -> str:
     extras = []
     if r["stl"]:
@@ -308,7 +326,7 @@ def compact_line(r: dict) -> str:
 
 
 def evaluate(rows: list[dict], b: dict, league: dict | None, my_names: set[str],
-             my_ids: set[str]) -> list[dict]:
+             my_ids: set[str], min_minutes: int = 20) -> list[dict]:
     out = []
     for r in rows:
         z = z_scores(r, b)
@@ -320,6 +338,8 @@ def evaluate(rows: list[dict], b: dict, league: dict | None, my_names: set[str],
                                  "ast", "stl", "blk", "tpm", "tpa", "fgm", "fga", "ftm", "fta", "to")},
             "value": round(sum(z.values()) / len(z), 2),  # media degli z (scala tipo BBM)
             "z": {k: round(v, 2) for k, v in z.items()},
+            "c": {k: impact_color(v) for k, v in z.items()},
+            "s": stat_strings(r),
             "line": stat_line(r),
             "compact": compact_line(r),
             "mine": mine,
@@ -327,8 +347,12 @@ def evaluate(rows: list[dict], b: dict, league: dict | None, my_names: set[str],
             "owner": league["rostered"].get(pid) if league else None,
         })
     out.sort(key=lambda p: p["value"], reverse=True)
-    for i, p in enumerate(out, 1):
-        p["rank"] = i
+    rank = 0
+    for p in out:
+        p["qualified"] = p["min"] >= min_minutes
+        if p["qualified"]:
+            rank += 1
+        p["rank"] = rank if p["qualified"] else None
     return out
 
 
@@ -338,6 +362,8 @@ def team_totals(players: list[dict]) -> dict:
     t["fg_pct"] = round(t["fgm"] / t["fga"], 3) if t["fga"] else None
     t["ft_pct"] = round(t["ftm"] / t["fta"], 3) if t["fta"] else None
     t["value"] = round(sum(p["value"] for p in players), 2)
+    t["z"] = {c: round(sum(p["z"][c] for p in players), 2) for c in CATEGORIES}
+    t["c"] = {c: impact_color(v) for c, v in t["z"].items()}
     return t
 
 
@@ -381,21 +407,20 @@ def cmd_run(args: argparse.Namespace) -> int:
 
     my_names = {norm_name(n) for n in cfg.get("my_players", [])}
     my_ids = {str(i) for i in cfg.get("my_player_ids", [])}
-    players = evaluate(rows, baselines, league, my_names, my_ids)
+    min_minutes = cfg.get("min_minutes", cfg.get("flop_min_minutes", 20))
+    players = evaluate(rows, baselines, league, my_names, my_ids, min_minutes)
 
+    # Top, flop e free agent: solo chi ha giocato almeno `min_minutes` minuti.
+    qualified = [p for p in players if p["qualified"]]
     top_n = cfg.get("top_n", 15)
-    min_minutes_flop = cfg.get("flop_min_minutes", 20)
-    if league:
-        flop_pool = [p for p in players if not p["fa"]]
-    else:
-        flop_pool = [p for p in players if p["min"] >= min_minutes_flop]
-    flops = sorted((p for p in flop_pool if p["value"] < 0),
+    flops = sorted((p for p in qualified if p["value"] < 0),
                    key=lambda p: p["value"])[: cfg.get("flop_n", 5)]
     mine = [p for p in players if p["mine"]]
-    free_agents = [p for p in players if p["fa"]][: cfg.get("fa_n", 5)] if league else []
+    free_agents = [p for p in qualified if p["fa"]][: cfg.get("fa_n", 5)] if league else []
 
     finals = [g for g in games if g["final"]]
-    widget_lines = [widget_row(p, i) for i, p in enumerate(players[: cfg.get("widget_rows", 8)], 1)]
+    widget_top = qualified[: cfg.get("widget_rows", 8)]
+    widget_lines = [widget_row(p, i) for i, p in enumerate(widget_top, 1)]
     if flops:
         f = flops[0]
         widget_lines.append(f"Flop: {f['short']} {f['team']}  {f['compact']}  {f['value']:+.2f}")
@@ -411,8 +436,9 @@ def cmd_run(args: argparse.Namespace) -> int:
         "baseline": {"source": baselines["source"], "players": baselines["players"]},
         "league_connected": league is not None,
         "my_team_name": league["my_team"] if league else None,
+        "min_minutes": min_minutes,
         "games": games,
-        "top": players[:top_n],
+        "top": qualified[:top_n],
         "flops": flops,
         "my_team": {"players": mine, "totals": team_totals(mine) if mine else None},
         "free_agents": free_agents,
@@ -426,14 +452,17 @@ def cmd_run(args: argparse.Namespace) -> int:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     (OUT_DIR / "nightly.json").write_text(json.dumps(output, ensure_ascii=False, indent=1),
                                           encoding="utf-8")
+    def wplayer(p: dict) -> dict:
+        return {"n": p["short"], "t": p["team"], "m": p["min"], "l": p["compact"],
+                "v": f"{p['value']:+.2f}", "vc": impact_color(p["value"], scale=1.5),
+                "s": p["s"], "c": p["c"], "mine": p["mine"], "fa": bool(p["fa"])}
+
     widget = {
         "title": output["widget"]["title"],
         "updated": datetime.now(ZoneInfo("Europe/Rome")).strftime("%H:%M"),
         "lines": widget_lines,
-        "top": [{"n": p["short"], "t": p["team"], "l": p["compact"], "v": f"{p['value']:+.2f}",
-                 "mine": p["mine"], "fa": bool(p["fa"])} for p in players[: cfg.get("widget_rows", 8)]],
-        "flop": ({"n": flops[0]["short"], "t": flops[0]["team"], "l": flops[0]["compact"],
-                  "v": f"{flops[0]['value']:+.2f}"} if flops else None),
+        "top": [wplayer(p) for p in widget_top],
+        "flop": wplayer(flops[0]) if flops else None,
         "my_value": f"{team_totals(mine)['value']:+.2f}" if mine else None,
         "my_count": len(mine),
     }

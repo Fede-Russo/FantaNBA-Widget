@@ -4,7 +4,7 @@
   "top_n": 15,
   "widget_rows": 8,
   "flop_n": 5,
-  "flop_min_minutes": 20,
+  "min_minutes": 20,
   "fa_n": 5,
   "pool_size": 150
 }

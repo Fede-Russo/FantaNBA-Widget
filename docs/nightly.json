@@ -1,6 +1,6 @@
 {
  "night": "2026-12-02",
- "generated_at": "2026-12-03T18:20:05+00:00",
+ "generated_at": "2026-12-03T18:25:06+00:00",
  "games_final": 11,
  "games_total": 11,
  "categories": [
@@ -19,6 +19,7 @@
  },
  "league_connected": false,
  "my_team_name": null,
+ "min_minutes": 20,
  "games": [
   {
    "id": "401910076",
@@ -151,11 +152,32 @@
     "fg": 0.67,
     "ft": -0.02
    },
+   "c": {
+    "pts": "#2EE07A",
+    "reb": "#50DB8E",
+    "ast": "#2EE07A",
+    "stl": "#2EE07A",
+    "blk": "#A4CEBF",
+    "tpm": "#2EE07A",
+    "fg": "#90D1B3",
+    "ft": "#C5C6CF"
+   },
+   "s": {
+    "pts": "45",
+    "reb": "12",
+    "ast": "11",
+    "stl": "5",
+    "blk": "1",
+    "tpm": "7",
+    "fg": "13/25",
+    "ft": "12/15"
+   },
    "line": "45/12/11 5stl 1blk 7×3 · 13-25 FG, 12-15 FT",
    "compact": "45/12/11 5s 1b 7t 13-25",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 1
   },
   {
@@ -188,11 +210,32 @@
     "fg": 1.15,
     "ft": 1.19
    },
+   "c": {
+    "pts": "#44DD87",
+    "reb": "#5ED996",
+    "ast": "#A1CEBD",
+    "stl": "#87D2AE",
+    "blk": "#65D79B",
+    "tpm": "#8BD2B0",
+    "fg": "#74D5A3",
+    "ft": "#71D6A1"
+   },
+   "s": {
+    "pts": "34",
+    "reb": "11",
+    "ast": "5",
+    "stl": "2",
+    "blk": "2",
+    "tpm": "3",
+    "fg": "11/19",
+    "ft": "9/10"
+   },
    "line": "34/11/5 2stl 2blk 3×3 · 11-19 FG, 9-10 FT",
    "compact": "34/11/5 2s 2b 3t 11-19",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 2
   },
   {
@@ -225,11 +268,32 @@
     "fg": -0.77,
     "ft": 0.71
    },
+   "c": {
+    "pts": "#68D79C",
+    "reb": "#8FD1B3",
+    "ast": "#3FDD84",
+    "stl": "#2EE07A",
+    "blk": "#65D79B",
+    "tpm": "#D3A4A8",
+    "fg": "#DB9293",
+    "ft": "#8DD1B2"
+   },
+   "s": {
+    "pts": "28",
+    "reb": "8",
+    "ast": "10",
+    "stl": "5",
+    "blk": "2",
+    "tpm": "1",
+    "fg": "10/24",
+    "ft": "7/8"
+   },
    "line": "28/8/10 5stl 2blk 1×3 · 10-24 FG, 7-8 FT",
    "compact": "28/8/10 5s 2b 1t 10-24",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 3
   },
   {
@@ -262,11 +326,32 @@
     "fg": 1.78,
     "ft": 0.96
    },
+   "c": {
+    "pts": "#2EE07A",
+    "reb": "#DA9495",
+    "ast": "#CFAFB5",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#2EE07A",
+    "fg": "#52DB8F",
+    "ft": "#7ED4A9"
+   },
+   "s": {
+    "pts": "39",
+    "reb": "3",
+    "ast": "3",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "7",
+    "fg": "14/23",
+    "ft": "4/4"
+   },
    "line": "39/3/3 1stl 1blk 7×3 · 14-23 FG, 4-4 FT",
    "compact": "39/3/3 1s 1b 7t 14-23",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 4
   },
   {
@@ -299,11 +384,32 @@
     "fg": -0.86,
     "ft": 2.63
    },
+   "c": {
+    "pts": "#75D5A3",
+    "reb": "#5ED996",
+    "ast": "#76D5A4",
+    "stl": "#2EE07A",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#DD8D8D",
+    "ft": "#2EE07A"
+   },
+   "s": {
+    "pts": "26",
+    "reb": "11",
+    "ast": "7",
+    "stl": "4",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "7/18",
+    "ft": "11/11"
+   },
    "line": "26/11/7 4stl 1×3 · 7-18 FG, 11-11 FT",
    "compact": "26/11/7 4s 1t 7-18",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 5
   },
   {
@@ -336,11 +442,32 @@
     "fg": -1.6,
     "ft": 3.11
    },
+   "c": {
+    "pts": "#49DC8A",
+    "reb": "#A1CEBE",
+    "ast": "#63D899",
+    "stl": "#56DA91",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#ED6560",
+    "ft": "#2EE07A"
+   },
+   "s": {
+    "pts": "33",
+    "reb": "7",
+    "ast": "8",
+    "stl": "3",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "9/25",
+    "ft": "13/13"
+   },
    "line": "33/7/8 3stl 2×3 · 9-25 FG, 13-13 FT",
    "compact": "33/7/8 3s 2t 9-25",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 6
   },
   {
@@ -373,11 +500,32 @@
     "fg": 0.45,
     "ft": 0.23
    },
+   "c": {
+    "pts": "#B0CCC6",
+    "reb": "#41DD85",
+    "ast": "#2EE07A",
+    "stl": "#C7C1C9",
+    "blk": "#65D79B",
+    "tpm": "#D3A4A8",
+    "fg": "#9ECFBB",
+    "ft": "#AECCC5"
+   },
+   "s": {
+    "pts": "18",
+    "reb": "13",
+    "ast": "11",
+    "stl": "1",
+    "blk": "2",
+    "tpm": "1",
+    "fg": "6/11",
+    "ft": "5/6"
+   },
    "line": "18/13/11 1stl 2blk 1×3 · 6-11 FG, 5-6 FT",
    "compact": "18/13/11 1s 2b 1t 6-11",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 7
   },
   {
@@ -410,11 +558,32 @@
     "fg": 1.56,
     "ft": 0.96
    },
+   "c": {
+    "pts": "#B0CCC6",
+    "reb": "#41DD85",
+    "ast": "#D8999B",
+    "stl": "#56DA91",
+    "blk": "#65D79B",
+    "tpm": "#E28180",
+    "fg": "#5DD996",
+    "ft": "#7ED4A9"
+   },
+   "s": {
+    "pts": "18",
+    "reb": "13",
+    "ast": "2",
+    "stl": "3",
+    "blk": "2",
+    "tpm": "0",
+    "fg": "7/9",
+    "ft": "4/4"
+   },
    "line": "18/13/2 3stl 2blk · 7-9 FG, 4-4 FT",
    "compact": "18/13/2 3s 2b 7-9",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 8
   },
   {
@@ -447,11 +616,32 @@
     "fg": 0.25,
     "ft": 1.44
    },
+   "c": {
+    "pts": "#75D5A3",
+    "reb": "#5ED996",
+    "ast": "#D8999B",
+    "stl": "#87D2AE",
+    "blk": "#A4CEBF",
+    "tpm": "#68D79C",
+    "fg": "#ACCDC4",
+    "ft": "#64D89A"
+   },
+   "s": {
+    "pts": "26",
+    "reb": "11",
+    "ast": "2",
+    "stl": "2",
+    "blk": "1",
+    "tpm": "4",
+    "fg": "8/16",
+    "ft": "6/6"
+   },
    "line": "26/11/2 2stl 1blk 4×3 · 8-16 FG, 6-6 FT",
    "compact": "26/11/2 2s 1b 4t 8-16",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 9
   },
   {
@@ -484,11 +674,32 @@
     "fg": 2.13,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#89D2AF",
+    "reb": "#8FD1B3",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#2EE07A",
+    "fg": "#40DD85",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "23",
+    "reb": "8",
+    "ast": "1",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "7",
+    "fg": "8/9",
+    "ft": "0/0"
+   },
    "line": "23/8/1 1stl 1blk 7×3 · 8-9 FG, 0-0 FT",
    "compact": "23/8/1 1s 1b 7t 8-9",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 10
   },
   {
@@ -521,11 +732,32 @@
     "fg": 1.29,
     "ft": 1.67
    },
+   "c": {
+    "pts": "#97D0B8",
+    "reb": "#50DB8E",
+    "ast": "#BDCACE",
+    "stl": "#C7C1C9",
+    "blk": "#65D79B",
+    "tpm": "#E28180",
+    "fg": "#6BD79E",
+    "ft": "#57DA92"
+   },
+   "s": {
+    "pts": "21",
+    "reb": "12",
+    "ast": "4",
+    "stl": "1",
+    "blk": "2",
+    "tpm": "0",
+    "fg": "7/10",
+    "ft": "7/7"
+   },
    "line": "21/12/4 1stl 2blk · 7-10 FG, 7-7 FT",
    "compact": "21/12/4 1s 2b 7-10",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 11
   },
   {
@@ -558,11 +790,32 @@
     "fg": 1.69,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#4FDB8E",
+    "reb": "#E18483",
+    "ast": "#CFAFB5",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#2EE07A",
+    "fg": "#57DA92",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "32",
+    "reb": "2",
+    "ast": "3",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "8",
+    "fg": "11/17",
+    "ft": "2/2"
+   },
    "line": "32/2/3 1stl 8×3 · 11-17 FG, 2-2 FT",
    "compact": "32/2/3 1s 8t 11-17",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 12
   },
   {
@@ -595,11 +848,32 @@
     "fg": 1.89,
     "ft": 1.2
    },
+   "c": {
+    "pts": "#6ED6A0",
+    "reb": "#A1CEBE",
+    "ast": "#E8736F",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#68D79C",
+    "fg": "#4CDB8C",
+    "ft": "#71D6A1"
+   },
+   "s": {
+    "pts": "27",
+    "reb": "7",
+    "ast": "0",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "4",
+    "fg": "9/12",
+    "ft": "5/5"
+   },
    "line": "27/7/0 1stl 1blk 4×3 · 9-12 FG, 5-5 FT",
    "compact": "27/7/0 1s 1b 4t 9-12",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 13
   },
   {
@@ -632,11 +906,32 @@
     "fg": 0.55,
     "ft": 0.96
    },
+   "c": {
+    "pts": "#7BD4A7",
+    "reb": "#8FD1B3",
+    "ast": "#CFAFB5",
+    "stl": "#56DA91",
+    "blk": "#D99799",
+    "tpm": "#8BD2B0",
+    "fg": "#97D0B8",
+    "ft": "#7ED4A9"
+   },
+   "s": {
+    "pts": "25",
+    "reb": "8",
+    "ast": "3",
+    "stl": "3",
+    "blk": "0",
+    "tpm": "3",
+    "fg": "9/17",
+    "ft": "4/4"
+   },
    "line": "25/8/3 3stl 3×3 · 9-17 FG, 4-4 FT",
    "compact": "25/8/3 3s 3t 9-17",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 14
   },
   {
@@ -669,11 +964,32 @@
     "fg": 0.58,
     "ft": 0.24
    },
+   "c": {
+    "pts": "#75D5A3",
+    "reb": "#DA9495",
+    "ast": "#BDCACE",
+    "stl": "#87D2AE",
+    "blk": "#A4CEBF",
+    "tpm": "#49DC8A",
+    "fg": "#95D0B7",
+    "ft": "#ADCDC5"
+   },
+   "s": {
+    "pts": "26",
+    "reb": "3",
+    "ast": "4",
+    "stl": "2",
+    "blk": "1",
+    "tpm": "5",
+    "fg": "10/19",
+    "ft": "1/1"
+   },
    "line": "26/3/4 2stl 1blk 5×3 · 10-19 FG, 1-1 FT",
    "compact": "26/3/4 2s 1b 5t 10-19",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 15
   }
  ],
@@ -708,12 +1024,33 @@
     "fg": -1.58,
     "ft": -1.45
    },
+   "c": {
+    "pts": "#E77471",
+    "reb": "#DA9495",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#ED6662",
+    "ft": "#EA6D69"
+   },
+   "s": {
+    "pts": "5",
+    "reb": "3",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "1/8",
+    "ft": "2/4"
+   },
    "line": "5/3/0 1×3 · 1-8 FG, 2-4 FT",
    "compact": "5/3/0 1t 1-8",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 229
+   "qualified": true,
+   "rank": 141
   },
   {
    "player_id": "4997526",
@@ -745,12 +1082,33 @@
     "fg": 0.09,
     "ft": -3.85
    },
+   "c": {
+    "pts": "#E2807F",
+    "reb": "#DA9495",
+    "ast": "#BDCACE",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#B9CBCC",
+    "ft": "#FF3B30"
+   },
+   "s": {
+    "pts": "7",
+    "reb": "3",
+    "ast": "4",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "3/6",
+    "ft": "0/4"
+   },
    "line": "7/3/4 1×3 · 3-6 FG, 0-4 FT",
    "compact": "7/3/4 1t 3-6",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 224
+   "qualified": true,
+   "rank": 140
   },
   {
    "player_id": "4432848",
@@ -782,12 +1140,33 @@
     "fg": -1.28,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EA6E6A",
+    "reb": "#DA9495",
+    "ast": "#CFAFB5",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#E77673",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "4",
+    "reb": "3",
+    "ast": "3",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "2/9",
+    "ft": "0/0"
+   },
    "line": "4/3/3 · 2-9 FG, 0-0 FT",
    "compact": "4/3/3 2-9",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 198
+   "qualified": true,
+   "rank": 139
   },
   {
    "player_id": "3908845",
@@ -819,12 +1198,33 @@
     "fg": -0.18,
     "ft": -1.45
    },
+   "c": {
+    "pts": "#E08786",
+    "reb": "#DA9495",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#CBB8BF",
+    "ft": "#EA6D69"
+   },
+   "s": {
+    "pts": "8",
+    "reb": "3",
+    "ast": "1",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "3/7",
+    "ft": "2/4"
+   },
    "line": "8/3/1 1stl · 3-7 FG, 2-4 FT",
    "compact": "8/3/1 1s 3-7",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 194
+   "qualified": true,
+   "rank": 138
   },
   {
    "player_id": "5241364",
@@ -856,12 +1256,33 @@
     "fg": -1.55,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#E18483",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#EC6863",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "2",
+    "ast": "1",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "2/10",
+    "ft": "2/2"
+   },
    "line": "6/2/1 1stl · 2-10 FG, 2-2 FT",
    "compact": "6/2/1 1s 2-10",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 193
+   "qualified": true,
+   "rank": 137
   }
  ],
  "my_team": {
@@ -900,11 +1321,32 @@
     "fg": 0.67,
     "ft": -0.02
    },
+   "c": {
+    "pts": "#2EE07A",
+    "reb": "#50DB8E",
+    "ast": "#2EE07A",
+    "stl": "#2EE07A",
+    "blk": "#A4CEBF",
+    "tpm": "#2EE07A",
+    "fg": "#90D1B3",
+    "ft": "#C5C6CF"
+   },
+   "s": {
+    "pts": "45",
+    "reb": "12",
+    "ast": "11",
+    "stl": "5",
+    "blk": "1",
+    "tpm": "7",
+    "fg": "13/25",
+    "ft": "12/15"
+   },
    "line": "45/12/11 5stl 1blk 7×3 · 13-25 FG, 12-15 FT",
    "compact": "45/12/11 5s 1b 7t 13-25",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 1
   },
   {
@@ -937,11 +1379,32 @@
     "fg": 1.15,
     "ft": 1.19
    },
+   "c": {
+    "pts": "#44DD87",
+    "reb": "#5ED996",
+    "ast": "#A1CEBD",
+    "stl": "#87D2AE",
+    "blk": "#65D79B",
+    "tpm": "#8BD2B0",
+    "fg": "#74D5A3",
+    "ft": "#71D6A1"
+   },
+   "s": {
+    "pts": "34",
+    "reb": "11",
+    "ast": "5",
+    "stl": "2",
+    "blk": "2",
+    "tpm": "3",
+    "fg": "11/19",
+    "ft": "9/10"
+   },
    "line": "34/11/5 2stl 2blk 3×3 · 11-19 FG, 9-10 FT",
    "compact": "34/11/5 2s 2b 3t 11-19",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 2
   },
   {
@@ -974,11 +1437,32 @@
     "fg": -0.77,
     "ft": 0.71
    },
+   "c": {
+    "pts": "#68D79C",
+    "reb": "#8FD1B3",
+    "ast": "#3FDD84",
+    "stl": "#2EE07A",
+    "blk": "#65D79B",
+    "tpm": "#D3A4A8",
+    "fg": "#DB9293",
+    "ft": "#8DD1B2"
+   },
+   "s": {
+    "pts": "28",
+    "reb": "8",
+    "ast": "10",
+    "stl": "5",
+    "blk": "2",
+    "tpm": "1",
+    "fg": "10/24",
+    "ft": "7/8"
+   },
    "line": "28/8/10 5stl 2blk 1×3 · 10-24 FG, 7-8 FT",
    "compact": "28/8/10 5s 2b 1t 10-24",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 3
   },
   {
@@ -1011,11 +1495,32 @@
     "fg": 1.78,
     "ft": 0.96
    },
+   "c": {
+    "pts": "#2EE07A",
+    "reb": "#DA9495",
+    "ast": "#CFAFB5",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#2EE07A",
+    "fg": "#52DB8F",
+    "ft": "#7ED4A9"
+   },
+   "s": {
+    "pts": "39",
+    "reb": "3",
+    "ast": "3",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "7",
+    "fg": "14/23",
+    "ft": "4/4"
+   },
    "line": "39/3/3 1stl 1blk 7×3 · 14-23 FG, 4-4 FT",
    "compact": "39/3/3 1s 1b 7t 14-23",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 4
   },
   {
@@ -1048,11 +1553,32 @@
     "fg": -0.86,
     "ft": 2.63
    },
+   "c": {
+    "pts": "#75D5A3",
+    "reb": "#5ED996",
+    "ast": "#76D5A4",
+    "stl": "#2EE07A",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#DD8D8D",
+    "ft": "#2EE07A"
+   },
+   "s": {
+    "pts": "26",
+    "reb": "11",
+    "ast": "7",
+    "stl": "4",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "7/18",
+    "ft": "11/11"
+   },
    "line": "26/11/7 4stl 1×3 · 7-18 FG, 11-11 FT",
    "compact": "26/11/7 4s 1t 7-18",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 5
   },
   {
@@ -1085,11 +1611,32 @@
     "fg": -1.6,
     "ft": 3.11
    },
+   "c": {
+    "pts": "#49DC8A",
+    "reb": "#A1CEBE",
+    "ast": "#63D899",
+    "stl": "#56DA91",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#ED6560",
+    "ft": "#2EE07A"
+   },
+   "s": {
+    "pts": "33",
+    "reb": "7",
+    "ast": "8",
+    "stl": "3",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "9/25",
+    "ft": "13/13"
+   },
    "line": "33/7/8 3stl 2×3 · 9-25 FG, 13-13 FT",
    "compact": "33/7/8 3s 2t 9-25",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 6
   },
   {
@@ -1122,11 +1669,32 @@
     "fg": 0.45,
     "ft": 0.23
    },
+   "c": {
+    "pts": "#B0CCC6",
+    "reb": "#41DD85",
+    "ast": "#2EE07A",
+    "stl": "#C7C1C9",
+    "blk": "#65D79B",
+    "tpm": "#D3A4A8",
+    "fg": "#9ECFBB",
+    "ft": "#AECCC5"
+   },
+   "s": {
+    "pts": "18",
+    "reb": "13",
+    "ast": "11",
+    "stl": "1",
+    "blk": "2",
+    "tpm": "1",
+    "fg": "6/11",
+    "ft": "5/6"
+   },
    "line": "18/13/11 1stl 2blk 1×3 · 6-11 FG, 5-6 FT",
    "compact": "18/13/11 1s 2b 1t 6-11",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 7
   },
   {
@@ -1159,11 +1727,32 @@
     "fg": 1.56,
     "ft": 0.96
    },
+   "c": {
+    "pts": "#B0CCC6",
+    "reb": "#41DD85",
+    "ast": "#D8999B",
+    "stl": "#56DA91",
+    "blk": "#65D79B",
+    "tpm": "#E28180",
+    "fg": "#5DD996",
+    "ft": "#7ED4A9"
+   },
+   "s": {
+    "pts": "18",
+    "reb": "13",
+    "ast": "2",
+    "stl": "3",
+    "blk": "2",
+    "tpm": "0",
+    "fg": "7/9",
+    "ft": "4/4"
+   },
    "line": "18/13/2 3stl 2blk · 7-9 FG, 4-4 FT",
    "compact": "18/13/2 3s 2b 7-9",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 8
   },
   {
@@ -1196,11 +1785,32 @@
     "fg": 0.25,
     "ft": 1.44
    },
+   "c": {
+    "pts": "#75D5A3",
+    "reb": "#5ED996",
+    "ast": "#D8999B",
+    "stl": "#87D2AE",
+    "blk": "#A4CEBF",
+    "tpm": "#68D79C",
+    "fg": "#ACCDC4",
+    "ft": "#64D89A"
+   },
+   "s": {
+    "pts": "26",
+    "reb": "11",
+    "ast": "2",
+    "stl": "2",
+    "blk": "1",
+    "tpm": "4",
+    "fg": "8/16",
+    "ft": "6/6"
+   },
    "line": "26/11/2 2stl 1blk 4×3 · 8-16 FG, 6-6 FT",
    "compact": "26/11/2 2s 1b 4t 8-16",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 9
   },
   {
@@ -1233,11 +1843,32 @@
     "fg": 2.13,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#89D2AF",
+    "reb": "#8FD1B3",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#2EE07A",
+    "fg": "#40DD85",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "23",
+    "reb": "8",
+    "ast": "1",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "7",
+    "fg": "8/9",
+    "ft": "0/0"
+   },
    "line": "23/8/1 1stl 1blk 7×3 · 8-9 FG, 0-0 FT",
    "compact": "23/8/1 1s 1b 7t 8-9",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 10
   },
   {
@@ -1270,11 +1901,32 @@
     "fg": 1.29,
     "ft": 1.67
    },
+   "c": {
+    "pts": "#97D0B8",
+    "reb": "#50DB8E",
+    "ast": "#BDCACE",
+    "stl": "#C7C1C9",
+    "blk": "#65D79B",
+    "tpm": "#E28180",
+    "fg": "#6BD79E",
+    "ft": "#57DA92"
+   },
+   "s": {
+    "pts": "21",
+    "reb": "12",
+    "ast": "4",
+    "stl": "1",
+    "blk": "2",
+    "tpm": "0",
+    "fg": "7/10",
+    "ft": "7/7"
+   },
    "line": "21/12/4 1stl 2blk · 7-10 FG, 7-7 FT",
    "compact": "21/12/4 1s 2b 7-10",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 11
   },
   {
@@ -1307,11 +1959,32 @@
     "fg": 1.69,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#4FDB8E",
+    "reb": "#E18483",
+    "ast": "#CFAFB5",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#2EE07A",
+    "fg": "#57DA92",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "32",
+    "reb": "2",
+    "ast": "3",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "8",
+    "fg": "11/17",
+    "ft": "2/2"
+   },
    "line": "32/2/3 1stl 8×3 · 11-17 FG, 2-2 FT",
    "compact": "32/2/3 1s 8t 11-17",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 12
   },
   {
@@ -1344,11 +2017,32 @@
     "fg": 1.89,
     "ft": 1.2
    },
+   "c": {
+    "pts": "#6ED6A0",
+    "reb": "#A1CEBE",
+    "ast": "#E8736F",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#68D79C",
+    "fg": "#4CDB8C",
+    "ft": "#71D6A1"
+   },
+   "s": {
+    "pts": "27",
+    "reb": "7",
+    "ast": "0",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "4",
+    "fg": "9/12",
+    "ft": "5/5"
+   },
    "line": "27/7/0 1stl 1blk 4×3 · 9-12 FG, 5-5 FT",
    "compact": "27/7/0 1s 1b 4t 9-12",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 13
   },
   {
@@ -1381,11 +2075,32 @@
     "fg": 0.55,
     "ft": 0.96
    },
+   "c": {
+    "pts": "#7BD4A7",
+    "reb": "#8FD1B3",
+    "ast": "#CFAFB5",
+    "stl": "#56DA91",
+    "blk": "#D99799",
+    "tpm": "#8BD2B0",
+    "fg": "#97D0B8",
+    "ft": "#7ED4A9"
+   },
+   "s": {
+    "pts": "25",
+    "reb": "8",
+    "ast": "3",
+    "stl": "3",
+    "blk": "0",
+    "tpm": "3",
+    "fg": "9/17",
+    "ft": "4/4"
+   },
    "line": "25/8/3 3stl 3×3 · 9-17 FG, 4-4 FT",
    "compact": "25/8/3 3s 3t 9-17",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 14
   },
   {
@@ -1418,11 +2133,32 @@
     "fg": 0.58,
     "ft": 0.24
    },
+   "c": {
+    "pts": "#75D5A3",
+    "reb": "#DA9495",
+    "ast": "#BDCACE",
+    "stl": "#87D2AE",
+    "blk": "#A4CEBF",
+    "tpm": "#49DC8A",
+    "fg": "#95D0B7",
+    "ft": "#ADCDC5"
+   },
+   "s": {
+    "pts": "26",
+    "reb": "3",
+    "ast": "4",
+    "stl": "2",
+    "blk": "1",
+    "tpm": "5",
+    "fg": "10/19",
+    "ft": "1/1"
+   },
    "line": "26/3/4 2stl 1blk 5×3 · 10-19 FG, 1-1 FT",
    "compact": "26/3/4 2s 1b 5t 10-19",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 15
   },
   {
@@ -1455,11 +2191,32 @@
     "fg": -0.92,
     "ft": -1.22
    },
+   "c": {
+    "pts": "#9FCFBC",
+    "reb": "#50DB8E",
+    "ast": "#76D5A4",
+    "stl": "#C7C1C9",
+    "blk": "#31E07B",
+    "tpm": "#8BD2B0",
+    "fg": "#DF8989",
+    "ft": "#E57977"
+   },
+   "s": {
+    "pts": "20",
+    "reb": "12",
+    "ast": "7",
+    "stl": "1",
+    "blk": "3",
+    "tpm": "3",
+    "fg": "5/14",
+    "ft": "7/10"
+   },
    "line": "20/12/7 1stl 3blk 3×3 · 5-14 FG, 7-10 FT",
    "compact": "20/12/7 1s 3b 3t 5-14",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 16
   },
   {
@@ -1492,11 +2249,32 @@
     "fg": 0.91,
     "ft": 0.23
    },
+   "c": {
+    "pts": "#3EDE83",
+    "reb": "#B7CBCA",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#2EE07A",
+    "fg": "#81D3AB",
+    "ft": "#AECCC5"
+   },
+   "s": {
+    "pts": "35",
+    "reb": "6",
+    "ast": "2",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "6",
+    "fg": "12/22",
+    "ft": "5/6"
+   },
    "line": "35/6/2 6×3 · 12-22 FG, 5-6 FT",
    "compact": "35/6/2 6t 12-22",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 17
   },
   {
@@ -1529,11 +2307,32 @@
     "fg": 0.79,
     "ft": 0.72
    },
+   "c": {
+    "pts": "#82D3AB",
+    "reb": "#B7CBCA",
+    "ast": "#CFAFB5",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#49DC8A",
+    "fg": "#89D2AF",
+    "ft": "#8DD1B2"
+   },
+   "s": {
+    "pts": "24",
+    "reb": "6",
+    "ast": "3",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "5",
+    "fg": "8/14",
+    "ft": "3/3"
+   },
    "line": "24/6/3 1blk 5×3 · 8-14 FG, 3-3 FT",
    "compact": "24/6/3 1b 5t 8-14",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 18
   },
   {
@@ -1566,11 +2365,32 @@
     "fg": 1.09,
     "ft": -0.48
    },
+   "c": {
+    "pts": "#89D2AF",
+    "reb": "#8FD1B3",
+    "ast": "#BDCACE",
+    "stl": "#DF8787",
+    "blk": "#65D79B",
+    "tpm": "#8BD2B0",
+    "fg": "#77D5A5",
+    "ft": "#D4A3A6"
+   },
+   "s": {
+    "pts": "23",
+    "reb": "8",
+    "ast": "4",
+    "stl": "0",
+    "blk": "2",
+    "tpm": "3",
+    "fg": "9/15",
+    "ft": "2/3"
+   },
    "line": "23/8/4 2blk 3×3 · 9-15 FG, 2-3 FT",
    "compact": "23/8/4 2b 3t 9-15",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 19
   },
   {
@@ -1603,11 +2423,32 @@
     "fg": 1.35,
     "ft": 0.24
    },
+   "c": {
+    "pts": "#90D1B4",
+    "reb": "#B7CBCA",
+    "ast": "#CFAFB5",
+    "stl": "#87D2AE",
+    "blk": "#D99799",
+    "tpm": "#8BD2B0",
+    "fg": "#68D79C",
+    "ft": "#ADCDC5"
+   },
+   "s": {
+    "pts": "22",
+    "reb": "6",
+    "ast": "3",
+    "stl": "2",
+    "blk": "0",
+    "tpm": "3",
+    "fg": "9/14",
+    "ft": "1/1"
+   },
    "line": "22/6/3 2stl 3×3 · 9-14 FG, 1-1 FT",
    "compact": "22/6/3 2s 3t 9-14",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 20
   },
   {
@@ -1640,11 +2481,32 @@
     "fg": -1.1,
     "ft": 0.96
    },
+   "c": {
+    "pts": "#9FCFBC",
+    "reb": "#A1CEBE",
+    "ast": "#3FDD84",
+    "stl": "#87D2AE",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#E3807E",
+    "ft": "#7ED4A9"
+   },
+   "s": {
+    "pts": "20",
+    "reb": "7",
+    "ast": "10",
+    "stl": "2",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "8/21",
+    "ft": "4/4"
+   },
    "line": "20/7/10 2stl 1blk · 8-21 FG, 4-4 FT",
    "compact": "20/7/10 2s 1b 8-21",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 21
   },
   {
@@ -1677,11 +2539,32 @@
     "fg": -1.1,
     "ft": 1.19
    },
+   "c": {
+    "pts": "#75D5A3",
+    "reb": "#50DB8E",
+    "ast": "#8AD2B0",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#D3A4A8",
+    "fg": "#E3807E",
+    "ft": "#71D6A1"
+   },
+   "s": {
+    "pts": "26",
+    "reb": "12",
+    "ast": "6",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "1",
+    "fg": "8/21",
+    "ft": "9/10"
+   },
    "line": "26/12/6 1blk 1×3 · 8-21 FG, 9-10 FT",
    "compact": "26/12/6 1b 1t 8-21",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 22
   },
   {
@@ -1714,11 +2597,32 @@
     "fg": -0.86,
     "ft": 0.24
    },
+   "c": {
+    "pts": "#90D1B4",
+    "reb": "#E18483",
+    "ast": "#D8999B",
+    "stl": "#87D2AE",
+    "blk": "#A4CEBF",
+    "tpm": "#2EE07A",
+    "fg": "#DD8D8D",
+    "ft": "#ADCDC5"
+   },
+   "s": {
+    "pts": "22",
+    "reb": "2",
+    "ast": "2",
+    "stl": "2",
+    "blk": "1",
+    "tpm": "7",
+    "fg": "7/18",
+    "ft": "1/1"
+   },
    "line": "22/2/2 2stl 1blk 7×3 · 7-18 FG, 1-1 FT",
    "compact": "22/2/2 2s 1b 7t 7-18",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 23
   },
   {
@@ -1751,11 +2655,32 @@
     "fg": -0.02,
     "ft": 2.15
    },
+   "c": {
+    "pts": "#62D898",
+    "reb": "#DA9495",
+    "ast": "#BDCACE",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#68D79C",
+    "fg": "#C5C6CE",
+    "ft": "#3FDD84"
+   },
+   "s": {
+    "pts": "29",
+    "reb": "3",
+    "ast": "4",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "4",
+    "fg": "8/17",
+    "ft": "9/9"
+   },
    "line": "29/3/4 4×3 · 8-17 FG, 9-9 FT",
    "compact": "29/3/4 4t 8-17",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 24
   },
   {
@@ -1788,11 +2713,32 @@
     "fg": -0.86,
     "ft": 0.71
    },
+   "c": {
+    "pts": "#89D2AF",
+    "reb": "#E77572",
+    "ast": "#50DB8E",
+    "stl": "#87D2AE",
+    "blk": "#A4CEBF",
+    "tpm": "#B5CBC9",
+    "fg": "#DD8D8D",
+    "ft": "#8DD1B2"
+   },
+   "s": {
+    "pts": "23",
+    "reb": "1",
+    "ast": "9",
+    "stl": "2",
+    "blk": "1",
+    "tpm": "2",
+    "fg": "7/18",
+    "ft": "7/8"
+   },
    "line": "23/1/9 2stl 1blk 2×3 · 7-18 FG, 7-8 FT",
    "compact": "23/1/9 2s 1b 2t 7-18",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 25
   },
   {
@@ -1825,11 +2771,32 @@
     "fg": 0.39,
     "ft": 0.96
    },
+   "c": {
+    "pts": "#D4A2A5",
+    "reb": "#6ED69F",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#31E07B",
+    "tpm": "#E28180",
+    "fg": "#A2CEBE",
+    "ft": "#7ED4A9"
+   },
+   "s": {
+    "pts": "12",
+    "reb": "10",
+    "ast": "1",
+    "stl": "1",
+    "blk": "3",
+    "tpm": "0",
+    "fg": "4/7",
+    "ft": "4/4"
+   },
    "line": "12/10/1 1stl 3blk · 4-7 FG, 4-4 FT",
    "compact": "12/10/1 1s 3b 4-7",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 26
   },
   {
@@ -1862,11 +2829,32 @@
     "fg": 1.02,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#CEB1B7",
+    "reb": "#2EE07A",
+    "ast": "#CFAFB5",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#7BD4A7",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "14",
+    "reb": "15",
+    "ast": "3",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "7/11",
+    "ft": "0/0"
+   },
    "line": "14/15/3 1stl 1blk · 7-11 FG, 0-0 FT",
    "compact": "14/15/3 1s 1b 7-11",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 27
   },
   {
@@ -1899,11 +2887,32 @@
     "fg": -0.05,
     "ft": 0.72
    },
+   "c": {
+    "pts": "#9FCFBC",
+    "reb": "#D3A5A9",
+    "ast": "#CFAFB5",
+    "stl": "#87D2AE",
+    "blk": "#A4CEBF",
+    "tpm": "#8BD2B0",
+    "fg": "#C7C3CB",
+    "ft": "#8DD1B2"
+   },
+   "s": {
+    "pts": "20",
+    "reb": "4",
+    "ast": "3",
+    "stl": "2",
+    "blk": "1",
+    "tpm": "3",
+    "fg": "7/15",
+    "ft": "3/3"
+   },
    "line": "20/4/3 2stl 1blk 3×3 · 7-15 FG, 3-3 FT",
    "compact": "20/4/3 2s 1b 3t 7-15",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 28
   },
   {
@@ -1936,11 +2945,32 @@
     "fg": 0.31,
     "ft": -0.01
    },
+   "c": {
+    "pts": "#55DA91",
+    "reb": "#CBB9C0",
+    "ast": "#BDCACE",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#8BD2B0",
+    "fg": "#A8CDC1",
+    "ft": "#C5C7D0"
+   },
+   "s": {
+    "pts": "31",
+    "reb": "5",
+    "ast": "4",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "3",
+    "fg": "10/20",
+    "ft": "8/10"
+   },
    "line": "31/5/4 1stl 3×3 · 10-20 FG, 8-10 FT",
    "compact": "31/5/4 1s 3t 10-20",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 29
   },
   {
@@ -1973,11 +3003,32 @@
     "fg": -0.29,
     "ft": 1.2
    },
+   "c": {
+    "pts": "#7BD4A7",
+    "reb": "#DA9495",
+    "ast": "#BDCACE",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#68D79C",
+    "fg": "#CFB0B5",
+    "ft": "#71D6A1"
+   },
+   "s": {
+    "pts": "25",
+    "reb": "3",
+    "ast": "4",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "4",
+    "fg": "8/18",
+    "ft": "5/5"
+   },
    "line": "25/3/4 1stl 4×3 · 8-18 FG, 5-5 FT",
    "compact": "25/3/4 1s 4t 8-18",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 30
   },
   {
@@ -2010,11 +3061,32 @@
     "fg": 1.32,
     "ft": -3.37
    },
+   "c": {
+    "pts": "#B0CCC6",
+    "reb": "#CBB9C0",
+    "ast": "#A1CEBD",
+    "stl": "#C7C1C9",
+    "blk": "#2EE07A",
+    "tpm": "#E28180",
+    "fg": "#6AD79D",
+    "ft": "#FF3B30"
+   },
+   "s": {
+    "pts": "18",
+    "reb": "5",
+    "ast": "5",
+    "stl": "1",
+    "blk": "5",
+    "tpm": "0",
+    "fg": "8/12",
+    "ft": "2/6"
+   },
    "line": "18/5/5 1stl 5blk · 8-12 FG, 2-6 FT",
    "compact": "18/5/5 1s 5b 8-12",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 31
   },
   {
@@ -2047,11 +3119,32 @@
     "fg": 0.12,
     "ft": 0.24
    },
+   "c": {
+    "pts": "#D79B9D",
+    "reb": "#5ED996",
+    "ast": "#E08585",
+    "stl": "#87D2AE",
+    "blk": "#A4CEBF",
+    "tpm": "#B5CBC9",
+    "fg": "#B6CBCA",
+    "ft": "#ADCDC5"
+   },
+   "s": {
+    "pts": "11",
+    "reb": "11",
+    "ast": "1",
+    "stl": "2",
+    "blk": "1",
+    "tpm": "2",
+    "fg": "4/8",
+    "ft": "1/1"
+   },
    "line": "11/11/1 2stl 1blk 2×3 · 4-8 FG, 1-1 FT",
    "compact": "11/11/1 2s 1b 2t 4-8",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 32
   },
   {
@@ -2084,11 +3177,32 @@
     "fg": -0.38,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#D79B9D",
+    "reb": "#50DB8E",
+    "ast": "#76D5A4",
+    "stl": "#87D2AE",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#D1A9AE",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "11",
+    "reb": "12",
+    "ast": "7",
+    "stl": "2",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "5/12",
+    "ft": "0/0"
+   },
    "line": "11/12/7 2stl 1×3 · 5-12 FG, 0-0 FT",
    "compact": "11/12/7 2s 1t 5-12",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 33
   },
   {
@@ -2121,11 +3235,32 @@
     "fg": 1.02,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#C6C4CD",
+    "reb": "#6ED69F",
+    "ast": "#A1CEBD",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#7BD4A7",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "16",
+    "reb": "10",
+    "ast": "5",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "7/11",
+    "ft": "2/2"
+   },
    "line": "16/10/5 1blk · 7-11 FG, 2-2 FT",
    "compact": "16/10/5 1b 7-11",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 34
   },
   {
@@ -2158,11 +3293,32 @@
     "fg": 1.02,
     "ft": -0.25
    },
+   "c": {
+    "pts": "#A7CDC1",
+    "reb": "#DA9495",
+    "ast": "#A1CEBD",
+    "stl": "#DF8787",
+    "blk": "#65D79B",
+    "tpm": "#B5CBC9",
+    "fg": "#7BD4A7",
+    "ft": "#CDB3B9"
+   },
+   "s": {
+    "pts": "19",
+    "reb": "3",
+    "ast": "5",
+    "stl": "0",
+    "blk": "2",
+    "tpm": "2",
+    "fg": "7/11",
+    "ft": "3/4"
+   },
    "line": "19/3/5 2blk 2×3 · 7-11 FG, 3-4 FT",
    "compact": "19/3/5 2b 2t 7-11",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 35
   },
   {
@@ -2195,11 +3351,32 @@
     "fg": 0.85,
     "ft": -0.72
    },
+   "c": {
+    "pts": "#82D3AB",
+    "reb": "#8FD1B3",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#8BD2B0",
+    "fg": "#85D3AD",
+    "ft": "#DA9496"
+   },
+   "s": {
+    "pts": "24",
+    "reb": "8",
+    "ast": "2",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "3",
+    "fg": "10/18",
+    "ft": "1/2"
+   },
    "line": "24/8/2 1blk 3×3 · 10-18 FG, 1-2 FT",
    "compact": "24/8/2 1b 3t 10-18",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 36
   },
   {
@@ -2232,11 +3409,32 @@
     "fg": -0.62,
     "ft": -0.25
    },
+   "c": {
+    "pts": "#A7CDC1",
+    "reb": "#8FD1B3",
+    "ast": "#E8736F",
+    "stl": "#56DA91",
+    "blk": "#D99799",
+    "tpm": "#68D79C",
+    "fg": "#D79A9D",
+    "ft": "#CDB3B9"
+   },
+   "s": {
+    "pts": "19",
+    "reb": "8",
+    "ast": "0",
+    "stl": "3",
+    "blk": "0",
+    "tpm": "4",
+    "fg": "6/15",
+    "ft": "3/4"
+   },
    "line": "19/8/0 3stl 4×3 · 6-15 FG, 3-4 FT",
    "compact": "19/8/0 3s 4t 6-15",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 37
   },
   {
@@ -2269,11 +3467,32 @@
     "fg": -0.65,
     "ft": 1.2
    },
+   "c": {
+    "pts": "#CABAC1",
+    "reb": "#CBB9C0",
+    "ast": "#8AD2B0",
+    "stl": "#87D2AE",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#D8999B",
+    "ft": "#71D6A1"
+   },
+   "s": {
+    "pts": "15",
+    "reb": "5",
+    "ast": "6",
+    "stl": "2",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "5/13",
+    "ft": "5/5"
+   },
    "line": "15/5/6 2stl 1blk · 5-13 FG, 5-5 FT",
    "compact": "15/5/6 2s 1b 5-13",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 38
   },
   {
@@ -2306,11 +3525,32 @@
     "fg": -1.37,
     "ft": 0.72
    },
+   "c": {
+    "pts": "#89D2AF",
+    "reb": "#DA9495",
+    "ast": "#BDCACE",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#68D79C",
+    "fg": "#E8716E",
+    "ft": "#8DD1B2"
+   },
+   "s": {
+    "pts": "23",
+    "reb": "3",
+    "ast": "4",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "4",
+    "fg": "8/22",
+    "ft": "3/3"
+   },
    "line": "23/3/4 1stl 1blk 4×3 · 8-22 FG, 3-3 FT",
    "compact": "23/3/4 1s 1b 4t 8-22",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 39
   },
   {
@@ -2343,11 +3583,32 @@
     "fg": -0.35,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#B0CCC6",
+    "reb": "#E18483",
+    "ast": "#BDCACE",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#68D79C",
+    "fg": "#D0ABB0",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "18",
+    "reb": "2",
+    "ast": "4",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "4",
+    "fg": "6/14",
+    "ft": "2/2"
+   },
    "line": "18/2/4 1stl 1blk 4×3 · 6-14 FG, 2-2 FT",
    "compact": "18/2/4 1s 1b 4t 6-14",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 40
   },
   {
@@ -2380,11 +3641,32 @@
     "fg": 1.29,
     "ft": 0.24
    },
+   "c": {
+    "pts": "#BACBCC",
+    "reb": "#DA9495",
+    "ast": "#CFAFB5",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#B5CBC9",
+    "fg": "#6BD79E",
+    "ft": "#ADCDC5"
+   },
+   "s": {
+    "pts": "17",
+    "reb": "3",
+    "ast": "3",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "2",
+    "fg": "7/10",
+    "ft": "1/1"
+   },
    "line": "17/3/3 1stl 1blk 2×3 · 7-10 FG, 1-1 FT",
    "compact": "17/3/3 1s 1b 2t 7-10",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 41
   },
   {
@@ -2417,11 +3699,32 @@
     "fg": 0.75,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#BACBCC",
+    "reb": "#8FD1B3",
+    "ast": "#BDCACE",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#8BD2B0",
+    "fg": "#8AD2B0",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "17",
+    "reb": "8",
+    "ast": "4",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "3",
+    "fg": "7/12",
+    "ft": "0/0"
+   },
    "line": "17/8/4 3×3 · 7-12 FG, 0-0 FT",
    "compact": "17/8/4 3t 7-12",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 42
   },
   {
@@ -2454,11 +3757,32 @@
     "fg": -0.15,
     "ft": -0.72
    },
+   "c": {
+    "pts": "#DD8D8E",
+    "reb": "#A1CEBE",
+    "ast": "#E08585",
+    "stl": "#2EE07A",
+    "blk": "#65D79B",
+    "tpm": "#E28180",
+    "fg": "#CABAC1",
+    "ft": "#DA9496"
+   },
+   "s": {
+    "pts": "9",
+    "reb": "7",
+    "ast": "1",
+    "stl": "4",
+    "blk": "2",
+    "tpm": "0",
+    "fg": "4/9",
+    "ft": "1/2"
+   },
    "line": "9/7/1 4stl 2blk · 4-9 FG, 1-2 FT",
    "compact": "9/7/1 4s 2b 4-9",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 43
   },
   {
@@ -2491,11 +3815,32 @@
     "fg": 1.02,
     "ft": -1.45
    },
+   "c": {
+    "pts": "#C6C4CD",
+    "reb": "#A1CEBE",
+    "ast": "#8AD2B0",
+    "stl": "#56DA91",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#7BD4A7",
+    "ft": "#EA6D69"
+   },
+   "s": {
+    "pts": "16",
+    "reb": "7",
+    "ast": "6",
+    "stl": "3",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "7/11",
+    "ft": "2/4"
+   },
    "line": "16/7/6 3stl · 7-11 FG, 2-4 FT",
    "compact": "16/7/6 3s 7-11",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 44
   },
   {
@@ -2528,11 +3873,32 @@
     "fg": -0.68,
     "ft": 0.72
    },
+   "c": {
+    "pts": "#CABAC1",
+    "reb": "#ED6762",
+    "ast": "#E08585",
+    "stl": "#2EE07A",
+    "blk": "#D99799",
+    "tpm": "#68D79C",
+    "fg": "#D99799",
+    "ft": "#8DD1B2"
+   },
+   "s": {
+    "pts": "15",
+    "reb": "0",
+    "ast": "1",
+    "stl": "4",
+    "blk": "0",
+    "tpm": "4",
+    "fg": "4/11",
+    "ft": "3/3"
+   },
    "line": "15/0/1 4stl 4×3 · 4-11 FG, 3-3 FT",
    "compact": "15/0/1 4s 4t 4-11",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 45
   },
   {
@@ -2565,11 +3931,32 @@
     "fg": 0.36,
     "ft": 0.23
    },
+   "c": {
+    "pts": "#D79B9D",
+    "reb": "#D3A5A9",
+    "ast": "#8AD2B0",
+    "stl": "#C7C1C9",
+    "blk": "#65D79B",
+    "tpm": "#E28180",
+    "fg": "#A4CEBF",
+    "ft": "#AECCC5"
+   },
+   "s": {
+    "pts": "11",
+    "reb": "4",
+    "ast": "6",
+    "stl": "1",
+    "blk": "2",
+    "tpm": "0",
+    "fg": "3/5",
+    "ft": "5/6"
+   },
    "line": "11/4/6 1stl 2blk · 3-5 FG, 5-6 FT",
    "compact": "11/4/6 1s 2b 3-5",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 46
   },
   {
@@ -2602,11 +3989,32 @@
     "fg": 0.93,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#DA9495",
+    "reb": "#7ED4A9",
+    "ast": "#CFAFB5",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#80D3AA",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "10",
+    "reb": "9",
+    "ast": "3",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "4/5",
+    "ft": "2/2"
+   },
    "line": "10/9/3 1stl 1blk · 4-5 FG, 2-2 FT",
    "compact": "10/9/3 1s 1b 4-5",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 47
   },
   {
@@ -2639,11 +4047,32 @@
     "fg": -0.15,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#DD8D8E",
+    "reb": "#D3A5A9",
+    "ast": "#D8999B",
+    "stl": "#2EE07A",
+    "blk": "#A4CEBF",
+    "tpm": "#D3A4A8",
+    "fg": "#CABAC1",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "9",
+    "reb": "4",
+    "ast": "2",
+    "stl": "4",
+    "blk": "1",
+    "tpm": "1",
+    "fg": "4/9",
+    "ft": "0/0"
+   },
    "line": "9/4/2 4stl 1blk 1×3 · 4-9 FG, 0-0 FT",
    "compact": "9/4/2 4s 1b 1t 4-9",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 48
   },
   {
@@ -2676,11 +4105,32 @@
     "fg": 0.09,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#E08786",
+    "reb": "#DA9495",
+    "ast": "#63D899",
+    "stl": "#56DA91",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#B9CBCC",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "8",
+    "reb": "3",
+    "ast": "8",
+    "stl": "3",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "3/6",
+    "ft": "2/2"
+   },
    "line": "8/3/8 3stl · 3-6 FG, 2-2 FT",
    "compact": "8/3/8 3s 3-6",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 49
   },
   {
@@ -2713,11 +4163,32 @@
     "fg": -1.79,
     "ft": -0.48
    },
+   "c": {
+    "pts": "#DA9495",
+    "reb": "#E18483",
+    "ast": "#2EE07A",
+    "stl": "#C7C1C9",
+    "blk": "#65D79B",
+    "tpm": "#B5CBC9",
+    "fg": "#F15C56",
+    "ft": "#D4A3A6"
+   },
+   "s": {
+    "pts": "10",
+    "reb": "2",
+    "ast": "12",
+    "stl": "1",
+    "blk": "2",
+    "tpm": "2",
+    "fg": "3/13",
+    "ft": "2/3"
+   },
    "line": "10/2/12 1stl 2blk 2×3 · 3-13 FG, 2-3 FT",
    "compact": "10/2/12 1s 2b 2t 3-13",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 50
   },
   {
@@ -2750,11 +4221,32 @@
     "fg": 0.69,
     "ft": -2.41
    },
+   "c": {
+    "pts": "#BACBCC",
+    "reb": "#CBB9C0",
+    "ast": "#CFAFB5",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#49DC8A",
+    "fg": "#8ED1B2",
+    "ft": "#FD3F35"
+   },
+   "s": {
+    "pts": "17",
+    "reb": "5",
+    "ast": "3",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "5",
+    "fg": "5/8",
+    "ft": "2/5"
+   },
    "line": "17/5/3 1stl 1blk 5×3 · 5-8 FG, 2-5 FT",
    "compact": "17/5/3 1s 1b 5t 5-8",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 51
   },
   {
@@ -2787,11 +4279,32 @@
     "fg": 2.29,
     "ft": -0.73
    },
+   "c": {
+    "pts": "#55DA91",
+    "reb": "#D3A5A9",
+    "ast": "#BDCACE",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#38DE80",
+    "ft": "#DA9495"
+   },
+   "s": {
+    "pts": "31",
+    "reb": "4",
+    "ast": "4",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "13/19",
+    "ft": "5/7"
+   },
    "line": "31/4/4 · 13-19 FG, 5-7 FT",
    "compact": "31/4/4 13-19",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 52
   },
   {
@@ -2824,11 +4337,32 @@
     "fg": 1.56,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#BACBCC",
+    "reb": "#D3A5A9",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#8BD2B0",
+    "fg": "#5DD996",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "17",
+    "reb": "4",
+    "ast": "1",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "3",
+    "fg": "7/9",
+    "ft": "0/0"
+   },
    "line": "17/4/1 1stl 3×3 · 7-9 FG, 0-0 FT",
    "compact": "17/4/1 1s 3t 7-9",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 53
   },
   {
@@ -2861,11 +4395,32 @@
     "fg": -0.45,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E08786",
+    "reb": "#D3A5A9",
+    "ast": "#2EE07A",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#D3A5A9",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "8",
+    "reb": "4",
+    "ast": "11",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "3/8",
+    "ft": "0/0"
+   },
    "line": "8/4/11 1stl 2×3 · 3-8 FG, 0-0 FT",
    "compact": "8/4/11 1s 2t 3-8",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 54
   },
   {
@@ -2898,11 +4453,32 @@
     "fg": 0.93,
     "ft": 0.23
    },
+   "c": {
+    "pts": "#CEB1B7",
+    "reb": "#DA9495",
+    "ast": "#D8999B",
+    "stl": "#56DA91",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#80D3AA",
+    "ft": "#AECCC5"
+   },
+   "s": {
+    "pts": "14",
+    "reb": "3",
+    "ast": "2",
+    "stl": "3",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "4/5",
+    "ft": "5/6"
+   },
    "line": "14/3/2 3stl 1×3 · 4-5 FG, 5-6 FT",
    "compact": "14/3/2 3s 1t 4-5",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 55
   },
   {
@@ -2935,11 +4511,32 @@
     "fg": -0.29,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#97D0B8",
+    "reb": "#E77572",
+    "ast": "#A1CEBD",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#8BD2B0",
+    "fg": "#CFB0B5",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "21",
+    "reb": "1",
+    "ast": "5",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "3",
+    "fg": "8/18",
+    "ft": "2/2"
+   },
    "line": "21/1/5 1stl 3×3 · 8-18 FG, 2-2 FT",
    "compact": "21/1/5 1s 3t 8-18",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 56
   },
   {
@@ -2972,11 +4569,32 @@
     "fg": 0.12,
     "ft": 0.72
    },
+   "c": {
+    "pts": "#D79B9D",
+    "reb": "#5ED996",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#65D79B",
+    "tpm": "#E28180",
+    "fg": "#B6CBCA",
+    "ft": "#8DD1B2"
+   },
+   "s": {
+    "pts": "11",
+    "reb": "11",
+    "ast": "0",
+    "stl": "0",
+    "blk": "2",
+    "tpm": "0",
+    "fg": "4/8",
+    "ft": "3/3"
+   },
    "line": "11/11/0 2blk · 4-8 FG, 3-3 FT",
    "compact": "11/11/0 2b 4-8",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 57
   },
   {
@@ -3009,11 +4627,32 @@
     "fg": 1.56,
     "ft": -0.25
    },
+   "c": {
+    "pts": "#A7CDC1",
+    "reb": "#D3A5A9",
+    "ast": "#BDCACE",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#5DD996",
+    "ft": "#CDB3B9"
+   },
+   "s": {
+    "pts": "19",
+    "reb": "4",
+    "ast": "4",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "7/9",
+    "ft": "3/4"
+   },
    "line": "19/4/4 2×3 · 7-9 FG, 3-4 FT",
    "compact": "19/4/4 2t 7-9",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 58
   },
   {
@@ -3046,11 +4685,32 @@
     "fg": 0.15,
     "ft": 0.96
    },
+   "c": {
+    "pts": "#C6C4CD",
+    "reb": "#D3A5A9",
+    "ast": "#CFAFB5",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#B4CBC8",
+    "ft": "#7ED4A9"
+   },
+   "s": {
+    "pts": "16",
+    "reb": "4",
+    "ast": "3",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "5/10",
+    "ft": "4/4"
+   },
    "line": "16/4/3 1stl 2×3 · 5-10 FG, 4-4 FT",
    "compact": "16/4/3 1s 2t 5-10",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 59
   },
   {
@@ -3083,11 +4743,32 @@
     "fg": -2.0,
     "ft": 1.67
    },
+   "c": {
+    "pts": "#BACBCC",
+    "reb": "#5ED996",
+    "ast": "#76D5A4",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#F5524B",
+    "ft": "#57DA92"
+   },
+   "s": {
+    "pts": "17",
+    "reb": "11",
+    "ast": "7",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "5/18",
+    "ft": "7/7"
+   },
    "line": "17/11/7 · 5-18 FG, 7-7 FT",
    "compact": "17/11/7 5-18",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 60
   },
   {
@@ -3120,11 +4801,32 @@
     "fg": -2.5,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#C6C4CD",
+    "reb": "#DA9495",
+    "ast": "#D8999B",
+    "stl": "#87D2AE",
+    "blk": "#65D79B",
+    "tpm": "#68D79C",
+    "fg": "#FF3B30",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "16",
+    "reb": "3",
+    "ast": "2",
+    "stl": "2",
+    "blk": "2",
+    "tpm": "4",
+    "fg": "6/22",
+    "ft": "0/0"
+   },
    "line": "16/3/2 2stl 2blk 4×3 · 6-22 FG, 0-0 FT",
    "compact": "16/3/2 2s 2b 4t 6-22",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 61
   },
   {
@@ -3157,11 +4859,32 @@
     "fg": 0.99,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#C6C4CD",
+    "reb": "#DA9495",
+    "ast": "#A1CEBD",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#7CD4A8",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "16",
+    "reb": "3",
+    "ast": "5",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "6/9",
+    "ft": "2/2"
+   },
    "line": "16/3/5 2×3 · 6-9 FG, 2-2 FT",
    "compact": "16/3/5 2t 6-9",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 62
   },
   {
@@ -3194,11 +4917,32 @@
     "fg": -0.35,
     "ft": 1.44
    },
+   "c": {
+    "pts": "#B0CCC6",
+    "reb": "#CBB9C0",
+    "ast": "#76D5A4",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#D0ABB0",
+    "ft": "#64D89A"
+   },
+   "s": {
+    "pts": "18",
+    "reb": "5",
+    "ast": "7",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "6/14",
+    "ft": "6/6"
+   },
    "line": "18/5/7 · 6-14 FG, 6-6 FT",
    "compact": "18/5/7 6-14",
    "mine": false,
    "fa": null,
    "owner": null,
+   "qualified": true,
    "rank": 63
   },
   {
@@ -3231,12 +4975,33 @@
     "fg": 1.2,
     "ft": 0.96
    },
+   "c": {
+    "pts": "#C6C4CD",
+    "reb": "#E18483",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#68D79C",
+    "fg": "#71D6A1",
+    "ft": "#7ED4A9"
+   },
+   "s": {
+    "pts": "16",
+    "reb": "2",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "4",
+    "fg": "4/4",
+    "ft": "4/4"
+   },
    "line": "16/2/0 4×3 · 4-4 FG, 4-4 FT",
    "compact": "16/2/0 4t 4-4",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 64
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4065733",
@@ -3268,12 +5033,33 @@
     "fg": 0.22,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#BACBCC",
+    "reb": "#D3A5A9",
+    "ast": "#BDCACE",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#AFCCC6",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "17",
+    "reb": "4",
+    "ast": "4",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "7/14",
+    "ft": "2/2"
+   },
    "line": "17/4/4 1stl 1×3 · 7-14 FG, 2-2 FT",
    "compact": "17/4/4 1s 1t 7-14",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 65
+   "qualified": true,
+   "rank": 64
   },
   {
    "player_id": "4065804",
@@ -3305,12 +5091,33 @@
     "fg": -0.45,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#DD8D8E",
+    "reb": "#E77572",
+    "ast": "#E08585",
+    "stl": "#56DA91",
+    "blk": "#A4CEBF",
+    "tpm": "#8BD2B0",
+    "fg": "#D3A5A9",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "9",
+    "reb": "1",
+    "ast": "1",
+    "stl": "3",
+    "blk": "1",
+    "tpm": "3",
+    "fg": "3/8",
+    "ft": "0/0"
+   },
    "line": "9/1/1 3stl 1blk 3×3 · 3-8 FG, 0-0 FT",
    "compact": "9/1/1 3s 1b 3t 3-8",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 66
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "5082206",
@@ -3342,12 +5149,33 @@
     "fg": 0.93,
     "ft": 0.24
    },
+   "c": {
+    "pts": "#DA9495",
+    "reb": "#7ED4A9",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#80D3AA",
+    "ft": "#ADCDC5"
+   },
+   "s": {
+    "pts": "10",
+    "reb": "9",
+    "ast": "1",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "4/5",
+    "ft": "1/1"
+   },
    "line": "10/9/1 1stl 1×3 · 4-5 FG, 1-1 FT",
    "compact": "10/9/1 1s 1t 4-5",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 67
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4433136",
@@ -3379,12 +5207,33 @@
     "fg": 0.42,
     "ft": -1.69
    },
+   "c": {
+    "pts": "#D79B9D",
+    "reb": "#6ED69F",
+    "ast": "#E8736F",
+    "stl": "#87D2AE",
+    "blk": "#65D79B",
+    "tpm": "#E28180",
+    "fg": "#A0CFBD",
+    "ft": "#EF615C"
+   },
+   "s": {
+    "pts": "11",
+    "reb": "10",
+    "ast": "0",
+    "stl": "2",
+    "blk": "2",
+    "tpm": "0",
+    "fg": "5/9",
+    "ft": "1/3"
+   },
    "line": "11/10/0 2stl 2blk · 5-9 FG, 1-3 FT",
    "compact": "11/10/0 2s 2b 5-9",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 68
+   "qualified": true,
+   "rank": 65
   },
   {
    "player_id": "4433137",
@@ -3416,12 +5265,33 @@
     "fg": 0.19,
     "ft": -1.21
    },
+   "c": {
+    "pts": "#9FCFBC",
+    "reb": "#D3A5A9",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#49DC8A",
+    "fg": "#B1CCC7",
+    "ft": "#E57A77"
+   },
+   "s": {
+    "pts": "20",
+    "reb": "4",
+    "ast": "1",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "5",
+    "fg": "6/12",
+    "ft": "3/5"
+   },
    "line": "20/4/1 1stl 5×3 · 6-12 FG, 3-5 FT",
    "compact": "20/4/1 1s 5t 6-12",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 69
+   "qualified": true,
+   "rank": 66
   },
   {
    "player_id": "4066383",
@@ -3453,12 +5323,33 @@
     "fg": 0.69,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#D1A9AE",
+    "reb": "#D3A5A9",
+    "ast": "#BDCACE",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#8ED1B2",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "13",
+    "reb": "4",
+    "ast": "4",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "5/8",
+    "ft": "2/2"
+   },
    "line": "13/4/4 1stl 1×3 · 5-8 FG, 2-2 FT",
    "compact": "13/4/4 1s 1t 5-8",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 70
+   "qualified": true,
+   "rank": 67
   },
   {
    "player_id": "4432170",
@@ -3490,12 +5381,33 @@
     "fg": 0.96,
     "ft": 0.24
    },
+   "c": {
+    "pts": "#D79B9D",
+    "reb": "#CBB9C0",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#65D79B",
+    "tpm": "#E28180",
+    "fg": "#7ED4A9",
+    "ft": "#ADCDC5"
+   },
+   "s": {
+    "pts": "11",
+    "reb": "5",
+    "ast": "2",
+    "stl": "0",
+    "blk": "2",
+    "tpm": "0",
+    "fg": "5/7",
+    "ft": "1/1"
+   },
    "line": "11/5/2 2blk · 5-7 FG, 1-1 FT",
    "compact": "11/5/2 2b 5-7",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 71
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4278402",
@@ -3527,12 +5439,33 @@
     "fg": -0.75,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E77471",
+    "reb": "#A1CEBE",
+    "ast": "#76D5A4",
+    "stl": "#87D2AE",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#DA9394",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "5",
+    "reb": "7",
+    "ast": "7",
+    "stl": "2",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "2/7",
+    "ft": "0/0"
+   },
    "line": "5/7/7 2stl 1×3 · 2-7 FG, 0-0 FT",
    "compact": "5/7/7 2s 1t 2-7",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 72
+   "qualified": true,
+   "rank": 68
   },
   {
    "player_id": "4433247",
@@ -3564,12 +5497,33 @@
     "fg": -0.89,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#C6C4CD",
+    "reb": "#7ED4A9",
+    "ast": "#BDCACE",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#DE8B8B",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "16",
+    "reb": "9",
+    "ast": "4",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "6/16",
+    "ft": "2/2"
+   },
    "line": "16/9/4 2×3 · 6-16 FG, 2-2 FT",
    "compact": "16/9/4 2t 6-16",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 73
+   "qualified": true,
+   "rank": 69
   },
   {
    "player_id": "4395725",
@@ -3601,12 +5555,33 @@
     "fg": -0.86,
     "ft": -0.48
    },
+   "c": {
+    "pts": "#A7CDC1",
+    "reb": "#CBB9C0",
+    "ast": "#76D5A4",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#8BD2B0",
+    "fg": "#DD8D8D",
+    "ft": "#D4A3A6"
+   },
+   "s": {
+    "pts": "19",
+    "reb": "5",
+    "ast": "7",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "3",
+    "fg": "7/18",
+    "ft": "2/3"
+   },
    "line": "19/5/7 3×3 · 7-18 FG, 2-3 FT",
    "compact": "19/5/7 3t 7-18",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 74
+   "qualified": true,
+   "rank": 70
   },
   {
    "player_id": "3904625",
@@ -3638,12 +5613,33 @@
     "fg": 0.93,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E08786",
+    "reb": "#D3A5A9",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#31E07B",
+    "tpm": "#E28180",
+    "fg": "#80D3AA",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "8",
+    "reb": "4",
+    "ast": "1",
+    "stl": "0",
+    "blk": "3",
+    "tpm": "0",
+    "fg": "4/5",
+    "ft": "0/0"
+   },
    "line": "8/4/1 3blk · 4-5 FG, 0-0 FT",
    "compact": "8/4/1 3b 4-5",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 75
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4397014",
@@ -3675,12 +5671,33 @@
     "fg": 0.15,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#CEB1B7",
+    "reb": "#E18483",
+    "ast": "#BDCACE",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#B5CBC9",
+    "fg": "#B4CBC8",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "14",
+    "reb": "2",
+    "ast": "4",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "2",
+    "fg": "5/10",
+    "ft": "2/2"
+   },
    "line": "14/2/4 1blk 2×3 · 5-10 FG, 2-2 FT",
    "compact": "14/2/4 1b 2t 5-10",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 76
+   "qualified": true,
+   "rank": 71
   },
   {
    "player_id": "3155526",
@@ -3712,12 +5729,33 @@
     "fg": 1.35,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#9FCFBC",
+    "reb": "#DA9495",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#68D79C",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "20",
+    "reb": "3",
+    "ast": "2",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "9/14",
+    "ft": "0/0"
+   },
    "line": "20/3/2 2×3 · 9-14 FG, 0-0 FT",
    "compact": "20/3/2 2t 9-14",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 77
+   "qualified": true,
+   "rank": 72
   },
   {
    "player_id": "4701230",
@@ -3749,12 +5787,33 @@
     "fg": 1.72,
     "ft": -2.65
    },
+   "c": {
+    "pts": "#75D5A3",
+    "reb": "#8FD1B3",
+    "ast": "#BDCACE",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#55DA91",
+    "ft": "#FF3B30"
+   },
+   "s": {
+    "pts": "26",
+    "reb": "8",
+    "ast": "4",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "12/19",
+    "ft": "1/4"
+   },
    "line": "26/8/4 1×3 · 12-19 FG, 1-4 FT",
    "compact": "26/8/4 1t 12-19",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 78
+   "qualified": true,
+   "rank": 73
   },
   {
    "player_id": "5107199",
@@ -3786,12 +5845,33 @@
     "fg": -1.43,
     "ft": 1.43
    },
+   "c": {
+    "pts": "#82D3AB",
+    "reb": "#DA9495",
+    "ast": "#BDCACE",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#EA6E6A",
+    "ft": "#64D89A"
+   },
+   "s": {
+    "pts": "24",
+    "reb": "3",
+    "ast": "4",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "6/18",
+    "ft": "10/11"
+   },
    "line": "24/3/4 2×3 · 6-18 FG, 10-11 FT",
    "compact": "24/3/4 2t 6-18",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 79
+   "qualified": true,
+   "rank": 74
   },
   {
    "player_id": "4277847",
@@ -3823,12 +5903,33 @@
     "fg": 0.09,
     "ft": -0.72
    },
+   "c": {
+    "pts": "#E2807F",
+    "reb": "#7ED4A9",
+    "ast": "#D8999B",
+    "stl": "#87D2AE",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#B9CBCC",
+    "ft": "#DA9496"
+   },
+   "s": {
+    "pts": "7",
+    "reb": "9",
+    "ast": "2",
+    "stl": "2",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "3/6",
+    "ft": "1/2"
+   },
    "line": "7/9/2 2stl 1blk · 3-6 FG, 1-2 FT",
    "compact": "7/9/2 2s 1b 3-6",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 80
+   "qualified": true,
+   "rank": 75
   },
   {
    "player_id": "4397688",
@@ -3860,12 +5961,33 @@
     "fg": -1.16,
     "ft": -0.49
    },
+   "c": {
+    "pts": "#97D0B8",
+    "reb": "#B7CBCA",
+    "ast": "#CFAFB5",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#8BD2B0",
+    "fg": "#E47C7A",
+    "ft": "#D4A2A6"
+   },
+   "s": {
+    "pts": "21",
+    "reb": "6",
+    "ast": "3",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "3",
+    "fg": "6/17",
+    "ft": "6/8"
+   },
    "line": "21/6/3 1stl 3×3 · 6-17 FG, 6-8 FT",
    "compact": "21/6/3 1s 3t 6-17",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 81
+   "qualified": true,
+   "rank": 76
   },
   {
    "player_id": "4017837",
@@ -3897,12 +6019,33 @@
     "fg": 1.2,
     "ft": 0.96
    },
+   "c": {
+    "pts": "#D4A2A5",
+    "reb": "#D3A5A9",
+    "ast": "#D8999B",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#71D6A1",
+    "ft": "#7ED4A9"
+   },
+   "s": {
+    "pts": "12",
+    "reb": "4",
+    "ast": "2",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "4/4",
+    "ft": "4/4"
+   },
    "line": "12/4/2 1stl · 4-4 FG, 4-4 FT",
    "compact": "12/4/2 1s 4-4",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 82
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "5112087",
@@ -3934,12 +6077,33 @@
     "fg": 0.12,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#DA9495",
+    "reb": "#DA9495",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#65D79B",
+    "tpm": "#B5CBC9",
+    "fg": "#B6CBCA",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "10",
+    "reb": "3",
+    "ast": "2",
+    "stl": "0",
+    "blk": "2",
+    "tpm": "2",
+    "fg": "4/8",
+    "ft": "0/0"
+   },
    "line": "10/3/2 2blk 2×3 · 4-8 FG, 0-0 FT",
    "compact": "10/3/2 2b 2t 4-8",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 83
+   "qualified": true,
+   "rank": 77
   },
   {
    "player_id": "3155942",
@@ -3971,12 +6135,33 @@
     "fg": 1.62,
     "ft": -3.14
    },
+   "c": {
+    "pts": "#97D0B8",
+    "reb": "#5ED996",
+    "ast": "#8AD2B0",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#5AD994",
+    "ft": "#FF3B30"
+   },
+   "s": {
+    "pts": "21",
+    "reb": "11",
+    "ast": "6",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "9/13",
+    "ft": "3/7"
+   },
    "line": "21/11/6 · 9-13 FG, 3-7 FT",
    "compact": "21/11/6 9-13",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 84
+   "qualified": true,
+   "rank": 78
   },
   {
    "player_id": "4683934",
@@ -4008,12 +6193,33 @@
     "fg": 0.06,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E77471",
+    "reb": "#D3A5A9",
+    "ast": "#CFAFB5",
+    "stl": "#56DA91",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#BCCACD",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "5",
+    "reb": "4",
+    "ast": "3",
+    "stl": "3",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "2/4",
+    "ft": "0/0"
+   },
    "line": "5/4/3 3stl 1×3 · 2-4 FG, 0-0 FT",
    "compact": "5/4/3 3s 1t 2-4",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 85
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4592829",
@@ -4045,12 +6251,33 @@
     "fg": 0.93,
     "ft": -0.97
    },
+   "c": {
+    "pts": "#D1A9AE",
+    "reb": "#E77572",
+    "ast": "#CFAFB5",
+    "stl": "#56DA91",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#80D3AA",
+    "ft": "#E08686"
+   },
+   "s": {
+    "pts": "13",
+    "reb": "1",
+    "ast": "3",
+    "stl": "3",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "4/5",
+    "ft": "4/6"
+   },
    "line": "13/1/3 3stl 1×3 · 4-5 FG, 4-6 FT",
    "compact": "13/1/3 3s 1t 4-5",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 86
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4903027",
@@ -4082,12 +6309,33 @@
     "fg": -0.95,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#D4A2A5",
+    "reb": "#6ED69F",
+    "ast": "#CFAFB5",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#DF8787",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "12",
+    "reb": "10",
+    "ast": "3",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "4/12",
+    "ft": "2/2"
+   },
    "line": "12/10/3 2×3 · 4-12 FG, 2-2 FT",
    "compact": "12/10/3 2t 4-12",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 87
+   "qualified": true,
+   "rank": 79
   },
   {
    "player_id": "4397475",
@@ -4119,12 +6367,33 @@
     "fg": 0.39,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#D4A2A5",
+    "reb": "#D3A5A9",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#68D79C",
+    "fg": "#A2CEBE",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "12",
+    "reb": "4",
+    "ast": "2",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "4",
+    "fg": "4/7",
+    "ft": "0/0"
+   },
    "line": "12/4/2 4×3 · 4-7 FG, 0-0 FT",
    "compact": "12/4/2 4t 4-7",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 88
+   "qualified": true,
+   "rank": 80
   },
   {
    "player_id": "4702352",
@@ -4156,12 +6425,33 @@
     "fg": -1.01,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#E2807F",
+    "reb": "#CBB9C0",
+    "ast": "#D8999B",
+    "stl": "#87D2AE",
+    "blk": "#A4CEBF",
+    "tpm": "#D3A4A8",
+    "fg": "#E18483",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "7",
+    "reb": "5",
+    "ast": "2",
+    "stl": "2",
+    "blk": "1",
+    "tpm": "1",
+    "fg": "2/8",
+    "ft": "2/2"
+   },
    "line": "7/5/2 2stl 1blk 1×3 · 2-8 FG, 2-2 FT",
    "compact": "7/5/2 2s 1b 1t 2-8",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 89
+   "qualified": true,
+   "rank": 81
   },
   {
    "player_id": "4433083",
@@ -4193,12 +6483,33 @@
     "fg": -0.71,
     "ft": -0.48
    },
+   "c": {
+    "pts": "#DA9495",
+    "reb": "#A1CEBE",
+    "ast": "#A1CEBD",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#DA9597",
+    "ft": "#D4A3A6"
+   },
+   "s": {
+    "pts": "10",
+    "reb": "7",
+    "ast": "5",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "3/9",
+    "ft": "2/3"
+   },
    "line": "10/7/5 1stl 2×3 · 3-9 FG, 2-3 FT",
    "compact": "10/7/5 1s 2t 3-9",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 90
+   "qualified": true,
+   "rank": 82
   },
   {
    "player_id": "4431680",
@@ -4230,12 +6541,33 @@
     "fg": 0.69,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#D79B9D",
+    "reb": "#DA9495",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#D3A4A8",
+    "fg": "#8ED1B2",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "11",
+    "reb": "3",
+    "ast": "1",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "1",
+    "fg": "5/8",
+    "ft": "0/0"
+   },
    "line": "11/3/1 1stl 1blk 1×3 · 5-8 FG, 0-0 FT",
    "compact": "11/3/1 1s 1b 1t 5-8",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 91
+   "qualified": true,
+   "rank": 83
   },
   {
    "player_id": "4683778",
@@ -4267,12 +6599,33 @@
     "fg": 0.12,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#D4A2A5",
+    "reb": "#ED6762",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#B5CBC9",
+    "fg": "#B6CBCA",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "12",
+    "reb": "0",
+    "ast": "1",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "2",
+    "fg": "4/8",
+    "ft": "2/2"
+   },
    "line": "12/0/1 1stl 1blk 2×3 · 4-8 FG, 2-2 FT",
    "compact": "12/0/1 1s 1b 2t 4-8",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 92
+   "qualified": true,
+   "rank": 84
   },
   {
    "player_id": "4888725",
@@ -4304,12 +6657,33 @@
     "fg": 0.39,
     "ft": -0.96
    },
+   "c": {
+    "pts": "#DA9495",
+    "reb": "#A1CEBE",
+    "ast": "#E8736F",
+    "stl": "#87D2AE",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#A2CEBE",
+    "ft": "#E08786"
+   },
+   "s": {
+    "pts": "10",
+    "reb": "7",
+    "ast": "0",
+    "stl": "2",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "4/7",
+    "ft": "0/1"
+   },
    "line": "10/7/0 2stl 2×3 · 4-7 FG, 0-1 FT",
    "compact": "10/7/0 2s 2t 4-7",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 93
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "5289900",
@@ -4341,12 +6715,33 @@
     "fg": 0.39,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#D4A2A5",
+    "reb": "#DA9495",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#68D79C",
+    "fg": "#A2CEBE",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "12",
+    "reb": "3",
+    "ast": "1",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "4",
+    "fg": "4/7",
+    "ft": "0/0"
+   },
    "line": "12/3/1 4×3 · 4-7 FG, 0-0 FT",
    "compact": "12/3/1 4t 4-7",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 94
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "3138196",
@@ -4378,12 +6773,33 @@
     "fg": -0.68,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#D79B9D",
+    "reb": "#DA9495",
+    "ast": "#CFAFB5",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#8BD2B0",
+    "fg": "#D99799",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "11",
+    "reb": "3",
+    "ast": "3",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "3",
+    "fg": "4/11",
+    "ft": "0/0"
+   },
    "line": "11/3/3 1blk 3×3 · 4-11 FG, 0-0 FT",
    "compact": "11/3/3 1b 3t 4-11",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 95
+   "qualified": true,
+   "rank": 85
   },
   {
    "player_id": "4278580",
@@ -4415,12 +6831,33 @@
     "fg": 0.09,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E2807F",
+    "reb": "#E18483",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#65D79B",
+    "tpm": "#D3A4A8",
+    "fg": "#B9CBCC",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "7",
+    "reb": "2",
+    "ast": "1",
+    "stl": "1",
+    "blk": "2",
+    "tpm": "1",
+    "fg": "3/6",
+    "ft": "0/0"
+   },
    "line": "7/2/1 1stl 2blk 1×3 · 3-6 FG, 0-0 FT",
    "compact": "7/2/1 1s 2b 1t 3-6",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 96
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "3135045",
@@ -4452,12 +6889,33 @@
     "fg": -0.68,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#DA9495",
+    "reb": "#7ED4A9",
+    "ast": "#CFAFB5",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#D99799",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "10",
+    "reb": "9",
+    "ast": "3",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "4/11",
+    "ft": "0/0"
+   },
    "line": "10/9/3 2×3 · 4-11 FG, 0-0 FT",
    "compact": "10/9/3 2t 4-11",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 97
+   "qualified": true,
+   "rank": 86
   },
   {
    "player_id": "4431823",
@@ -4489,12 +6947,33 @@
     "fg": -0.45,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E08786",
+    "reb": "#D3A5A9",
+    "ast": "#D8999B",
+    "stl": "#87D2AE",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#D3A5A9",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "8",
+    "reb": "4",
+    "ast": "2",
+    "stl": "2",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "3/8",
+    "ft": "0/0"
+   },
    "line": "8/4/2 2stl 2×3 · 3-8 FG, 0-0 FT",
    "compact": "8/4/2 2s 2t 3-8",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 98
+   "qualified": true,
+   "rank": 87
   },
   {
    "player_id": "4591725",
@@ -4526,12 +7005,33 @@
     "fg": -1.19,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#D1A9AE",
+    "reb": "#ED6762",
+    "ast": "#8AD2B0",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#8BD2B0",
+    "fg": "#E57B79",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "13",
+    "reb": "0",
+    "ast": "6",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "3",
+    "fg": "5/15",
+    "ft": "0/0"
+   },
    "line": "13/0/6 1blk 3×3 · 5-15 FG, 0-0 FT",
    "compact": "13/0/6 1b 3t 5-15",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 99
+   "qualified": true,
+   "rank": 88
   },
   {
    "player_id": "4397183",
@@ -4563,12 +7063,33 @@
     "fg": -0.08,
     "ft": 0.24
    },
+   "c": {
+    "pts": "#C6C4CD",
+    "reb": "#D3A5A9",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#8BD2B0",
+    "fg": "#C8C0C7",
+    "ft": "#ADCDC5"
+   },
+   "s": {
+    "pts": "16",
+    "reb": "4",
+    "ast": "1",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "3",
+    "fg": "6/13",
+    "ft": "1/1"
+   },
    "line": "16/4/1 3×3 · 6-13 FG, 1-1 FT",
    "compact": "16/4/1 3t 6-13",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 100
+   "qualified": true,
+   "rank": 89
   },
   {
    "player_id": "4432847",
@@ -4600,12 +7121,33 @@
     "fg": 1.53,
     "ft": -1.45
    },
+   "c": {
+    "pts": "#97D0B8",
+    "reb": "#E18483",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#8BD2B0",
+    "fg": "#5FD997",
+    "ft": "#EA6D69"
+   },
+   "s": {
+    "pts": "21",
+    "reb": "2",
+    "ast": "1",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "3",
+    "fg": "6/7",
+    "ft": "6/9"
+   },
    "line": "21/2/1 3×3 · 6-7 FG, 6-9 FT",
    "compact": "21/2/1 3t 6-7",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 101
+   "qualified": true,
+   "rank": 90
   },
   {
    "player_id": "4397233",
@@ -4637,12 +7179,33 @@
     "fg": 0.9,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E08786",
+    "reb": "#CBB9C0",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#82D3AB",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "8",
+    "reb": "5",
+    "ast": "2",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "3/3",
+    "ft": "0/0"
+   },
    "line": "8/5/2 2×3 · 3-3 FG, 0-0 FT",
    "compact": "8/5/2 2t 3-3",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 102
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4600663",
@@ -4674,12 +7237,33 @@
     "fg": 0.09,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#E08786",
+    "reb": "#CBB9C0",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#65D79B",
+    "tpm": "#E28180",
+    "fg": "#B9CBCC",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "8",
+    "reb": "5",
+    "ast": "0",
+    "stl": "0",
+    "blk": "2",
+    "tpm": "0",
+    "fg": "3/6",
+    "ft": "2/2"
+   },
    "line": "8/5/0 2blk · 3-6 FG, 2-2 FT",
    "compact": "8/5/0 2b 3-6",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 103
+   "qualified": true,
+   "rank": 91
   },
   {
    "player_id": "4712849",
@@ -4711,12 +7295,33 @@
     "fg": -1.52,
     "ft": 0.23
    },
+   "c": {
+    "pts": "#D79B9D",
+    "reb": "#8FD1B3",
+    "ast": "#63D899",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#EC6A65",
+    "ft": "#AECCC5"
+   },
+   "s": {
+    "pts": "11",
+    "reb": "8",
+    "ast": "8",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "3/12",
+    "ft": "5/6"
+   },
    "line": "11/8/8 · 3-12 FG, 5-6 FT",
    "compact": "11/8/8 3-12",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 104
+   "qualified": true,
+   "rank": 92
   },
   {
    "player_id": "4594327",
@@ -4748,12 +7353,33 @@
     "fg": -0.98,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#CBB9C0",
+    "ast": "#CFAFB5",
+    "stl": "#87D2AE",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#E08685",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "5",
+    "ast": "3",
+    "stl": "2",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "3/10",
+    "ft": "0/0"
+   },
    "line": "6/5/3 2stl 1blk · 3-10 FG, 0-0 FT",
    "compact": "6/5/3 2s 1b 3-10",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 105
+   "qualified": true,
+   "rank": 93
   },
   {
    "player_id": "4576060",
@@ -4785,12 +7411,33 @@
     "fg": 0.6,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EA6E6A",
+    "reb": "#D3A5A9",
+    "ast": "#D8999B",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#94D0B6",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "4",
+    "reb": "4",
+    "ast": "2",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "2/2",
+    "ft": "0/0"
+   },
    "line": "4/4/2 1stl 1blk · 2-2 FG, 0-0 FT",
    "compact": "4/4/2 1s 1b 2-2",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 106
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4431893",
@@ -4822,12 +7469,33 @@
     "fg": -0.41,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#DA9495",
+    "reb": "#A1CEBE",
+    "ast": "#E8736F",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#D2A7AC",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "10",
+    "reb": "7",
+    "ast": "0",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "4/10",
+    "ft": "0/0"
+   },
    "line": "10/7/0 1stl 2×3 · 4-10 FG, 0-0 FT",
    "compact": "10/7/0 1s 2t 4-10",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 107
+   "qualified": true,
+   "rank": 94
   },
   {
    "player_id": "4711297",
@@ -4859,12 +7527,33 @@
     "fg": -0.92,
     "ft": -0.72
    },
+   "c": {
+    "pts": "#CEB1B7",
+    "reb": "#D3A5A9",
+    "ast": "#E8736F",
+    "stl": "#87D2AE",
+    "blk": "#D99799",
+    "tpm": "#8BD2B0",
+    "fg": "#DF8989",
+    "ft": "#DA9496"
+   },
+   "s": {
+    "pts": "14",
+    "reb": "4",
+    "ast": "0",
+    "stl": "2",
+    "blk": "0",
+    "tpm": "3",
+    "fg": "5/14",
+    "ft": "1/2"
+   },
    "line": "14/4/0 2stl 3×3 · 5-14 FG, 1-2 FT",
    "compact": "14/4/0 2s 3t 5-14",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 108
+   "qualified": true,
+   "rank": 95
   },
   {
    "player_id": "3934672",
@@ -4896,12 +7585,33 @@
     "fg": -1.43,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#D1A9AE",
+    "reb": "#DA9495",
+    "ast": "#50DB8E",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#EA6E6A",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "13",
+    "reb": "3",
+    "ast": "9",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "6/18",
+    "ft": "0/0"
+   },
    "line": "13/3/9 1×3 · 6-18 FG, 0-0 FT",
    "compact": "13/3/9 1t 6-18",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 109
+   "qualified": true,
+   "rank": 96
   },
   {
    "player_id": "5075626",
@@ -4933,12 +7643,33 @@
     "fg": 0.03,
     "ft": -0.72
    },
+   "c": {
+    "pts": "#EA6E6A",
+    "reb": "#B7CBCA",
+    "ast": "#D8999B",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#D3A4A8",
+    "fg": "#C0CACF",
+    "ft": "#DA9496"
+   },
+   "s": {
+    "pts": "4",
+    "reb": "6",
+    "ast": "2",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "1",
+    "fg": "1/2",
+    "ft": "1/2"
+   },
    "line": "4/6/2 1stl 1blk 1×3 · 1-2 FG, 1-2 FT",
    "compact": "4/6/2 1s 1b 1t 1-2",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 110
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "5106262",
@@ -4970,12 +7701,33 @@
     "fg": 0.33,
     "ft": -0.25
    },
+   "c": {
+    "pts": "#E2807F",
+    "reb": "#CBB9C0",
+    "ast": "#BDCACE",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#A6CEC1",
+    "ft": "#CDB3B9"
+   },
+   "s": {
+    "pts": "7",
+    "reb": "5",
+    "ast": "4",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "2/3",
+    "ft": "3/4"
+   },
    "line": "7/5/4 1stl · 2-3 FG, 3-4 FT",
    "compact": "7/5/4 1s 2-3",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 111
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4396907",
@@ -5007,12 +7759,33 @@
     "fg": -1.28,
     "ft": 0.72
    },
+   "c": {
+    "pts": "#E08786",
+    "reb": "#DA9495",
+    "ast": "#63D899",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#E77673",
+    "ft": "#8DD1B2"
+   },
+   "s": {
+    "pts": "8",
+    "reb": "3",
+    "ast": "8",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "2/9",
+    "ft": "3/3"
+   },
    "line": "8/3/8 1×3 · 2-9 FG, 3-3 FT",
    "compact": "8/3/8 1t 2-9",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 112
+   "qualified": true,
+   "rank": 97
   },
   {
    "player_id": "4351851",
@@ -5044,12 +7817,33 @@
     "fg": -0.98,
     "ft": 0.96
    },
+   "c": {
+    "pts": "#D1A9AE",
+    "reb": "#ED6762",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#8BD2B0",
+    "fg": "#E08685",
+    "ft": "#7ED4A9"
+   },
+   "s": {
+    "pts": "13",
+    "reb": "0",
+    "ast": "1",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "3",
+    "fg": "3/10",
+    "ft": "4/4"
+   },
    "line": "13/0/1 1stl 3×3 · 3-10 FG, 4-4 FT",
    "compact": "13/0/1 1s 3t 3-10",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 113
+   "qualified": true,
+   "rank": 98
   },
   {
    "player_id": "4066457",
@@ -5081,12 +7875,33 @@
     "fg": -1.13,
     "ft": -0.25
    },
+   "c": {
+    "pts": "#A7CDC1",
+    "reb": "#D3A5A9",
+    "ast": "#BDCACE",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#E37E7C",
+    "ft": "#CDB3B9"
+   },
+   "s": {
+    "pts": "19",
+    "reb": "4",
+    "ast": "4",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "7/19",
+    "ft": "3/4"
+   },
    "line": "19/4/4 2×3 · 7-19 FG, 3-4 FT",
    "compact": "19/4/4 2t 7-19",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 114
+   "qualified": true,
+   "rank": 99
   },
   {
    "player_id": "4278049",
@@ -5118,12 +7933,33 @@
     "fg": -0.48,
     "ft": -0.72
    },
+   "c": {
+    "pts": "#E77471",
+    "reb": "#8FD1B3",
+    "ast": "#E8736F",
+    "stl": "#87D2AE",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#D4A3A7",
+    "ft": "#DA9496"
+   },
+   "s": {
+    "pts": "5",
+    "reb": "8",
+    "ast": "0",
+    "stl": "2",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "2/6",
+    "ft": "1/2"
+   },
    "line": "5/8/0 2stl 1blk · 2-6 FG, 1-2 FT",
    "compact": "5/8/0 2s 1b 2-6",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 115
+   "qualified": true,
+   "rank": 100
   },
   {
    "player_id": "4900671",
@@ -5155,12 +7991,33 @@
     "fg": -0.11,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#D1A9AE",
+    "reb": "#E18483",
+    "ast": "#BDCACE",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#C9BDC4",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "13",
+    "reb": "2",
+    "ast": "4",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "5/11",
+    "ft": "2/2"
+   },
    "line": "13/2/4 1×3 · 5-11 FG, 2-2 FT",
    "compact": "13/2/4 1t 5-11",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 116
+   "qualified": true,
+   "rank": 101
   },
   {
    "player_id": "4066218",
@@ -5192,12 +8049,33 @@
     "fg": -0.38,
     "ft": -1.93
    },
+   "c": {
+    "pts": "#D1A9AE",
+    "reb": "#D3A5A9",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#8BD2B0",
+    "fg": "#D1A9AE",
+    "ft": "#F4564E"
+   },
+   "s": {
+    "pts": "13",
+    "reb": "4",
+    "ast": "1",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "3",
+    "fg": "5/12",
+    "ft": "0/2"
+   },
    "line": "13/4/1 1stl 1blk 3×3 · 5-12 FG, 0-2 FT",
    "compact": "13/4/1 1s 1b 3t 5-12",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 117
+   "qualified": true,
+   "rank": 102
   },
   {
    "player_id": "3914044",
@@ -5229,12 +8107,33 @@
     "fg": -0.15,
     "ft": -0.72
    },
+   "c": {
+    "pts": "#D79B9D",
+    "reb": "#DA9495",
+    "ast": "#CFAFB5",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#CABAC1",
+    "ft": "#DA9496"
+   },
+   "s": {
+    "pts": "11",
+    "reb": "3",
+    "ast": "3",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "4/9",
+    "ft": "1/2"
+   },
    "line": "11/3/3 1stl 2×3 · 4-9 FG, 1-2 FT",
    "compact": "11/3/3 1s 2t 4-9",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 118
+   "qualified": true,
+   "rank": 103
   },
   {
    "player_id": "5175643",
@@ -5266,12 +8165,33 @@
     "fg": -1.05,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EC6864",
+    "reb": "#E77572",
+    "ast": "#8AD2B0",
+    "stl": "#DF8787",
+    "blk": "#65D79B",
+    "tpm": "#D3A4A8",
+    "fg": "#E18281",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "3",
+    "reb": "1",
+    "ast": "6",
+    "stl": "0",
+    "blk": "2",
+    "tpm": "1",
+    "fg": "1/6",
+    "ft": "0/0"
+   },
    "line": "3/1/6 2blk 1×3 · 1-6 FG, 0-0 FT",
    "compact": "3/1/6 2b 1t 1-6",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 119
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4278355",
@@ -5303,12 +8223,33 @@
     "fg": 0.63,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E08786",
+    "reb": "#E18483",
+    "ast": "#CFAFB5",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#92D1B5",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "8",
+    "reb": "2",
+    "ast": "3",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "3/4",
+    "ft": "0/0"
+   },
    "line": "8/2/3 2×3 · 3-4 FG, 0-0 FT",
    "compact": "8/2/3 2t 3-4",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 120
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4712896",
@@ -5340,12 +8281,33 @@
     "fg": -0.65,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#D4A2A5",
+    "reb": "#B7CBCA",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#D8999B",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "12",
+    "reb": "6",
+    "ast": "2",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "5/13",
+    "ft": "0/0"
+   },
    "line": "12/6/2 2×3 · 5-13 FG, 0-0 FT",
    "compact": "12/6/2 2t 5-13",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 121
+   "qualified": true,
+   "rank": 104
   },
   {
    "player_id": "4066372",
@@ -5377,12 +8339,33 @@
     "fg": -0.45,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#8FD1B3",
+    "ast": "#A1CEBD",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#D3A5A9",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "8",
+    "ast": "5",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "3/8",
+    "ft": "0/0"
+   },
    "line": "6/8/5 · 3-8 FG, 0-0 FT",
    "compact": "6/8/5 3-8",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 122
+   "qualified": true,
+   "rank": 105
   },
   {
    "player_id": "4397424",
@@ -5414,12 +8397,33 @@
     "fg": 0.96,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#D4A2A5",
+    "reb": "#CBB9C0",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#7ED4A9",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "12",
+    "reb": "5",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "5/7",
+    "ft": "2/2"
+   },
    "line": "12/5/0 · 5-7 FG, 2-2 FT",
    "compact": "12/5/0 5-7",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 123
+   "qualified": true,
+   "rank": 106
   },
   {
    "player_id": "4222252",
@@ -5451,12 +8455,33 @@
     "fg": -0.24,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#5ED996",
+    "ast": "#CFAFB5",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#CDB3B9",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "11",
+    "ast": "3",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "1/3",
+    "ft": "0/0"
+   },
    "line": "2/11/3 · 1-3 FG, 0-0 FT",
    "compact": "2/11/3 1-3",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 124
+   "qualified": true,
+   "rank": 107
   },
   {
    "player_id": "4065732",
@@ -5488,12 +8513,33 @@
     "fg": -0.98,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#DD8D8E",
+    "reb": "#E18483",
+    "ast": "#D8999B",
+    "stl": "#87D2AE",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#E08685",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "9",
+    "reb": "2",
+    "ast": "2",
+    "stl": "2",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "3/10",
+    "ft": "2/2"
+   },
    "line": "9/2/2 2stl 1×3 · 3-10 FG, 2-2 FT",
    "compact": "9/2/2 2s 1t 3-10",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 125
+   "qualified": true,
+   "rank": 108
   },
   {
    "player_id": "4065731",
@@ -5525,12 +8571,33 @@
     "fg": 0.69,
     "ft": 0.24
    },
+   "c": {
+    "pts": "#D4A2A5",
+    "reb": "#D3A5A9",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#8ED1B2",
+    "ft": "#ADCDC5"
+   },
+   "s": {
+    "pts": "12",
+    "reb": "4",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "5/8",
+    "ft": "1/1"
+   },
    "line": "12/4/0 1×3 · 5-8 FG, 1-1 FT",
    "compact": "12/4/0 1t 5-8",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 126
+   "qualified": true,
+   "rank": 109
   },
   {
    "player_id": "5149077",
@@ -5562,12 +8629,33 @@
     "fg": 0.12,
     "ft": -0.25
    },
+   "c": {
+    "pts": "#D79B9D",
+    "reb": "#CBB9C0",
+    "ast": "#BDCACE",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#B6CBCA",
+    "ft": "#CDB3B9"
+   },
+   "s": {
+    "pts": "11",
+    "reb": "5",
+    "ast": "4",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "4/8",
+    "ft": "3/4"
+   },
    "line": "11/5/4 · 4-8 FG, 3-4 FT",
    "compact": "11/5/4 4-8",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 127
+   "qualified": true,
+   "rank": 110
   },
   {
    "player_id": "4683771",
@@ -5599,12 +8687,33 @@
     "fg": 0.63,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#DA9495",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#92D1B5",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "3",
+    "ast": "2",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "3/4",
+    "ft": "0/0"
+   },
    "line": "6/3/2 1blk · 3-4 FG, 0-0 FT",
    "compact": "6/3/2 1b 3-4",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 128
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4396971",
@@ -5636,12 +8745,33 @@
     "fg": -1.82,
     "ft": 0.96
    },
+   "c": {
+    "pts": "#DD8D8E",
+    "reb": "#DA9495",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#D3A4A8",
+    "fg": "#F25B54",
+    "ft": "#7ED4A9"
+   },
+   "s": {
+    "pts": "9",
+    "reb": "3",
+    "ast": "1",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "1",
+    "fg": "2/11",
+    "ft": "4/4"
+   },
    "line": "9/3/1 1stl 1blk 1×3 · 2-11 FG, 4-4 FT",
    "compact": "9/3/1 1s 1b 1t 2-11",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 129
+   "qualified": true,
+   "rank": 111
   },
   {
    "player_id": "4351852",
@@ -5673,12 +8803,33 @@
     "fg": 0.03,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#CBB9C0",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#C0CACF",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "5",
+    "ast": "1",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "1/2",
+    "ft": "0/0"
+   },
    "line": "2/5/1 1stl 1blk · 1-2 FG, 0-0 FT",
    "compact": "2/5/1 1s 1b 1-2",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 130
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4873153",
@@ -5710,12 +8861,33 @@
     "fg": 0.63,
     "ft": 0.96
    },
+   "c": {
+    "pts": "#DA9495",
+    "reb": "#DA9495",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#92D1B5",
+    "ft": "#7ED4A9"
+   },
+   "s": {
+    "pts": "10",
+    "reb": "3",
+    "ast": "1",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "3/4",
+    "ft": "4/4"
+   },
    "line": "10/3/1 · 3-4 FG, 4-4 FT",
    "compact": "10/3/1 3-4",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 131
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4432582",
@@ -5747,12 +8919,33 @@
     "fg": 0.36,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E2807F",
+    "reb": "#ED6762",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#65D79B",
+    "tpm": "#D3A4A8",
+    "fg": "#A4CEBF",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "7",
+    "reb": "0",
+    "ast": "0",
+    "stl": "0",
+    "blk": "2",
+    "tpm": "1",
+    "fg": "3/5",
+    "ft": "0/0"
+   },
    "line": "7/0/0 2blk 1×3 · 3-5 FG, 0-0 FT",
    "compact": "7/0/0 2b 1t 3-5",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 132
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "5174983",
@@ -5784,12 +8977,33 @@
     "fg": 0.39,
     "ft": -3.86
    },
+   "c": {
+    "pts": "#D4A2A5",
+    "reb": "#8FD1B3",
+    "ast": "#D8999B",
+    "stl": "#C7C1C9",
+    "blk": "#65D79B",
+    "tpm": "#E28180",
+    "fg": "#A2CEBE",
+    "ft": "#FF3B30"
+   },
+   "s": {
+    "pts": "12",
+    "reb": "8",
+    "ast": "2",
+    "stl": "1",
+    "blk": "2",
+    "tpm": "0",
+    "fg": "4/7",
+    "ft": "4/9"
+   },
    "line": "12/8/2 1stl 2blk · 4-7 FG, 4-9 FT",
    "compact": "12/8/2 1s 2b 4-7",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 133
+   "qualified": true,
+   "rank": 112
   },
   {
    "player_id": "5061568",
@@ -5821,12 +9035,33 @@
     "fg": -0.51,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#E77471",
+    "reb": "#A1CEBE",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#D4A1A5",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "5",
+    "reb": "7",
+    "ast": "2",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "1/4",
+    "ft": "2/2"
+   },
    "line": "5/7/2 1×3 · 1-4 FG, 2-2 FT",
    "compact": "5/7/2 1t 1-4",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 134
+   "qualified": true,
+   "rank": 113
   },
   {
    "player_id": "4348700",
@@ -5858,12 +9093,33 @@
     "fg": 0.6,
     "ft": 0.24
    },
+   "c": {
+    "pts": "#E77471",
+    "reb": "#E77572",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#65D79B",
+    "tpm": "#E28180",
+    "fg": "#94D0B6",
+    "ft": "#ADCDC5"
+   },
+   "s": {
+    "pts": "5",
+    "reb": "1",
+    "ast": "0",
+    "stl": "0",
+    "blk": "2",
+    "tpm": "0",
+    "fg": "2/2",
+    "ft": "1/1"
+   },
    "line": "5/1/0 2blk · 2-2 FG, 1-1 FT",
    "compact": "5/1/0 2b 2-2",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 135
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "3133626",
@@ -5895,12 +9151,33 @@
     "fg": -0.18,
     "ft": -2.65
    },
+   "c": {
+    "pts": "#DA9495",
+    "reb": "#E77572",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#65D79B",
+    "tpm": "#8BD2B0",
+    "fg": "#CBB8BF",
+    "ft": "#FF3B30"
+   },
+   "s": {
+    "pts": "10",
+    "reb": "1",
+    "ast": "1",
+    "stl": "1",
+    "blk": "2",
+    "tpm": "3",
+    "fg": "3/7",
+    "ft": "1/4"
+   },
    "line": "10/1/1 1stl 2blk 3×3 · 3-7 FG, 1-4 FT",
    "compact": "10/1/1 1s 2b 3t 3-7",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 136
+   "qualified": true,
+   "rank": 114
   },
   {
    "player_id": "4277811",
@@ -5932,12 +9209,33 @@
     "fg": 0.93,
     "ft": -0.72
    },
+   "c": {
+    "pts": "#DD8D8E",
+    "reb": "#DA9495",
+    "ast": "#D8999B",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#80D3AA",
+    "ft": "#DA9496"
+   },
+   "s": {
+    "pts": "9",
+    "reb": "3",
+    "ast": "2",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "4/5",
+    "ft": "1/2"
+   },
    "line": "9/3/2 1stl · 4-5 FG, 1-2 FT",
    "compact": "9/3/2 1s 4-5",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 137
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "2991139",
@@ -5969,12 +9267,33 @@
     "fg": 0.06,
     "ft": -0.72
    },
+   "c": {
+    "pts": "#E77471",
+    "reb": "#E18483",
+    "ast": "#BDCACE",
+    "stl": "#87D2AE",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#BCCACD",
+    "ft": "#DA9496"
+   },
+   "s": {
+    "pts": "5",
+    "reb": "2",
+    "ast": "4",
+    "stl": "2",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "2/4",
+    "ft": "1/2"
+   },
    "line": "5/2/4 2stl · 2-4 FG, 1-2 FT",
    "compact": "5/2/4 2s 2-4",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 138
+   "qualified": true,
+   "rank": 115
   },
   {
    "player_id": "4873090",
@@ -6006,12 +9325,33 @@
     "fg": 0.09,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#DA9495",
+    "ast": "#CFAFB5",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#B9CBCC",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "3",
+    "ast": "3",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "3/6",
+    "ft": "0/0"
+   },
    "line": "6/3/3 1stl · 3-6 FG, 0-0 FT",
    "compact": "6/3/3 1s 3-6",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 139
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4278594",
@@ -6043,12 +9383,33 @@
     "fg": -1.31,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#EA6E6A",
+    "reb": "#CBB9C0",
+    "ast": "#D8999B",
+    "stl": "#87D2AE",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#E77471",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "4",
+    "reb": "5",
+    "ast": "2",
+    "stl": "2",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "1/7",
+    "ft": "2/2"
+   },
    "line": "4/5/2 2stl · 1-7 FG, 2-2 FT",
    "compact": "4/5/2 2s 1-7",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 140
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4698719",
@@ -6080,12 +9441,33 @@
     "fg": 0.6,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E77471",
+    "reb": "#E18483",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#D3A4A8",
+    "fg": "#94D0B6",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "5",
+    "reb": "2",
+    "ast": "0",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "1",
+    "fg": "2/2",
+    "ft": "0/0"
+   },
    "line": "5/2/0 1blk 1×3 · 2-2 FG, 0-0 FT",
    "compact": "5/2/0 1b 1t 2-2",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 141
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "5060701",
@@ -6117,12 +9499,33 @@
     "fg": -0.48,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EA6E6A",
+    "reb": "#CBB9C0",
+    "ast": "#CFAFB5",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#D4A3A7",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "4",
+    "reb": "5",
+    "ast": "3",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "2/6",
+    "ft": "0/0"
+   },
    "line": "4/5/3 1stl · 2-6 FG, 0-0 FT",
    "compact": "4/5/3 1s 2-6",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 142
+   "qualified": true,
+   "rank": 116
   },
   {
    "player_id": "4684806",
@@ -6154,12 +9557,33 @@
     "fg": 0.12,
     "ft": -1.45
    },
+   "c": {
+    "pts": "#D4A2A5",
+    "reb": "#D3A5A9",
+    "ast": "#E8736F",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#B6CBCA",
+    "ft": "#EA6D69"
+   },
+   "s": {
+    "pts": "12",
+    "reb": "4",
+    "ast": "0",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "4/8",
+    "ft": "2/4"
+   },
    "line": "12/4/0 1stl 2×3 · 4-8 FG, 2-4 FT",
    "compact": "12/4/0 1s 2t 4-8",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 143
+   "qualified": true,
+   "rank": 117
   },
   {
    "player_id": "4431767",
@@ -6191,12 +9615,33 @@
     "fg": 0.09,
     "ft": 0.24
    },
+   "c": {
+    "pts": "#E2807F",
+    "reb": "#CBB9C0",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#B9CBCC",
+    "ft": "#ADCDC5"
+   },
+   "s": {
+    "pts": "7",
+    "reb": "5",
+    "ast": "2",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "3/6",
+    "ft": "1/1"
+   },
    "line": "7/5/2 · 3-6 FG, 1-1 FT",
    "compact": "7/5/2 3-6",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 144
+   "qualified": true,
+   "rank": 118
   },
   {
    "player_id": "5211176",
@@ -6228,12 +9673,33 @@
     "fg": 0.06,
     "ft": 0.24
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#E77572",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#D3A4A8",
+    "fg": "#BCCACD",
+    "ft": "#ADCDC5"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "1",
+    "ast": "1",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "1",
+    "fg": "2/4",
+    "ft": "1/1"
+   },
    "line": "6/1/1 1blk 1×3 · 2-4 FG, 1-1 FT",
    "compact": "6/1/1 1b 1t 2-4",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 145
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "5175647",
@@ -6265,12 +9731,33 @@
     "fg": 0.3,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EC6864",
+    "reb": "#E77572",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#D3A4A8",
+    "fg": "#A8CDC2",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "3",
+    "reb": "1",
+    "ast": "2",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "1",
+    "fg": "1/1",
+    "ft": "0/0"
+   },
    "line": "3/1/2 1blk 1×3 · 1-1 FG, 0-0 FT",
    "compact": "3/1/2 1b 1t 1-1",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 146
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4278039",
@@ -6302,12 +9789,33 @@
     "fg": -2.06,
     "ft": 0.72
    },
+   "c": {
+    "pts": "#DD8D8E",
+    "reb": "#E18483",
+    "ast": "#CFAFB5",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#F74F47",
+    "ft": "#8DD1B2"
+   },
+   "s": {
+    "pts": "9",
+    "reb": "2",
+    "ast": "3",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "3/14",
+    "ft": "3/3"
+   },
    "line": "9/2/3 1stl 1blk · 3-14 FG, 3-3 FT",
    "compact": "9/2/3 1s 1b 3-14",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 147
+   "qualified": true,
+   "rank": 119
   },
   {
    "player_id": "4592979",
@@ -6339,12 +9847,33 @@
     "fg": -0.21,
     "ft": 0.96
    },
+   "c": {
+    "pts": "#E08786",
+    "reb": "#E18483",
+    "ast": "#CFAFB5",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#CCB6BC",
+    "ft": "#7ED4A9"
+   },
+   "s": {
+    "pts": "8",
+    "reb": "2",
+    "ast": "3",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "2/5",
+    "ft": "4/4"
+   },
    "line": "8/2/3 · 2-5 FG, 4-4 FT",
    "compact": "8/2/3 2-5",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 148
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "3157465",
@@ -6376,12 +9905,33 @@
     "fg": -0.71,
     "ft": 1.2
    },
+   "c": {
+    "pts": "#D4A2A5",
+    "reb": "#E77572",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#DA9597",
+    "ft": "#71D6A1"
+   },
+   "s": {
+    "pts": "12",
+    "reb": "1",
+    "ast": "1",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "3/9",
+    "ft": "5/5"
+   },
    "line": "12/1/1 1×3 · 3-9 FG, 5-5 FT",
    "compact": "12/1/1 1t 3-9",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 149
+   "qualified": true,
+   "rank": 120
   },
   {
    "player_id": "4602025",
@@ -6413,12 +9963,33 @@
     "fg": 0.36,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#B7CBCA",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#A4CEBF",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "6",
+    "ast": "1",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "3/5",
+    "ft": "0/0"
+   },
    "line": "6/6/1 · 3-5 FG, 0-0 FT",
    "compact": "6/6/1 3-5",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 150
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "3907498",
@@ -6450,12 +10021,33 @@
     "fg": -0.24,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#E77572",
+    "ast": "#E8736F",
+    "stl": "#87D2AE",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#CDB3B9",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "1",
+    "ast": "0",
+    "stl": "2",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "1/3",
+    "ft": "0/0"
+   },
    "line": "2/1/0 2stl 1blk · 1-3 FG, 0-0 FT",
    "compact": "2/1/0 2s 1b 1-3",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 151
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4397784",
@@ -6487,12 +10079,33 @@
     "fg": 0.66,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#DA9495",
+    "reb": "#DA9495",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#90D1B4",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "10",
+    "reb": "3",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "4/6",
+    "ft": "2/2"
+   },
    "line": "10/3/0 · 4-6 FG, 2-2 FT",
    "compact": "10/3/0 4-6",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 152
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4431675",
@@ -6524,12 +10137,33 @@
     "fg": 0.3,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#D3A5A9",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#A8CDC2",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "4",
+    "ast": "1",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "1/1",
+    "ft": "0/0"
+   },
    "line": "2/4/1 1blk · 1-1 FG, 0-0 FT",
    "compact": "2/4/1 1b 1-1",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 153
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4702177",
@@ -6561,12 +10195,33 @@
     "fg": -0.98,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E08786",
+    "reb": "#D3A5A9",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#E08685",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "8",
+    "reb": "4",
+    "ast": "2",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "3/10",
+    "ft": "0/0"
+   },
    "line": "8/4/2 2×3 · 3-10 FG, 0-0 FT",
    "compact": "8/4/2 2t 3-10",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 154
+   "qualified": true,
+   "rank": 121
   },
   {
    "player_id": "4781746",
@@ -6598,12 +10253,33 @@
     "fg": -0.51,
     "ft": -0.72
    },
+   "c": {
+    "pts": "#EA6E6A",
+    "reb": "#DA9495",
+    "ast": "#E08585",
+    "stl": "#87D2AE",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#D4A1A5",
+    "ft": "#DA9496"
+   },
+   "s": {
+    "pts": "4",
+    "reb": "3",
+    "ast": "1",
+    "stl": "2",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "1/4",
+    "ft": "1/2"
+   },
    "line": "4/3/1 2stl 1×3 · 1-4 FG, 1-2 FT",
    "compact": "4/3/1 2s 1t 1-4",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 155
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4432808",
@@ -6635,12 +10311,33 @@
     "fg": 0.9,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#DA9495",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#82D3AB",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "3",
+    "ast": "1",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "3/3",
+    "ft": "0/0"
+   },
    "line": "6/3/1 · 3-3 FG, 0-0 FT",
    "compact": "6/3/1 3-3",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 156
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4397020",
@@ -6672,12 +10369,33 @@
     "fg": -0.71,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E2807F",
+    "reb": "#ED6762",
+    "ast": "#E08585",
+    "stl": "#87D2AE",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#DA9597",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "7",
+    "reb": "0",
+    "ast": "1",
+    "stl": "2",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "3/9",
+    "ft": "0/0"
+   },
    "line": "7/0/1 2stl 1×3 · 3-9 FG, 0-0 FT",
    "compact": "7/0/1 2s 1t 3-9",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 157
+   "qualified": true,
+   "rank": 122
   },
   {
    "player_id": "4898371",
@@ -6709,12 +10427,33 @@
     "fg": 0.33,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#E18483",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#A6CEC1",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "2",
+    "ast": "2",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "2/3",
+    "ft": "2/2"
+   },
    "line": "6/2/2 · 2-3 FG, 2-2 FT",
    "compact": "6/2/2 2-3",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 158
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "2580365",
@@ -6746,12 +10485,33 @@
     "fg": 0.33,
     "ft": 0.24
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#DA9495",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#A6CEC1",
+    "ft": "#ADCDC5"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "3",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "2/3",
+    "ft": "1/1"
+   },
    "line": "6/3/0 1×3 · 2-3 FG, 1-1 FT",
    "compact": "6/3/0 1t 2-3",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 159
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4592479",
@@ -6783,12 +10543,33 @@
     "fg": -1.35,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#CBB9C0",
+    "ast": "#D8999B",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#E8736F",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "5",
+    "ast": "2",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "0/5",
+    "ft": "0/0"
+   },
    "line": "0/5/2 1stl 1blk · 0-5 FG, 0-0 FT",
    "compact": "0/5/2 1s 1b 0-5",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 160
+   "qualified": true,
+   "rank": 123
   },
   {
    "player_id": "3064560",
@@ -6820,12 +10601,33 @@
     "fg": 0.03,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#EA6E6A",
+    "reb": "#DA9495",
+    "ast": "#E8736F",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#C0CACF",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "4",
+    "reb": "3",
+    "ast": "0",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "1/2",
+    "ft": "2/2"
+   },
    "line": "4/3/0 1stl · 1-2 FG, 2-2 FT",
    "compact": "4/3/0 1s 1-2",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 161
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4065778",
@@ -6857,12 +10659,33 @@
     "fg": -1.58,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EC6864",
+    "reb": "#CBB9C0",
+    "ast": "#CFAFB5",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#ED6662",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "3",
+    "reb": "5",
+    "ast": "3",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "1/8",
+    "ft": "0/0"
+   },
    "line": "3/5/3 1stl 1×3 · 1-8 FG, 0-0 FT",
    "compact": "3/5/3 1s 1t 1-8",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 162
+   "qualified": true,
+   "rank": 124
   },
   {
    "player_id": "4594326",
@@ -6894,12 +10717,33 @@
     "fg": -0.78,
     "ft": -0.72
    },
+   "c": {
+    "pts": "#EC6864",
+    "reb": "#A1CEBE",
+    "ast": "#E8736F",
+    "stl": "#87D2AE",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#DB9192",
+    "ft": "#DA9496"
+   },
+   "s": {
+    "pts": "3",
+    "reb": "7",
+    "ast": "0",
+    "stl": "2",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "1/5",
+    "ft": "1/2"
+   },
    "line": "3/7/0 2stl · 1-5 FG, 1-2 FT",
    "compact": "3/7/0 2s 1-5",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 163
+   "qualified": true,
+   "rank": 125
   },
   {
    "player_id": "4432446",
@@ -6931,12 +10775,33 @@
     "fg": -1.25,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#A1CEBE",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#E67775",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "7",
+    "ast": "1",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "3/11",
+    "ft": "0/0"
+   },
    "line": "6/7/1 1stl · 3-11 FG, 0-0 FT",
    "compact": "6/7/1 1s 3-11",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 164
+   "qualified": true,
+   "rank": 126
   },
   {
    "player_id": "4592691",
@@ -6968,12 +10833,33 @@
     "fg": -0.51,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#D3A5A9",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#D4A1A5",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "4",
+    "ast": "2",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "1/4",
+    "ft": "0/0"
+   },
    "line": "2/4/2 1blk · 1-4 FG, 0-0 FT",
    "compact": "2/4/2 1b 1-4",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 165
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "3137259",
@@ -7005,12 +10891,33 @@
     "fg": -0.48,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#ED6762",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#D4A3A7",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "0",
+    "ast": "1",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "2/6",
+    "ft": "0/0"
+   },
    "line": "6/0/1 1stl 2×3 · 2-6 FG, 0-0 FT",
    "compact": "6/0/1 1s 2t 2-6",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 166
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4433287",
@@ -7042,12 +10949,33 @@
     "fg": -2.0,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#D4A2A5",
+    "reb": "#DA9495",
+    "ast": "#CFAFB5",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#F5524B",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "12",
+    "reb": "3",
+    "ast": "3",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "5/18",
+    "ft": "0/0"
+   },
    "line": "12/3/3 2×3 · 5-18 FG, 0-0 FT",
    "compact": "12/3/3 2t 5-18",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 167
+   "qualified": true,
+   "rank": 127
   },
   {
    "player_id": "3134916",
@@ -7079,12 +11007,33 @@
     "fg": 0.3,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#EA6E6A",
+    "reb": "#ED6762",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#A8CDC2",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "4",
+    "reb": "0",
+    "ast": "1",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "1/1",
+    "ft": "2/2"
+   },
    "line": "4/0/1 1stl · 1-1 FG, 2-2 FT",
    "compact": "4/0/1 1s 1-1",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 168
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4397002",
@@ -7116,12 +11065,33 @@
     "fg": -1.22,
     "ft": -0.48
    },
+   "c": {
+    "pts": "#DA9495",
+    "reb": "#E18483",
+    "ast": "#D8999B",
+    "stl": "#87D2AE",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#E57977",
+    "ft": "#D4A3A6"
+   },
+   "s": {
+    "pts": "10",
+    "reb": "2",
+    "ast": "2",
+    "stl": "2",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "4/13",
+    "ft": "2/3"
+   },
    "line": "10/2/2 2stl · 4-13 FG, 2-3 FT",
    "compact": "10/2/2 2s 4-13",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 169
+   "qualified": true,
+   "rank": 128
   },
   {
    "player_id": "4432165",
@@ -7153,12 +11123,33 @@
     "fg": -1.05,
     "ft": -0.72
    },
+   "c": {
+    "pts": "#EA6E6A",
+    "reb": "#DA9495",
+    "ast": "#BDCACE",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#E18281",
+    "ft": "#DA9496"
+   },
+   "s": {
+    "pts": "4",
+    "reb": "3",
+    "ast": "4",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "1/6",
+    "ft": "1/2"
+   },
    "line": "4/3/4 1stl 1×3 · 1-6 FG, 1-2 FT",
    "compact": "4/3/4 1s 1t 1-6",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 170
+   "qualified": true,
+   "rank": 129
   },
   {
    "player_id": "4895758",
@@ -7190,12 +11181,33 @@
     "fg": -0.27,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#E18483",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#65D79B",
+    "tpm": "#E28180",
+    "fg": "#CEB1B7",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "2",
+    "ast": "0",
+    "stl": "0",
+    "blk": "2",
+    "tpm": "0",
+    "fg": "0/1",
+    "ft": "0/0"
+   },
    "line": "0/2/0 2blk · 0-1 FG, 0-0 FT",
    "compact": "0/2/0 2b 0-1",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 171
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4432181",
@@ -7227,12 +11239,33 @@
     "fg": -1.85,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#EA6E6A",
+    "reb": "#D3A5A9",
+    "ast": "#E08585",
+    "stl": "#87D2AE",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#F25953",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "4",
+    "reb": "4",
+    "ast": "1",
+    "stl": "2",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "1/9",
+    "ft": "2/2"
+   },
    "line": "4/4/1 2stl · 1-9 FG, 2-2 FT",
    "compact": "4/4/1 2s 1-9",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 172
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "2581018",
@@ -7264,12 +11297,33 @@
     "fg": -0.75,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#D3A5A9",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#DA9394",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "4",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "2/7",
+    "ft": "0/0"
+   },
    "line": "6/4/0 2×3 · 2-7 FG, 0-0 FT",
    "compact": "6/4/0 2t 2-7",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 173
+   "qualified": true,
+   "rank": 130
   },
   {
    "player_id": "4702670",
@@ -7301,12 +11355,33 @@
     "fg": 0.0,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#DA9495",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#C4C9D2",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "3",
+    "ast": "1",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "0/0",
+    "ft": "0/0"
+   },
    "line": "0/3/1 1blk · 0-0 FG, 0-0 FT",
    "compact": "0/3/1 1b 0-0",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 174
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "5211175",
@@ -7338,12 +11413,33 @@
     "fg": -0.18,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#E18483",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#CBB8BF",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "2",
+    "ast": "0",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "3/7",
+    "ft": "0/0"
+   },
    "line": "6/2/0 1blk · 3-7 FG, 0-0 FT",
    "compact": "6/2/0 1b 3-7",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 175
+   "qualified": true,
+   "rank": 131
   },
   {
    "player_id": "5060631",
@@ -7375,12 +11471,33 @@
     "fg": 0.0,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#ED6762",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#65D79B",
+    "tpm": "#E28180",
+    "fg": "#C4C9D2",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "0",
+    "ast": "0",
+    "stl": "0",
+    "blk": "2",
+    "tpm": "0",
+    "fg": "0/0",
+    "ft": "0/0"
+   },
    "line": "0/0/0 2blk · 0-0 FG, 0-0 FT",
    "compact": "0/0/0 2b 0-0",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 176
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4398207",
@@ -7412,12 +11529,33 @@
     "fg": 0.33,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EA6E6A",
+    "reb": "#E18483",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#A6CEC1",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "4",
+    "reb": "2",
+    "ast": "2",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "2/3",
+    "ft": "0/0"
+   },
    "line": "4/2/2 · 2-3 FG, 0-0 FT",
    "compact": "4/2/2 2-3",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 177
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4395723",
@@ -7449,12 +11587,33 @@
     "fg": -0.27,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#DA9495",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#CEB1B7",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "3",
+    "ast": "2",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/1",
+    "ft": "2/2"
+   },
    "line": "2/3/2 · 0-1 FG, 2-2 FT",
    "compact": "2/3/2 0-1",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 178
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4065813",
@@ -7486,12 +11645,33 @@
     "fg": -0.24,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#E18483",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#CDB3B9",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "2",
+    "ast": "1",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "1/3",
+    "ft": "0/0"
+   },
    "line": "2/2/1 1blk · 1-3 FG, 0-0 FT",
    "compact": "2/2/1 1b 1-3",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 179
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "3195",
@@ -7523,12 +11703,33 @@
     "fg": 0.3,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EC6864",
+    "reb": "#E77572",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#A8CDC2",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "3",
+    "reb": "1",
+    "ast": "1",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "1/1",
+    "ft": "0/0"
+   },
    "line": "3/1/1 1×3 · 1-1 FG, 0-0 FT",
    "compact": "3/1/1 1t 1-1",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 180
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4684272",
@@ -7560,12 +11761,33 @@
     "fg": -0.45,
     "ft": -0.72
    },
+   "c": {
+    "pts": "#E08786",
+    "reb": "#E18483",
+    "ast": "#E8736F",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#D3A5A9",
+    "ft": "#DA9496"
+   },
+   "s": {
+    "pts": "8",
+    "reb": "2",
+    "ast": "0",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "3/8",
+    "ft": "1/2"
+   },
    "line": "8/2/0 1stl 1×3 · 3-8 FG, 1-2 FT",
    "compact": "8/2/0 1s 1t 3-8",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 181
+   "qualified": true,
+   "rank": 132
   },
   {
    "player_id": "4601023",
@@ -7597,12 +11819,33 @@
     "fg": -0.21,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EA6E6A",
+    "reb": "#E18483",
+    "ast": "#CFAFB5",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#CCB6BC",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "4",
+    "reb": "2",
+    "ast": "3",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "2/5",
+    "ft": "0/0"
+   },
    "line": "4/2/3 · 2-5 FG, 0-0 FT",
    "compact": "4/2/3 2-5",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 182
+   "qualified": true,
+   "rank": 133
   },
   {
    "player_id": "4277956",
@@ -7634,12 +11877,33 @@
     "fg": -0.48,
     "ft": 0.24
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#ED6762",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#D4A3A7",
+    "ft": "#ADCDC5"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "0",
+    "ast": "2",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "2/6",
+    "ft": "1/1"
+   },
    "line": "6/0/2 1×3 · 2-6 FG, 1-1 FT",
    "compact": "6/0/2 1t 2-6",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 183
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4432185",
@@ -7671,12 +11935,33 @@
     "fg": 0.0,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#CBB9C0",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#C4C9D2",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "5",
+    "ast": "1",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/0",
+    "ft": "0/0"
+   },
    "line": "0/5/1 · 0-0 FG, 0-0 FT",
    "compact": "0/5/1 0-0",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 184
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "5106258",
@@ -7708,12 +11993,33 @@
     "fg": -0.24,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#E18483",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#CDB3B9",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "2",
+    "ast": "1",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "1/3",
+    "ft": "0/0"
+   },
    "line": "2/2/1 1stl · 1-3 FG, 0-0 FT",
    "compact": "2/2/1 1s 1-3",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 185
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "3064290",
@@ -7745,12 +12051,33 @@
     "fg": -0.51,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EC6864",
+    "reb": "#E18483",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#D4A1A5",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "3",
+    "reb": "2",
+    "ast": "2",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "1/4",
+    "ft": "0/0"
+   },
    "line": "3/2/2 1×3 · 1-4 FG, 0-0 FT",
    "compact": "3/2/2 1t 1-4",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 186
+   "qualified": true,
+   "rank": 134
   },
   {
    "player_id": "4702656",
@@ -7782,12 +12109,33 @@
     "fg": -0.11,
     "ft": -2.41
    },
+   "c": {
+    "pts": "#D4A2A5",
+    "reb": "#DA9495",
+    "ast": "#CFAFB5",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#C9BDC4",
+    "ft": "#FD3F35"
+   },
+   "s": {
+    "pts": "12",
+    "reb": "3",
+    "ast": "3",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "5/11",
+    "ft": "2/5"
+   },
    "line": "12/3/3 1stl · 5-11 FG, 2-5 FT",
    "compact": "12/3/3 1s 5-11",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 187
+   "qualified": true,
+   "rank": 135
   },
   {
    "player_id": "3913174",
@@ -7819,12 +12167,33 @@
     "fg": -0.48,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E77471",
+    "reb": "#E18483",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#D4A3A7",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "5",
+    "reb": "2",
+    "ast": "1",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "2/6",
+    "ft": "0/0"
+   },
    "line": "5/2/1 1×3 · 2-6 FG, 0-0 FT",
    "compact": "5/2/1 1t 2-6",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 188
+   "qualified": true,
+   "rank": 136
   },
   {
    "player_id": "4702384",
@@ -7856,12 +12225,33 @@
     "fg": -0.51,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#CBB9C0",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#D4A1A5",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "5",
+    "ast": "1",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "1/4",
+    "ft": "0/0"
+   },
    "line": "2/5/1 · 1-4 FG, 0-0 FT",
    "compact": "2/5/1 1-4",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 189
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4432810",
@@ -7893,12 +12283,33 @@
     "fg": -0.78,
     "ft": -0.97
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#CBB9C0",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#DB9192",
+    "ft": "#E08686"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "5",
+    "ast": "0",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "1/5",
+    "ft": "4/6"
+   },
    "line": "6/5/0 1blk · 1-5 FG, 4-6 FT",
    "compact": "6/5/0 1b 1-5",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 190
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4277848",
@@ -7930,12 +12341,33 @@
     "fg": 0.3,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#E18483",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#A8CDC2",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "2",
+    "ast": "1",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "1/1",
+    "ft": "0/0"
+   },
    "line": "2/2/1 · 1-1 FG, 0-0 FT",
    "compact": "2/2/1 1-1",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 191
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4683689",
@@ -7967,12 +12399,33 @@
     "fg": -0.24,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#CBB9C0",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#CDB3B9",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "5",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "1/3",
+    "ft": "0/0"
+   },
    "line": "2/5/0 · 1-3 FG, 0-0 FT",
    "compact": "2/5/0 1-3",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 192
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "5241364",
@@ -8004,12 +12457,33 @@
     "fg": -1.55,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#E18483",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#EC6863",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "2",
+    "ast": "1",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "2/10",
+    "ft": "2/2"
+   },
    "line": "6/2/1 1stl · 2-10 FG, 2-2 FT",
    "compact": "6/2/1 1s 2-10",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 193
+   "qualified": true,
+   "rank": 137
   },
   {
    "player_id": "3908845",
@@ -8041,12 +12515,33 @@
     "fg": -0.18,
     "ft": -1.45
    },
+   "c": {
+    "pts": "#E08786",
+    "reb": "#DA9495",
+    "ast": "#E08585",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#CBB8BF",
+    "ft": "#EA6D69"
+   },
+   "s": {
+    "pts": "8",
+    "reb": "3",
+    "ast": "1",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "3/7",
+    "ft": "2/4"
+   },
    "line": "8/3/1 1stl · 3-7 FG, 2-4 FT",
    "compact": "8/3/1 1s 3-7",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 194
+   "qualified": true,
+   "rank": 138
   },
   {
    "player_id": "3978",
@@ -8078,12 +12573,33 @@
     "fg": 0.06,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#ED6762",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#BCCACD",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "0",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "2/4",
+    "ft": "2/2"
+   },
    "line": "6/0/0 · 2-4 FG, 2-2 FT",
    "compact": "6/0/0 2-4",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 195
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "5061589",
@@ -8115,12 +12631,33 @@
     "fg": -1.05,
     "ft": -1.93
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#7ED4A9",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#E18281",
+    "ft": "#F4564E"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "9",
+    "ast": "1",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "1/6",
+    "ft": "0/2"
+   },
    "line": "2/9/1 1blk · 1-6 FG, 0-2 FT",
    "compact": "2/9/1 1b 1-6",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 196
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4397140",
@@ -8152,12 +12689,33 @@
     "fg": -1.35,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#CBB9C0",
+    "ast": "#CFAFB5",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#E8736F",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "5",
+    "ast": "3",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/5",
+    "ft": "0/0"
+   },
    "line": "0/5/3 · 0-5 FG, 0-0 FT",
    "compact": "0/5/3 0-5",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 197
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4432848",
@@ -8189,12 +12747,33 @@
     "fg": -1.28,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EA6E6A",
+    "reb": "#DA9495",
+    "ast": "#CFAFB5",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#E77673",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "4",
+    "reb": "3",
+    "ast": "3",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "2/9",
+    "ft": "0/0"
+   },
    "line": "4/3/3 · 2-9 FG, 0-0 FT",
    "compact": "4/3/3 2-9",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 198
+   "qualified": true,
+   "rank": 139
   },
   {
    "player_id": "4684208",
@@ -8226,12 +12805,33 @@
     "fg": 0.03,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#ED6762",
+    "ast": "#E8736F",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#C0CACF",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "0",
+    "ast": "0",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "1/2",
+    "ft": "0/0"
+   },
    "line": "2/0/0 1stl · 1-2 FG, 0-0 FT",
    "compact": "2/0/0 1s 1-2",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 199
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4277951",
@@ -8263,12 +12863,33 @@
     "fg": 0.0,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#ED6762",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#C4C9D2",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "0",
+    "ast": "0",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "0/0",
+    "ft": "0/0"
+   },
    "line": "0/0/0 1blk · 0-0 FG, 0-0 FT",
    "compact": "0/0/0 1b 0-0",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 200
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4432586",
@@ -8300,12 +12921,33 @@
     "fg": 0.0,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#ED6762",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#A4CEBF",
+    "tpm": "#E28180",
+    "fg": "#C4C9D2",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "0",
+    "ast": "0",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "0/0",
+    "ft": "0/0"
+   },
    "line": "0/0/0 1blk · 0-0 FG, 0-0 FT",
    "compact": "0/0/0 1b 0-0",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 201
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4431679",
@@ -8337,12 +12979,33 @@
     "fg": -0.27,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#E18483",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#CEB1B7",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "2",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/1",
+    "ft": "2/2"
+   },
    "line": "2/2/0 · 0-1 FG, 2-2 FT",
    "compact": "2/2/0 0-1",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 202
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4397449",
@@ -8374,12 +13037,33 @@
     "fg": 0.33,
     "ft": -1.69
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#E77572",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#A6CEC1",
+    "ft": "#EF615C"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "1",
+    "ast": "2",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "2/3",
+    "ft": "1/3"
+   },
    "line": "6/1/2 1×3 · 2-3 FG, 1-3 FT",
    "compact": "6/1/2 1t 2-3",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 203
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "5099752",
@@ -8411,12 +13095,33 @@
     "fg": -0.27,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#DA9495",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#CEB1B7",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "3",
+    "ast": "1",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/1",
+    "ft": "0/0"
+   },
    "line": "0/3/1 · 0-1 FG, 0-0 FT",
    "compact": "0/3/1 0-1",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 204
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "6578",
@@ -8448,12 +13153,33 @@
     "fg": -0.81,
     "ft": 0.96
    },
+   "c": {
+    "pts": "#EA6E6A",
+    "reb": "#ED6762",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#DC9090",
+    "ft": "#7ED4A9"
+   },
+   "s": {
+    "pts": "4",
+    "reb": "0",
+    "ast": "1",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/3",
+    "ft": "4/4"
+   },
    "line": "4/0/1 · 0-3 FG, 4-4 FT",
    "compact": "4/0/1 0-3",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 205
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4593841",
@@ -8485,12 +13211,33 @@
     "fg": -0.24,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#DA9495",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#CDB3B9",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "3",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "1/3",
+    "ft": "0/0"
+   },
    "line": "2/3/0 · 1-3 FG, 0-0 FT",
    "compact": "2/3/0 1-3",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 206
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4896372",
@@ -8522,12 +13269,33 @@
     "fg": -0.24,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#E18483",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#CDB3B9",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "2",
+    "ast": "1",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "1/3",
+    "ft": "0/0"
+   },
    "line": "2/2/1 · 1-3 FG, 0-0 FT",
    "compact": "2/2/1 1-3",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 207
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4278077",
@@ -8559,12 +13327,33 @@
     "fg": 0.0,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#DA9495",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#C4C9D2",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "3",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/0",
+    "ft": "0/0"
+   },
    "line": "0/3/0 · 0-0 FG, 0-0 FT",
    "compact": "0/3/0 0-0",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 208
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "2993874",
@@ -8596,12 +13385,33 @@
     "fg": -0.24,
     "ft": -1.93
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#DA9495",
+    "ast": "#CFAFB5",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#CDB3B9",
+    "ft": "#F4564E"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "3",
+    "ast": "3",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "1/3",
+    "ft": "0/2"
+   },
    "line": "2/3/3 1stl · 1-3 FG, 0-2 FT",
    "compact": "2/3/3 1s 1-3",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 209
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4431690",
@@ -8633,12 +13443,33 @@
     "fg": 0.3,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#E77572",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#A8CDC2",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "1",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "1/1",
+    "ft": "0/0"
+   },
    "line": "2/1/0 · 1-1 FG, 0-0 FT",
    "compact": "2/1/0 1-1",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 210
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4279318",
@@ -8670,12 +13501,33 @@
     "fg": -1.08,
     "ft": 0.48
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#DA9495",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#E2817F",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "3",
+    "ast": "1",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/4",
+    "ft": "2/2"
+   },
    "line": "2/3/1 · 0-4 FG, 2-2 FT",
    "compact": "2/3/1 0-4",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 211
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4277869",
@@ -8707,12 +13559,33 @@
     "fg": -0.27,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#E77572",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#CEB1B7",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "1",
+    "ast": "2",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/1",
+    "ft": "0/0"
+   },
    "line": "0/1/2 · 0-1 FG, 0-0 FT",
    "compact": "0/1/2 0-1",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 212
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "5105977",
@@ -8744,12 +13617,33 @@
     "fg": -0.54,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#E77572",
+    "ast": "#E8736F",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#D59FA3",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "1",
+    "ast": "0",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/2",
+    "ft": "0/0"
+   },
    "line": "0/1/0 1stl · 0-2 FG, 0-0 FT",
    "compact": "0/1/0 1s 0-2",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 213
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "2596112",
@@ -8781,12 +13675,33 @@
     "fg": -0.27,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#DA9495",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#CEB1B7",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "3",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/1",
+    "ft": "0/0"
+   },
    "line": "0/3/0 · 0-1 FG, 0-0 FT",
    "compact": "0/3/0 0-1",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 214
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "6478",
@@ -8818,12 +13733,33 @@
     "fg": -0.45,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#E77572",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#D3A5A9",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "1",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "3/8",
+    "ft": "0/0"
+   },
    "line": "6/1/0 · 3-8 FG, 0-0 FT",
    "compact": "6/1/0 3-8",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 215
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4433629",
@@ -8855,12 +13791,33 @@
     "fg": -1.01,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EA6E6A",
+    "reb": "#E77572",
+    "ast": "#D8999B",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#E18483",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "4",
+    "reb": "1",
+    "ast": "2",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "2/8",
+    "ft": "0/0"
+   },
    "line": "4/1/2 · 2-8 FG, 0-0 FT",
    "compact": "4/1/2 2-8",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 216
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "5041953",
@@ -8892,12 +13849,33 @@
     "fg": 0.0,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#E77572",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#C4C9D2",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "1",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/0",
+    "ft": "0/0"
+   },
    "line": "0/1/0 · 0-0 FG, 0-0 FT",
    "compact": "0/1/0 0-0",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 217
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4596528",
@@ -8929,12 +13907,33 @@
     "fg": 0.03,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#EF635D",
+    "reb": "#ED6762",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#C0CACF",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "0",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "1/2",
+    "ft": "0/0"
+   },
    "line": "2/0/0 · 1-2 FG, 0-0 FT",
    "compact": "2/0/0 1-2",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 218
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4432737",
@@ -8966,12 +13965,33 @@
     "fg": -0.54,
     "ft": -0.25
    },
+   "c": {
+    "pts": "#EC6864",
+    "reb": "#E77572",
+    "ast": "#E08585",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#D59FA3",
+    "ft": "#CDB3B9"
+   },
+   "s": {
+    "pts": "3",
+    "reb": "1",
+    "ast": "1",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/2",
+    "ft": "3/4"
+   },
    "line": "3/1/1 · 0-2 FG, 3-4 FT",
    "compact": "3/1/1 0-2",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 219
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "5164559",
@@ -9003,12 +14023,33 @@
     "fg": -1.08,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#E77572",
+    "ast": "#E8736F",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#E2817F",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "1",
+    "ast": "0",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/4",
+    "ft": "0/0"
+   },
    "line": "0/1/0 1stl · 0-4 FG, 0-0 FT",
    "compact": "0/1/0 1s 0-4",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 220
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4593125",
@@ -9040,12 +14081,33 @@
     "fg": 0.0,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#ED6762",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#C4C9D2",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "0",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/0",
+    "ft": "0/0"
+   },
    "line": "0/0/0 · 0-0 FG, 0-0 FT",
    "compact": "0/0/0 0-0",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 221
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4280245",
@@ -9077,12 +14139,33 @@
     "fg": 0.0,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#ED6762",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#C4C9D2",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "0",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/0",
+    "ft": "0/0"
+   },
    "line": "0/0/0 · 0-0 FG, 0-0 FT",
    "compact": "0/0/0 0-0",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 222
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4592714",
@@ -9114,12 +14197,33 @@
     "fg": 0.0,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#ED6762",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#C4C9D2",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "0",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/0",
+    "ft": "0/0"
+   },
    "line": "0/0/0 · 0-0 FG, 0-0 FT",
    "compact": "0/0/0 0-0",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 223
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4997526",
@@ -9151,12 +14255,33 @@
     "fg": 0.09,
     "ft": -3.85
    },
+   "c": {
+    "pts": "#E2807F",
+    "reb": "#DA9495",
+    "ast": "#BDCACE",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#B9CBCC",
+    "ft": "#FF3B30"
+   },
+   "s": {
+    "pts": "7",
+    "reb": "3",
+    "ast": "4",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "3/6",
+    "ft": "0/4"
+   },
    "line": "7/3/4 1×3 · 3-6 FG, 0-4 FT",
    "compact": "7/3/4 1t 3-6",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 224
+   "qualified": true,
+   "rank": 140
   },
   {
    "player_id": "4433144",
@@ -9188,12 +14313,33 @@
     "fg": -0.54,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#E77572",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#D59FA3",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "1",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/2",
+    "ft": "0/0"
+   },
    "line": "0/1/0 · 0-2 FG, 0-0 FT",
    "compact": "0/1/0 0-2",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 225
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4066268",
@@ -9225,12 +14371,33 @@
     "fg": -0.54,
     "ft": 0.0
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#E77572",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#D59FA3",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "1",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/2",
+    "ft": "0/0"
+   },
    "line": "0/1/0 · 0-2 FG, 0-0 FT",
    "compact": "0/1/0 0-2",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 226
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4431684",
@@ -9262,12 +14429,33 @@
     "fg": -0.54,
     "ft": -1.93
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#DA9495",
+    "ast": "#E8736F",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#D59FA3",
+    "ft": "#F4564E"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "3",
+    "ast": "0",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/2",
+    "ft": "0/2"
+   },
    "line": "0/3/0 1stl · 0-2 FG, 0-2 FT",
    "compact": "0/3/0 1s 0-2",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 227
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "4433174",
@@ -9299,12 +14487,33 @@
     "fg": 0.0,
     "ft": -1.93
    },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#E77572",
+    "ast": "#E8736F",
+    "stl": "#C7C1C9",
+    "blk": "#D99799",
+    "tpm": "#E28180",
+    "fg": "#C4C9D2",
+    "ft": "#F4564E"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "1",
+    "ast": "0",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/0",
+    "ft": "0/2"
+   },
    "line": "0/1/0 1stl · 0-0 FG, 0-2 FT",
    "compact": "0/1/0 1s 0-0",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 228
+   "qualified": false,
+   "rank": null
   },
   {
    "player_id": "3136196",
@@ -9336,12 +14545,33 @@
     "fg": -1.58,
     "ft": -1.45
    },
+   "c": {
+    "pts": "#E77471",
+    "reb": "#DA9495",
+    "ast": "#E8736F",
+    "stl": "#DF8787",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#ED6662",
+    "ft": "#EA6D69"
+   },
+   "s": {
+    "pts": "5",
+    "reb": "3",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "1/8",
+    "ft": "2/4"
+   },
    "line": "5/3/0 1×3 · 1-8 FG, 2-4 FT",
    "compact": "5/3/0 1t 1-8",
    "mine": false,
    "fa": null,
    "owner": null,
-   "rank": 229
+   "qualified": true,
+   "rank": 141
   }
  ],
  "widget": {

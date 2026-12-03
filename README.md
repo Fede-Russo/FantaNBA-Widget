@@ -17,6 +17,14 @@ post "top performers" basati su Basketball Monster. Pubblica:
 3. Per ogni prestazione: z-score per categoria; FG% e FT% sono pesati sul volume
    (`realizzati − media_lega × tentati`), così 1/1 non vale come 12/15.
 4. Valore = media degli 8 z-score. Indicativamente: oltre +1.0 = grande serata, +2 = enorme.
+5. Top, Flop e Free agent considerano solo chi ha giocato almeno 20 minuti
+   (`"min_minutes"` in `config.json`). La tua squadra mostra comunque tutti i tuoi giocatori;
+   chi è sotto soglia non ha posizione in classifica.
+
+**Colori**: ogni numero è colorato in base al suo impatto sulla categoria. Grigio = neutro,
+verde/rosso sempre più accesi man mano che l'impatto cresce; il colore è pieno da ±2.5 z-score.
+Esempio: 13/13 ai liberi è verde pieno, 0/4 rosso acceso, 0/0 grigio. Nella tua squadra i totali
+sono colorati con la somma degli impatti dei tuoi giocatori.
 
 Le baseline si ricalcolano ogni mattina, quindi si adattano alla stagione.
 
@@ -69,9 +77,14 @@ KWGT (Kustom Widget Maker, Play Store) legge `widget.json` da internet e lo impa
    `$wg("https://<tuo-utente>.github.io/fanta-nba-nightly/widget.json", json, .title)$`
 3. Aggiungi un **Testo** per la classifica, una riga per giocatore (da `.lines[0]` a `.lines[8]`):
    `$wg("https://<tuo-utente>.github.io/fanta-nba-nightly/widget.json", json, .lines[0])$`
-   Usa un font monospazio per tenere allineate le colonne. Per un layout più curato,
-   i campi separati sono in `.top[0].n` (nome), `.top[0].l` (riga), `.top[0].v` (valore),
-   `.top[0].mine` (tuo giocatore), `.top[0].fa` (free agent).
+   Usa un font monospazio per tenere allineate le colonne. Le righe pronte non hanno colori.
+   Per un layout più curato con i **numeri colorati**, usa i campi separati:
+   - `.top[0].n` nome, `.top[0].t` squadra, `.top[0].m` minuti, `.top[0].v` valore
+   - `.top[0].s.pts`, `.s.reb`, `.s.ast`, `.s.stl`, `.s.blk`, `.s.tpm`, `.s.fg`, `.s.ft`: i numeri
+   - `.top[0].c.pts`, `.c.reb`, …: il colore esadecimale di ciascun numero (es. `#2EE07A`).
+     In KWGT imposta il colore del testo con una formula: `$wg(URL, json, .top[0].c.ft)$`
+   - `.top[0].vc` colore del valore, `.top[0].mine` tuo giocatore, `.top[0].fa` free agent
+   - lo stesso schema vale per `.flop`.
 4. **Touch → Open link** verso la pagina `index.html` per aprire il dettaglio.
 
 Nelle righe pronte: `★` = tuo giocatore, `+` = free agent; `5s 1b 7t` = rubate, stoppate, triple;

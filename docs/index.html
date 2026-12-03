@@ -34,15 +34,21 @@
   .tag.fa { background: #2b4a7a; color: #cfe0ff; }
   .val { font-weight: 700; font-variant-numeric: tabular-nums; font-size: 17px; }
   .val.p { color: var(--pos); } .val.n { color: var(--neg); }
-  .line { grid-column: 2 / 4; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
-  .cats { grid-column: 2 / 4; display: grid; grid-template-columns: repeat(8, 1fr); gap: 3px; margin-top: 4px; }
-  .cat { font-size: 10px; text-align: center; border-radius: 4px; padding: 2px 0; color: var(--text); }
-  .cat b { display: block; font-size: 11px; font-variant-numeric: tabular-nums; }
+  .stats { grid-column: 2 / 4; display: grid; grid-template-columns: repeat(6, 1fr) 1.35fr 1.35fr;
+           gap: 2px; margin-top: 4px; }
+  .st { text-align: center; padding: 3px 0; border-radius: 6px; }
+  .st span { display: block; font-size: 10px; color: var(--muted); letter-spacing: .02em; }
+  .st b { display: block; font-size: 16px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .legend { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 12px;
+            margin: 6px 4px 2px; }
+  .legend i { flex: 1; height: 6px; border-radius: 3px; max-width: 160px;
+              background: linear-gradient(90deg, #FF3B30, #C4C9D2, #2EE07A); }
   .empty { color: var(--muted); text-align: center; padding: 40px 16px; }
   .totals { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 8px 0 4px; }
   .tot { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px; text-align: center; }
   .tot span { display: block; color: var(--muted); font-size: 11px; }
   .tot b { font-size: 17px; font-variant-numeric: tabular-nums; }
+  .rank.na { font-size: 12px; }
   .game { display: flex; justify-content: space-between; background: var(--card); border: 1px solid var(--line);
           border-radius: 10px; padding: 10px 14px; margin: 6px 0; font-variant-numeric: tabular-nums; }
   .game .w { font-weight: 700; }
@@ -65,52 +71,49 @@
 <footer id="foot"></footer>
 
 <script>
-const CATS = [["pts","PTS"],["reb","REB"],["ast","AST"],["stl","STL"],["blk","BLK"],["tpm","3PM"],["fg","FG%"],["ft","FT%"]];
+const CATS = [["pts","PTS"],["reb","REB"],["ast","AST"],["stl","STL"],["blk","BLK"],["tpm","3PM"],["fg","FG"],["ft","FT"]];
 let data = null, tab = "top";
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const sign = (v, d = 2) => { const s = v.toFixed(d); return /^-0\.0+$/.test(s) ? s.slice(1) : (v > 0 ? "+" : "") + s; };
 
-function catColor(z) {
-  const a = Math.min(Math.abs(z) / 3, 1) * 0.85;
-  return z >= 0 ? `rgba(63,182,124,${a})` : `rgba(229,96,79,${a})`;
-}
-
 function playerRow(p, idx) {
   const tags = (p.mine ? '<span class="tag mine">MIO</span>' : "") +
                (p.fa ? '<span class="tag fa">FA</span>' : "");
-  const cats = CATS.map(([k, l]) =>
-    `<div class="cat" style="background:${catColor(p.z[k])}">${l}<b>${sign(p.z[k], 1)}</b></div>`).join("");
+  // Ogni numero ha il colore del suo impatto (calcolato dallo script: grigio = neutro).
+  const stats = CATS.map(([k, l]) =>
+    `<div class="st" title="impatto ${sign(p.z[k], 1)}"><span>${l}</span><b style="color:${p.c[k]}">${esc(p.s[k])}</b></div>`).join("");
+  const rank = idx ?? `<span title="meno di ${data.min_minutes} minuti">–</span>`;
   return `<div class="row">
-    <div class="rank">${idx}</div>
+    <div class="rank${idx == null ? " na" : ""}">${rank}</div>
     <div class="name">${esc(p.name)}<small>${esc(p.team)} vs ${esc(p.opp)} · ${p.min}'</small>${tags}</div>
     <div class="val ${p.value >= 0 ? "p" : "n"}">${sign(p.value)}</div>
-    <div class="line">${esc(p.line)}</div>
-    <div class="cats">${cats}</div>
+    <div class="stats">${stats}</div>
   </div>`;
 }
 
+const LEGEND = `<div class="legend">impatto sulla categoria <span>−</span><i></i><span>+</span></div>`;
+
 function list(players, empty, ranked = true) {
   if (!players.length) return `<div class="empty">${empty}</div>`;
-  return players.map((p, i) => playerRow(p, ranked ? p.rank : i + 1)).join("");
+  return LEGEND + players.map((p, i) => playerRow(p, ranked ? p.rank : i + 1)).join("");
 }
 
 function render() {
   const m = document.getElementById("main");
   if (!data) return;
   if (tab === "top") m.innerHTML = list(data.top, "Nessuna partita finita.");
-  if (tab === "flops") m.innerHTML = list(data.flops, "Nessun flop da segnalare.");
+  if (tab === "flops") m.innerHTML = list(data.flops, "Nessun flop da segnalare.", false);
   if (tab === "fa") m.innerHTML = data.league_connected
       ? list(data.free_agents, "Nessun free agent rilevante stanotte.")
       : `<div class="empty">Collega la lega ESPN (vedi README) per vedere i free agent.</div>`;
   if (tab === "mine") {
     const t = data.my_team.totals;
+    const pct = (m, a) => a ? `${(m / a * 100).toFixed(1)}<small style="color:var(--muted);font-size:11px;font-weight:400"> ${m}/${a}</small>` : "–";
+    const tile = (k, l, v) => `<div class="tot"><span>${l}</span><b style="color:${t.c[k]}">${v}</b></div>`;
     const totals = t ? `<div class="totals">
-        <div class="tot"><span>PTS</span><b>${t.pts}</b></div><div class="tot"><span>REB</span><b>${t.reb}</b></div>
-        <div class="tot"><span>AST</span><b>${t.ast}</b></div><div class="tot"><span>3PM</span><b>${t.tpm}</b></div>
-        <div class="tot"><span>STL</span><b>${t.stl}</b></div><div class="tot"><span>BLK</span><b>${t.blk}</b></div>
-        <div class="tot"><span>FG%</span><b>${t.fg_pct != null ? (t.fg_pct * 100).toFixed(1) : "–"}</b></div>
-        <div class="tot"><span>FT%</span><b>${t.ft_pct != null ? (t.ft_pct * 100).toFixed(1) : "–"}</b></div>
+        ${tile("pts", "PTS", t.pts)}${tile("reb", "REB", t.reb)}${tile("ast", "AST", t.ast)}${tile("tpm", "3PM", t.tpm)}
+        ${tile("stl", "STL", t.stl)}${tile("blk", "BLK", t.blk)}${tile("fg", "FG%", pct(t.fgm, t.fga))}${tile("ft", "FT%", pct(t.ftm, t.fta))}
       </div>` : "";
     m.innerHTML = totals + list(data.my_team.players, "Nessun tuo giocatore in campo stanotte.");
   }
@@ -140,7 +143,7 @@ fetch(night ? `nights/${encodeURIComponent(night)}.json` : "nightly.json", {cach
     document.getElementById("title").textContent =
       "La notte del " + n.toLocaleDateString("it-IT", {weekday: "long", day: "numeric", month: "long"});
     document.getElementById("sub").textContent =
-      `${d.games_final}/${d.games_total} partite finite · valore 8-cat (media z-score)` +
+      `${d.games_final}/${d.games_total} partite finite · valore 8-cat · top e flop con almeno ${d.min_minutes}'` +
       (d.my_team_name ? ` · ${d.my_team_name}` : "");
     const upd = new Date(d.generated_at);
     document.getElementById("foot").textContent =
