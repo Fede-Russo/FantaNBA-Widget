@@ -224,7 +224,7 @@ def write_log(rows: list[dict]) -> None:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     rows = sorted(rows, key=lambda r: (r["date"], r["game_id"], r["team"], -r["min"]))
     with SEASON_LOG.open("w", newline="", encoding="utf-8") as fh:
-        w = csv.DictWriter(fh, fieldnames=LOG_FIELDS)
+        w = csv.DictWriter(fh, fieldnames=LOG_FIELDS, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
 
