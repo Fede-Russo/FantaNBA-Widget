@@ -103,13 +103,13 @@ Ogni file widget contiene anche il widget **già impaginato in un unico testo**:
 2. Nel campo del testo metti (squadra scelta dal Global `squadra`, lega demo):
 
 ```
-$wg("https://fede-russo.github.io/FantaNBA-Widget/demo/widget/" + gv(squadra) + ".json", json, ".rich")$
+$wg("https://fede-russo.github.io/FantaNBA-Widget/demo/widget/" + gv(squadra) + ".json?h=" + df(yyyyMMddHH), json, ".rich")$
 ```
 
    oppure, senza Global, la tua squadra:
 
 ```
-$wg("https://fede-russo.github.io/FantaNBA-Widget/widget.json", json, ".rich")$
+$wg("https://fede-russo.github.io/FantaNBA-Widget/widget.json?h=" + df(yyyyMMddHH), json, ".rich")$
 ```
 
 3. Font **monospazio** (es. Roboto Mono, Ubuntu Mono, Source Code Pro) per le colonne allineate;
@@ -118,10 +118,16 @@ $wg("https://fede-russo.github.io/FantaNBA-Widget/widget.json", json, ".rich")$
 
 Se vedi comparire i `[c=#…]` come testo, sostituisci `.rich` con `.text`.
 
+**Perché `?h=" + df(yyyyMMddHH)`**: KWGT conserva i file scaricati e non li riscarica subito.
+Aggiungendo data e ora all'indirizzo, ogni ora l'indirizzo cambia e KWGT scarica i dati nuovi
+(GitHub Pages ignora la parte dopo `?`). Senza, il widget può restare fermo alla notte prima.
+Se KWGT dice "No results for path: $['rich']", sta usando una copia vecchia del file:
+la formula con `?h=` risolve.
+
 ### Primo test (5 minuti)
 1. Aggiungi un widget KWGT alla home e toccalo per aprire l'editor.
 2. Aggiungi un elemento **Testo** con la formula:
-   `$wg("https://fede-russo.github.io/FantaNBA-Widget/widget.json", json, ".title")$`
+   `$wg("https://fede-russo.github.io/FantaNBA-Widget/widget.json?h=" + df(yyyyMMddHH), json, ".title")$`
    Se compare "Notte … · N partite", funziona.
 3. Aggiungi altri testi con `".lines[0]"`, `".lines[1]"`, … (font monospazio).
 
@@ -150,13 +156,13 @@ Per la lega demo l'indirizzo è
 Il titolo diventa:
 
 ```
-$wg("https://fede-russo.github.io/FantaNBA-Widget/demo/widget/" + gv(squadra) + ".json", json, ".title")$
+$wg("https://fede-russo.github.io/FantaNBA-Widget/demo/widget/" + gv(squadra) + ".json?h=" + df(yyyyMMddHH), json, ".title")$
 ```
 
 La prima riga della classifica:
 
 ```
-$wg("https://fede-russo.github.io/FantaNBA-Widget/demo/widget/" + gv(squadra) + ".json", json, ".lines[0]")$
+$wg("https://fede-russo.github.io/FantaNBA-Widget/demo/widget/" + gv(squadra) + ".json?h=" + df(yyyyMMddHH), json, ".lines[0]")$
 ```
 
 Prima prova di controllo, in un Testo: `$gv(squadra)$` deve mostrare la sigla scelta.
