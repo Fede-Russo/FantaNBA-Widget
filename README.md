@@ -1,5 +1,9 @@
 # Fanta NBA · La notte
 
+- Pagina: https://fede-russo.github.io/FantaNBA-Widget/
+- Widget (la tua squadra): https://fede-russo.github.io/FantaNBA-Widget/widget.json
+- Lega di esempio, per le prove: https://fede-russo.github.io/FantaNBA-Widget/demo/
+
 Ogni mattina calcola le migliori (e peggiori) prestazioni della notte NBA con un valore
 **8 categorie** (PTS, REB, AST, STL, BLK, 3PM, FG%, FT%, senza palle perse), nello stile dei
 post "top performers" basati su Basketball Monster. Pubblica:
@@ -31,9 +35,9 @@ Le baseline si ricalcolano ogni mattina, quindi si adattano alla stagione.
 
 ## Messa online (una volta sola)
 
-1. Crea un repository su GitHub (es. `fanta-nba-nightly`) e carica questa cartella.
+1. Il progetto vive nel repository `Fede-Russo/FantaNBA-Widget` (pubblico).
 2. **Settings → Pages**: "Deploy from a branch", branch `main`, cartella `/docs`.
-   La pagina sarà su `https://<tuo-utente>.github.io/fanta-nba-nightly/`.
+   La pagina sarà su `https://fede-russo.github.io/FantaNBA-Widget/`.
    Con un account gratuito Pages richiede un repository **pubblico**: i segreti restano
    comunque privati, ma la classifica (e chi sono i tuoi giocatori) è visibile a chi ha il link.
 3. **Settings → Actions → General → Workflow permissions**: "Read and write permissions".
@@ -89,6 +93,20 @@ Nota sulla sintassi: in KWGT l'indirizzo e il percorso JSON vanno **tra virgolet
 es. `$wg("https://…/widget.json", json, ".title")$`. Se l'indirizzo arriva da un Global si scrive
 `gv(squadra)` senza virgolette.
 
+### Primo test (5 minuti)
+1. Aggiungi un widget KWGT alla home e toccalo per aprire l'editor.
+2. Aggiungi un elemento **Testo** con la formula:
+   `$wg("https://fede-russo.github.io/FantaNBA-Widget/widget.json", json, ".title")$`
+   Se compare "Notte … · N partite", funziona.
+3. Aggiungi altri testi con `".lines[0]"`, `".lines[1]"`, … (font monospazio).
+
+### Provare il cambio squadra senza ESPN: la lega demo
+In `docs/demo/` c'è una lega **di fantasia** (4 squadre con roster inventati, statistiche vere
+della notte). L'elenco con gli indirizzi da mettere nel Global `squadra` è in
+https://fede-russo.github.io/FantaNBA-Widget/demo/widget/teams.json
+La lega demo non si aggiorna da sola: serve solo per costruire e provare il widget.
+Quando colleghi la tua lega usa gli indirizzi di `widget/teams.json` (senza `demo/`).
+
 ### File disponibili
 - `widget.json`: la tua squadra (quella del cookie SWID).
 - `widget/team-<id>.json`: uno per ogni squadra della lega, stessa struttura.
@@ -100,7 +118,7 @@ es. `$wg("https://…/widget.json", json, ".title")$`. Se l'indirizzo arriva da 
 2. Scheda **Globals** → **+** → tipo **Lista**, nome `squadra`.
    Per ogni squadra aggiungi una voce: etichetta = nome della squadra,
    valore = il suo `url` preso da `widget/teams.json`
-   (es. `https://<tuo-utente>.github.io/fanta-nba-nightly/widget/team-3.json`).
+   (es. `https://fede-russo.github.io/FantaNBA-Widget/widget/team-3.json`).
 3. Aggiungi un secondo Global di tipo **Lista**, nome `pagina`, con le stesse voci ma come valore
    il campo `page` della squadra (serve per aprire la pagina giusta al tocco).
 4. In tutte le formule usa `gv(squadra)` come indirizzo, per esempio:

@@ -1,0 +1,518 @@
+{
+ "title": "Notte 02/12 · 11 partite",
+ "updated": "20:41",
+ "lines": [
+  " 1   L. Doncic LAL  45/12/11 5s 1b 7t 13-25  +1.91",
+  " 2 ★ V. Wembanyama SA  34/11/5 2s 2b 3t 11-19  +1.16",
+  " 3   C. Flagg DAL  28/8/10 5s 2b 1t 10-24  +1.07",
+  " 4 + J. Murray DEN  39/3/3 1s 1b 7t 14-23  +0.98",
+  " 5 + T. Maxey PHI  26/11/7 4s 1t 7-18  +0.87",
+  " 6 + S. Gilgeous-Alexander OKC  33/7/8 3s 2t 9-25  +0.81",
+  " 7   N. Jokic DEN  18/13/11 1s 2b 1t 6-11  +0.80",
+  " 8 + K. Ware MIL  18/13/2 3s 2b 7-9  +0.78",
+  "Flop: T. Lyles MIN  5/3/0 1t 1-8  -1.06",
+  "Pick & Pizza: 13 in campo, valore -3.26"
+ ],
+ "top": [
+  {
+   "n": "L. Doncic",
+   "t": "LAL",
+   "m": 38,
+   "l": "45/12/11 5s 1b 7t 13-25",
+   "v": "+1.91",
+   "vc": "#2EE07A",
+   "s": {
+    "pts": "45",
+    "reb": "12",
+    "ast": "11",
+    "stl": "5",
+    "blk": "1",
+    "tpm": "7",
+    "fg": "13/25",
+    "ft": "12/15"
+   },
+   "c": {
+    "pts": "#2EE07A",
+    "reb": "#50DB8E",
+    "ast": "#2EE07A",
+    "stl": "#2EE07A",
+    "blk": "#A4CEBF",
+    "tpm": "#2EE07A",
+    "fg": "#90D1B3",
+    "ft": "#C5C6CF"
+   },
+   "mine": false,
+   "fa": false
+  },
+  {
+   "n": "V. Wembanyama",
+   "t": "SA",
+   "m": 35,
+   "l": "34/11/5 2s 2b 3t 11-19",
+   "v": "+1.16",
+   "vc": "#4ADC8A",
+   "s": {
+    "pts": "34",
+    "reb": "11",
+    "ast": "5",
+    "stl": "2",
+    "blk": "2",
+    "tpm": "3",
+    "fg": "11/19",
+    "ft": "9/10"
+   },
+   "c": {
+    "pts": "#44DD87",
+    "reb": "#5ED996",
+    "ast": "#A1CEBD",
+    "stl": "#87D2AE",
+    "blk": "#65D79B",
+    "tpm": "#8BD2B0",
+    "fg": "#74D5A3",
+    "ft": "#71D6A1"
+   },
+   "mine": true,
+   "fa": false
+  },
+  {
+   "n": "C. Flagg",
+   "t": "DAL",
+   "m": 40,
+   "l": "28/8/10 5s 2b 1t 10-24",
+   "v": "+1.07",
+   "vc": "#52DB8F",
+   "s": {
+    "pts": "28",
+    "reb": "8",
+    "ast": "10",
+    "stl": "5",
+    "blk": "2",
+    "tpm": "1",
+    "fg": "10/24",
+    "ft": "7/8"
+   },
+   "c": {
+    "pts": "#68D79C",
+    "reb": "#8FD1B3",
+    "ast": "#3FDD84",
+    "stl": "#2EE07A",
+    "blk": "#65D79B",
+    "tpm": "#D3A4A8",
+    "fg": "#DB9293",
+    "ft": "#8DD1B2"
+   },
+   "mine": false,
+   "fa": false
+  },
+  {
+   "n": "J. Murray",
+   "t": "DEN",
+   "m": 36,
+   "l": "39/3/3 1s 1b 7t 14-23",
+   "v": "+0.98",
+   "vc": "#59D993",
+   "s": {
+    "pts": "39",
+    "reb": "3",
+    "ast": "3",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "7",
+    "fg": "14/23",
+    "ft": "4/4"
+   },
+   "c": {
+    "pts": "#2EE07A",
+    "reb": "#DA9495",
+    "ast": "#CFAFB5",
+    "stl": "#C7C1C9",
+    "blk": "#A4CEBF",
+    "tpm": "#2EE07A",
+    "fg": "#52DB8F",
+    "ft": "#7ED4A9"
+   },
+   "mine": false,
+   "fa": true
+  },
+  {
+   "n": "T. Maxey",
+   "t": "PHI",
+   "m": 33,
+   "l": "26/11/7 4s 1t 7-18",
+   "v": "+0.87",
+   "vc": "#63D899",
+   "s": {
+    "pts": "26",
+    "reb": "11",
+    "ast": "7",
+    "stl": "4",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "7/18",
+    "ft": "11/11"
+   },
+   "c": {
+    "pts": "#75D5A3",
+    "reb": "#5ED996",
+    "ast": "#76D5A4",
+    "stl": "#2EE07A",
+    "blk": "#D99799",
+    "tpm": "#D3A4A8",
+    "fg": "#DD8D8D",
+    "ft": "#2EE07A"
+   },
+   "mine": false,
+   "fa": true
+  },
+  {
+   "n": "S. Gilgeous-Alexander",
+   "t": "OKC",
+   "m": 36,
+   "l": "33/7/8 3s 2t 9-25",
+   "v": "+0.81",
+   "vc": "#68D79C",
+   "s": {
+    "pts": "33",
+    "reb": "7",
+    "ast": "8",
+    "stl": "3",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "9/25",
+    "ft": "13/13"
+   },
+   "c": {
+    "pts": "#49DC8A",
+    "reb": "#A1CEBE",
+    "ast": "#63D899",
+    "stl": "#56DA91",
+    "blk": "#D99799",
+    "tpm": "#B5CBC9",
+    "fg": "#ED6560",
+    "ft": "#2EE07A"
+   },
+   "mine": false,
+   "fa": true
+  },
+  {
+   "n": "N. Jokic",
+   "t": "DEN",
+   "m": 39,
+   "l": "18/13/11 1s 2b 1t 6-11",
+   "v": "+0.80",
+   "vc": "#69D79D",
+   "s": {
+    "pts": "18",
+    "reb": "13",
+    "ast": "11",
+    "stl": "1",
+    "blk": "2",
+    "tpm": "1",
+    "fg": "6/11",
+    "ft": "5/6"
+   },
+   "c": {
+    "pts": "#B0CCC6",
+    "reb": "#41DD85",
+    "ast": "#2EE07A",
+    "stl": "#C7C1C9",
+    "blk": "#65D79B",
+    "tpm": "#D3A4A8",
+    "fg": "#9ECFBB",
+    "ft": "#AECCC5"
+   },
+   "mine": false,
+   "fa": false
+  },
+  {
+   "n": "K. Ware",
+   "t": "MIL",
+   "m": 30,
+   "l": "18/13/2 3s 2b 7-9",
+   "v": "+0.78",
+   "vc": "#6BD79E",
+   "s": {
+    "pts": "18",
+    "reb": "13",
+    "ast": "2",
+    "stl": "3",
+    "blk": "2",
+    "tpm": "0",
+    "fg": "7/9",
+    "ft": "4/4"
+   },
+   "c": {
+    "pts": "#B0CCC6",
+    "reb": "#41DD85",
+    "ast": "#D8999B",
+    "stl": "#56DA91",
+    "blk": "#65D79B",
+    "tpm": "#E28180",
+    "fg": "#5DD996",
+    "ft": "#7ED4A9"
+   },
+   "mine": false,
+   "fa": true
+  }
+ ],
+ "flop": {
+  "n": "T. Lyles",
+  "t": "MIN",
+  "m": 20,
+  "l": "5/3/0 1t 1-8",
+  "v": "-1.06",
+  "vc": "#F15D57",
+  "s": {
+   "pts": "5",
+   "reb": "3",
+   "ast": "0",
+   "stl": "0",
+   "blk": "0",
+   "tpm": "1",
+   "fg": "1/8",
+   "ft": "2/4"
+  },
+  "c": {
+   "pts": "#E77471",
+   "reb": "#DA9495",
+   "ast": "#E8736F",
+   "stl": "#DF8787",
+   "blk": "#D99799",
+   "tpm": "#D3A4A8",
+   "fg": "#ED6662",
+   "ft": "#EA6D69"
+  },
+  "mine": true,
+  "fa": false
+ },
+ "team": {
+  "id": 4,
+  "name": "Pick & Pizza",
+  "abbrev": "PIZZ",
+  "played": 13,
+  "roster_size": 13,
+  "value": "-3.26",
+  "vc": "#F25B55",
+  "totals": {
+   "pts": 168,
+   "reb": 53,
+   "ast": 40,
+   "stl": 13,
+   "blk": 5,
+   "tpm": 16,
+   "fgm": 55,
+   "fga": 130,
+   "ftm": 42,
+   "fta": 52,
+   "s": {
+    "fg": "42.3",
+    "ft": "80.8"
+   },
+   "c": {
+    "pts": "#86D3AD",
+    "reb": "#FF3B30",
+    "ast": "#DC8E8F",
+    "stl": "#DC8E8F",
+    "blk": "#FF3B30",
+    "tpm": "#DC8E8F",
+    "fg": "#FF3B30",
+    "ft": "#86D3AD"
+   },
+   "rank": {
+    "pts": 2,
+    "reb": 4,
+    "ast": 3,
+    "stl": 3,
+    "blk": 4,
+    "tpm": 3,
+    "fg": 4,
+    "ft": 2
+   },
+   "rank_of": 4
+  },
+  "players": [
+   {
+    "n": "V. Wembanyama",
+    "t": "SA",
+    "m": 35,
+    "l": "34/11/5 2s 2b 3t 11-19",
+    "v": "+1.16",
+    "vc": "#4ADC8A",
+    "s": {
+     "pts": "34",
+     "reb": "11",
+     "ast": "5",
+     "stl": "2",
+     "blk": "2",
+     "tpm": "3",
+     "fg": "11/19",
+     "ft": "9/10"
+    },
+    "c": {
+     "pts": "#44DD87",
+     "reb": "#5ED996",
+     "ast": "#A1CEBD",
+     "stl": "#87D2AE",
+     "blk": "#65D79B",
+     "tpm": "#8BD2B0",
+     "fg": "#74D5A3",
+     "ft": "#71D6A1"
+    },
+    "mine": true,
+    "fa": false
+   },
+   {
+    "n": "D. Booker",
+    "t": "PHX",
+    "m": 35,
+    "l": "31/5/4 1s 3t 10-20",
+    "v": "+0.24",
+    "vc": "#A1CEBE",
+    "s": {
+     "pts": "31",
+     "reb": "5",
+     "ast": "4",
+     "stl": "1",
+     "blk": "0",
+     "tpm": "3",
+     "fg": "10/20",
+     "ft": "8/10"
+    },
+    "c": {
+     "pts": "#55DA91",
+     "reb": "#CBB9C0",
+     "ast": "#BDCACE",
+     "stl": "#C7C1C9",
+     "blk": "#D99799",
+     "tpm": "#8BD2B0",
+     "fg": "#A8CDC1",
+     "ft": "#C5C7D0"
+    },
+    "mine": true,
+    "fa": false
+   },
+   {
+    "n": "C. White",
+    "t": "CHA",
+    "m": 30,
+    "l": "25/3/4 1s 4t 8-18",
+    "v": "+0.23",
+    "vc": "#A3CEBE",
+    "s": {
+     "pts": "25",
+     "reb": "3",
+     "ast": "4",
+     "stl": "1",
+     "blk": "0",
+     "tpm": "4",
+     "fg": "8/18",
+     "ft": "5/5"
+    },
+    "c": {
+     "pts": "#7BD4A7",
+     "reb": "#DA9495",
+     "ast": "#BDCACE",
+     "stl": "#C7C1C9",
+     "blk": "#D99799",
+     "tpm": "#68D79C",
+     "fg": "#CFB0B5",
+     "ft": "#71D6A1"
+    },
+    "mine": true,
+    "fa": false
+   },
+   {
+    "n": "A. Thompson",
+    "t": "DET",
+    "m": 33,
+    "l": "11/4/6 1s 2b 3-5",
+    "v": "+0.07",
+    "vc": "#B7CBCA",
+    "s": {
+     "pts": "11",
+     "reb": "4",
+     "ast": "6",
+     "stl": "1",
+     "blk": "2",
+     "tpm": "0",
+     "fg": "3/5",
+     "ft": "5/6"
+    },
+    "c": {
+     "pts": "#D79B9D",
+     "reb": "#D3A5A9",
+     "ast": "#8AD2B0",
+     "stl": "#C7C1C9",
+     "blk": "#65D79B",
+     "tpm": "#E28180",
+     "fg": "#A4CEBF",
+     "ft": "#AECCC5"
+    },
+    "mine": true,
+    "fa": false
+   },
+   {
+    "n": "I. Zubac",
+    "t": "IND",
+    "m": 19,
+    "l": "12/4/2 1s 4-4",
+    "v": "-0.16",
+    "vc": "#CEB1B7",
+    "s": {
+     "pts": "12",
+     "reb": "4",
+     "ast": "2",
+     "stl": "1",
+     "blk": "0",
+     "tpm": "0",
+     "fg": "4/4",
+     "ft": "4/4"
+    },
+    "c": {
+     "pts": "#D4A2A5",
+     "reb": "#D3A5A9",
+     "ast": "#D8999B",
+     "stl": "#C7C1C9",
+     "blk": "#D99799",
+     "tpm": "#E28180",
+     "fg": "#71D6A1",
+     "ft": "#7ED4A9"
+    },
+    "mine": true,
+    "fa": false
+   },
+   {
+    "n": "D. Garland",
+    "t": "LAC",
+    "m": 20,
+    "l": "8/3/8 1t 2-9",
+    "v": "-0.36",
+    "vc": "#D79C9E",
+    "s": {
+     "pts": "8",
+     "reb": "3",
+     "ast": "8",
+     "stl": "0",
+     "blk": "0",
+     "tpm": "1",
+     "fg": "2/9",
+     "ft": "3/3"
+    },
+    "c": {
+     "pts": "#E08786",
+     "reb": "#DA9495",
+     "ast": "#63D899",
+     "stl": "#DF8787",
+     "blk": "#D99799",
+     "tpm": "#D3A4A8",
+     "fg": "#E77673",
+     "ft": "#8DD1B2"
+    },
+    "mine": true,
+    "fa": false
+   }
+  ]
+ },
+ "my_value": "-3.26",
+ "my_count": 13
+}

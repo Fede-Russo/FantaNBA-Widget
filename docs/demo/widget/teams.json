@@ -1,0 +1,41 @@
+{
+ "site": "https://fede-russo.github.io/FantaNBA-Widget/demo/",
+ "teams": [
+  {
+   "id": 1,
+   "name": "Demo Ballers",
+   "abbrev": "DEMO",
+   "mine": true,
+   "file": "widget/team-1.json",
+   "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/team-1.json",
+   "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=1"
+  },
+  {
+   "id": 4,
+   "name": "Pick & Pizza",
+   "abbrev": "PIZZ",
+   "mine": false,
+   "file": "widget/team-4.json",
+   "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/team-4.json",
+   "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=4"
+  },
+  {
+   "id": 2,
+   "name": "Splash Bros Brianza",
+   "abbrev": "SBB",
+   "mine": false,
+   "file": "widget/team-2.json",
+   "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/team-2.json",
+   "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=2"
+  },
+  {
+   "id": 3,
+   "name": "Tanking Totti",
+   "abbrev": "TOT",
+   "mine": false,
+   "file": "widget/team-3.json",
+   "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/team-3.json",
+   "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=3"
+  }
+ ]
+}

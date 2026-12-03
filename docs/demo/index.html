@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f1115">
+<title>Fanta NBA · La notte</title>
+<style>
+  :root {
+    --bg: #0f1115; --card: #181b22; --line: #262a33; --text: #e8eaee; --muted: #8b93a1;
+    --pos: #3fb67c; --neg: #e5604f; --accent: #f5a524;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { padding: 18px 16px 8px; }
+  h1 { margin: 0; font-size: 20px; }
+  .sub { color: var(--muted); font-size: 13px; margin-top: 2px; }
+  nav { display: flex; gap: 6px; padding: 8px 16px; overflow-x: auto; position: sticky; top: 0;
+        background: var(--bg); z-index: 2; border-bottom: 1px solid var(--line); }
+  nav button { flex: none; background: var(--card); color: var(--muted); border: 1px solid var(--line);
+               border-radius: 999px; padding: 6px 14px; font: inherit; font-size: 14px; cursor: pointer; }
+  nav button.on { color: var(--bg); background: var(--text); border-color: var(--text); }
+  main { padding: 8px 12px 40px; max-width: 720px; margin: 0 auto; }
+  .row { display: grid; grid-template-columns: 28px 1fr auto; gap: 4px 10px; align-items: center;
+         background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+         padding: 10px 12px; margin: 8px 0; }
+  .rank { color: var(--muted); font-variant-numeric: tabular-nums; text-align: right; }
+  .name { font-weight: 600; display: flex; align-items: center; min-width: 0; }
+  .name .nm { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+  .name small { color: var(--muted); font-weight: 400; margin-left: 4px; }
+  .name .tag { flex: none; }
+  .tag { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 6px;
+         margin-left: 6px; vertical-align: 1px; }
+  .tag.mine { background: var(--accent); color: #111; }
+  .tag.fa { background: #2b4a7a; color: #cfe0ff; }
+  .tag.own { background: #2a2f39; color: #aab2bf; }
+  .picker { display: flex; align-items: center; gap: 8px; margin: 6px 2px 4px; }
+  .picker select { flex: 1; min-width: 0; background: var(--card); color: var(--text); border: 1px solid var(--line);
+                   border-radius: 10px; padding: 10px 12px; font: inherit; font-size: 16px; }
+  .picker-info { color: var(--muted); font-size: 13px; margin: 2px 4px 6px; }
+  .val { font-weight: 700; font-variant-numeric: tabular-nums; font-size: 17px; }
+  .val.p { color: var(--pos); } .val.n { color: var(--neg); }
+  .stats { grid-column: 2 / 4; display: grid; grid-template-columns: repeat(6, 1fr) 1.35fr 1.35fr;
+           gap: 2px; margin-top: 4px; }
+  .st { text-align: center; padding: 3px 0; border-radius: 6px; }
+  .st span { display: block; font-size: 10px; color: var(--muted); letter-spacing: .02em; }
+  .st b { display: block; font-size: 16px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .legend { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 12px;
+            margin: 6px 4px 2px; }
+  .legend i { flex: 1; height: 6px; border-radius: 3px; max-width: 160px;
+              background: linear-gradient(90deg, #FF3B30, #C4C9D2, #2EE07A); }
+  .empty { color: var(--muted); text-align: center; padding: 40px 16px; }
+  .totals { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 8px 0 4px; }
+  .tot { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px; text-align: center; }
+  .tot span { display: block; color: var(--muted); font-size: 11px; }
+  .tot b { font-size: 17px; font-variant-numeric: tabular-nums; }
+  .tot em { display: block; font-style: normal; color: var(--muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+  .rank.na { font-size: 12px; }
+  .game { display: flex; justify-content: space-between; background: var(--card); border: 1px solid var(--line);
+          border-radius: 10px; padding: 10px 14px; margin: 6px 0; font-variant-numeric: tabular-nums; }
+  .game .w { font-weight: 700; }
+  footer { color: var(--muted); font-size: 12px; text-align: center; padding: 0 16px 24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">La notte NBA</h1>
+  <div class="sub" id="sub">Caricamento…</div>
+</header>
+<nav id="tabs">
+  <button data-tab="top" class="on">Top</button>
+  <button data-tab="mine" id="tab-mine">La mia squadra</button>
+  <button data-tab="fa">Free agent</button>
+  <button data-tab="flops">Flop</button>
+  <button data-tab="games">Partite</button>
+</nav>
+<main id="main"></main>
+<footer id="foot"></footer>
+
+<script>
+const CATS = [["pts","PTS"],["reb","REB"],["ast","AST"],["stl","STL"],["blk","BLK"],["tpm","3PM"],["fg","FG"],["ft","FT"]];
+let data = null, tab = "top", selectedTeam = null;
+const TEAM_KEY = "fanta-nba-squadra";
+
+const teams = () => data.league_teams || [];
+const teamById = id => teams().find(t => t.id === id);
+
+function initTeam() {
+  // Squadra scelta su questo telefono; altrimenti quella collegata ai cookie ESPN.
+  // ?squadra=ID (es. dal tocco sul widget) ha la precedenza e diventa la scelta salvata.
+  const fromUrl = Number(new URLSearchParams(location.search).get("squadra"));
+  if (teamById(fromUrl)) localStorage.setItem(TEAM_KEY, String(fromUrl));
+  const saved = Number(localStorage.getItem(TEAM_KEY));
+  selectedTeam = teamById(saved) ? saved : (data.default_team_id ?? teams()[0]?.id ?? null);
+  if (teams().length) document.getElementById("tab-mine").textContent = "Squadre";
+  if (teamById(fromUrl)) {   // aperta dal widget: mostra subito la squadra
+    tab = "mine";
+    document.querySelectorAll("#tabs button").forEach(x => x.classList.toggle("on", x.dataset.tab === "mine"));
+  }
+}
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const sign = (v, d = 2) => { const s = v.toFixed(d); return /^-0\.0+$/.test(s) ? s.slice(1) : (v > 0 ? "+" : "") + s; };
+
+function playerRow(p, idx) {
+  let tags = "";
+  if (p.fteam != null) {
+    const ft = teamById(p.fteam);
+    tags = `<span class="tag ${p.fteam === selectedTeam ? "mine" : "own"}" title="${esc(ft?.name)}">${esc(ft?.abbrev ?? "?")}</span>`;
+  } else if (p.fa) {
+    tags = '<span class="tag fa">FA</span>';
+  } else if (p.mine) {
+    tags = '<span class="tag mine">MIO</span>';
+  }
+  // Ogni numero ha il colore del suo impatto (calcolato dallo script: grigio = neutro).
+  const stats = CATS.map(([k, l]) =>
+    `<div class="st" title="impatto ${sign(p.z[k], 1)}"><span>${l}</span><b style="color:${p.c[k]}">${esc(p.s[k])}</b></div>`).join("");
+  const rank = idx ?? `<span title="meno di ${data.min_minutes} minuti">–</span>`;
+  return `<div class="row">
+    <div class="rank${idx == null ? " na" : ""}">${rank}</div>
+    <div class="name"><span class="nm">${esc(p.name)}<small>${esc(p.team)} vs ${esc(p.opp)} · ${p.min}'</small></span>${tags}</div>
+    <div class="val ${p.value >= 0 ? "p" : "n"}">${sign(p.value)}</div>
+    <div class="stats">${stats}</div>
+  </div>`;
+}
+
+const LEGEND = `<div class="legend">impatto sulla categoria <span>−</span><i></i><span>+</span></div>`;
+
+function list(players, empty, ranked = true) {
+  if (!players.length) return `<div class="empty">${empty}</div>`;
+  return LEGEND + players.map((p, i) => playerRow(p, ranked ? p.rank : i + 1)).join("");
+}
+
+function render() {
+  const m = document.getElementById("main");
+  if (!data) return;
+  if (tab === "top") m.innerHTML = list(data.top, "Nessuna partita finita.");
+  if (tab === "flops") m.innerHTML = list(data.flops, "Nessun flop da segnalare.", false);
+  if (tab === "fa") m.innerHTML = data.league_connected
+      ? list(data.free_agents, "Nessun free agent rilevante stanotte.")
+      : `<div class="empty">Collega la lega ESPN (vedi README) per vedere i free agent.</div>`;
+  if (tab === "mine") {
+    let header = "", players = data.my_team.players, t = data.my_team.totals;
+    let empty = "Nessun tuo giocatore in campo stanotte.";
+    if (teams().length) {
+      const team = teamById(selectedTeam) || teams()[0];
+      players = team.players; t = team.totals;
+      empty = "Nessun giocatore di questa squadra in campo stanotte.";
+      const opts = teams().map(x =>
+        `<option value="${x.id}" ${x.id === team.id ? "selected" : ""}>${esc(x.name)}${x.id === data.default_team_id ? " (tu)" : ""}</option>`).join("");
+      header = `<div class="picker"><select id="team-select" aria-label="Squadra">${opts}</select></div>
+        <div class="picker-info">${team.players.length}/${team.roster_size} giocatori in campo` +
+        (t ? ` · valore della notte <b style="color:${t.value >= 0 ? "var(--pos)" : "var(--neg)"}">${sign(t.value)}</b>` : "") + `</div>`;
+    }
+    const pct = (m, a) => a ? (m / a * 100).toFixed(1) : "–";
+    // Con la lega collegata: posizione della squadra nella categoria, stanotte.
+    const tile = (k, l, v, sub = "") => {
+      const r = t.rank?.[k];
+      const extra = [sub, r ? `${r}° su ${t.rank_of}` : ""].filter(Boolean).map(x => `<em>${x}</em>`).join("");
+      return `<div class="tot"><span>${l}</span><b style="color:${t.c[k]}">${v}</b>${extra}</div>`;
+    };
+    const totals = t ? `<div class="totals">
+        ${tile("pts", "PTS", t.pts)}${tile("reb", "REB", t.reb)}${tile("ast", "AST", t.ast)}${tile("tpm", "3PM", t.tpm)}
+        ${tile("stl", "STL", t.stl)}${tile("blk", "BLK", t.blk)}${tile("fg", "FG%", pct(t.fgm, t.fga), `${t.fgm}/${t.fga}`)}${tile("ft", "FT%", pct(t.ftm, t.fta), `${t.ftm}/${t.fta}`)}
+      </div>` : "";
+    m.innerHTML = header + totals + list(players, empty);
+    document.getElementById("team-select")?.addEventListener("change", e => {
+      selectedTeam = Number(e.target.value);
+      localStorage.setItem(TEAM_KEY, String(selectedTeam));
+      render();
+    });
+  }
+  if (tab === "games") {
+    m.innerHTML = data.games.map(g => {
+      const aw = g.away_score > g.home_score;
+      return `<div class="game"><span class="${aw ? "w" : ""}">${esc(g.away)} ${g.away_score}</span>
+        <span style="color:var(--muted)">${g.final ? "Finale" : esc(g.status)}</span>
+        <span class="${aw ? "" : "w"}">${g.home_score} ${esc(g.home)}</span></div>`;
+    }).join("") || '<div class="empty">Nessuna partita.</div>';
+  }
+}
+
+document.getElementById("tabs").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  tab = b.dataset.tab;
+  document.querySelectorAll("#tabs button").forEach(x => x.classList.toggle("on", x === b));
+  render();
+});
+
+const night = new URLSearchParams(location.search).get("notte");
+fetch(night ? `nights/${encodeURIComponent(night)}.json` : "nightly.json", {cache: "no-store"})
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(d => {
+    data = d;
+    const n = new Date(d.night + "T12:00:00");
+    document.getElementById("title").textContent =
+      "La notte del " + n.toLocaleDateString("it-IT", {weekday: "long", day: "numeric", month: "long"});
+    document.getElementById("sub").textContent =
+      `${d.games_final}/${d.games_total} partite finite · valore 8-cat · top e flop con almeno ${d.min_minutes}'`;
+    const upd = new Date(d.generated_at);
+    document.getElementById("foot").textContent =
+      `Aggiornato ${upd.toLocaleString("it-IT")} · baseline ${d.baseline.source === "season" ? "stagionale (" + d.baseline.players + " giocatori)" : "di riserva"} · dati ESPN`;
+    initTeam();
+    render();
+  })
+  .catch(err => { document.getElementById("sub").textContent = "Dati non disponibili (" + err.message + ")"; });
+</script>
+</body>
+</html>
