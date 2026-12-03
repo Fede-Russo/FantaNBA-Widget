@@ -89,7 +89,9 @@ const teamById = id => teams().find(t => t.id === id);
 function initTeam() {
   // Squadra scelta su questo telefono; altrimenti quella collegata ai cookie ESPN.
   // ?squadra=ID (es. dal tocco sul widget) ha la precedenza e diventa la scelta salvata.
-  const fromUrl = Number(new URLSearchParams(location.search).get("squadra"));
+  // accetta l'id numerico o la sigla della squadra (es. ?squadra=SBB)
+  const q = (new URLSearchParams(location.search).get("squadra") || "").toUpperCase();
+  const fromUrl = teams().find(t => String(t.id) === q || (t.key || "").toUpperCase() === q)?.id;
   if (teamById(fromUrl)) localStorage.setItem(TEAM_KEY, String(fromUrl));
   const saved = Number(localStorage.getItem(TEAM_KEY));
   selectedTeam = teamById(saved) ? saved : (data.default_team_id ?? teams()[0]?.id ?? null);

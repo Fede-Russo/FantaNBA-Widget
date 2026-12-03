@@ -9,7 +9,7 @@ Ogni mattina calcola le migliori (e peggiori) prestazioni della notte NBA con un
 post "top performers" basati su Basketball Monster. Pubblica:
 
 - `docs/index.html`: pagina mobile con Top, La mia squadra, Free agent, Flop, Partite
-- `docs/widget.json` e `docs/widget/team-<id>.json`: file piccoli per il widget Android (KWGT),
+- `docs/widget.json` e `docs/widget/<SIGLA>.json`: file piccoli per il widget Android (KWGT),
   uno per squadra, così la squadra si sceglie dalle impostazioni del widget
 - `docs/nightly.json`: tutti i dati della notte (base per bot, notifiche, ecc.)
 - `docs/nights/AAAA-MM-GG.json`: archivio delle notti (`index.html?notte=2026-12-02`)
@@ -87,11 +87,12 @@ compaiono solo le sigle ESPN.
 ## Widget Android con KWGT
 
 KWGT (Kustom Widget Maker, Play Store) legge i file JSON da internet e li impagini come vuoi.
-I colori calcolati e i Globals di tipo lista richiedono **KWGT Pro**.
+Si costruisce tutto con la versione gratuita: il Pro serve per togliere la pubblicità e per
+importare preset fatti da altri.
 
 Nota sulla sintassi: in KWGT l'indirizzo e il percorso JSON vanno **tra virgolette**,
-es. `$wg("https://…/widget.json", json, ".title")$`. Se l'indirizzo arriva da un Global si scrive
-`gv(squadra)` senza virgolette.
+es. `$wg("https://…/widget.json", json, ".title")$`. I testi si uniscono con `+`, e `gv(squadra)`
+va fuori dalle virgolette: `"https://…/widget/" + gv(squadra) + ".json"`.
 
 ### Primo test (5 minuti)
 1. Aggiungi un widget KWGT alla home e toccalo per aprire l'editor.
@@ -100,36 +101,55 @@ es. `$wg("https://…/widget.json", json, ".title")$`. Se l'indirizzo arriva da 
    Se compare "Notte … · N partite", funziona.
 3. Aggiungi altri testi con `".lines[0]"`, `".lines[1]"`, … (font monospazio).
 
-### Provare il cambio squadra senza ESPN: la lega demo
-In `docs/demo/` c'è una lega **di fantasia** (4 squadre con roster inventati, statistiche vere
-della notte). L'elenco con gli indirizzi da mettere nel Global `squadra` è in
-https://fede-russo.github.io/FantaNBA-Widget/demo/widget/teams.json
-La lega demo non si aggiorna da sola: serve solo per costruire e provare il widget.
-Quando colleghi la tua lega usa gli indirizzi di `widget/teams.json` (senza `demo/`).
-
 ### File disponibili
 - `widget.json`: la tua squadra (quella del cookie SWID).
-- `widget/team-<id>.json`: uno per ogni squadra della lega, stessa struttura.
-- `widget/teams.json`: l'elenco delle squadre con, per ciascuna, `url` (il file del widget)
-  e `page` (la pagina già aperta su quella squadra). Aprilo nel browser per copiare gli indirizzi.
+- `widget/<SIGLA>.json`: uno per ogni squadra della lega (es. `widget/SBB.json`), stessa struttura.
+- `widget/teams.json`: l'elenco delle squadre con sigla, nome e indirizzi.
+- `demo/…`: gli stessi file per una **lega di fantasia** (4 squadre inventate, statistiche vere),
+  per provare il widget senza collegare ESPN. Sigle: `DEMO`, `PIZZ`, `SBB`, `TOT`.
+  Elenco: https://fede-russo.github.io/FantaNBA-Widget/demo/widget/teams.json
 
 ### Scegliere la squadra dalle impostazioni del widget
-1. Aggiungi un widget KWGT 4×3 sulla home e toccalo per aprire l'editor.
-2. Scheda **Globals** → **+** → tipo **Lista**, nome `squadra`.
-   Per ogni squadra aggiungi una voce: etichetta = nome della squadra,
-   valore = il suo `url` preso da `widget/teams.json`
-   (es. `https://fede-russo.github.io/FantaNBA-Widget/widget/team-3.json`).
-3. Aggiungi un secondo Global di tipo **Lista**, nome `pagina`, con le stesse voci ma come valore
-   il campo `page` della squadra (serve per aprire la pagina giusta al tocco).
-4. In tutte le formule usa `gv(squadra)` come indirizzo, per esempio:
-   - titolo: `$wg(gv(squadra), json, ".title")$`
-   - riga di classifica: `$wg(gv(squadra), json, ".lines[0]")$` (da `[0]` a `[9]`)
-5. **Touch → Open link** con la formula `$gv(pagina)$`.
+L'idea: un Global di tipo lista, `squadra`, contiene la **sigla** della squadra scelta; le
+formule costruiscono l'indirizzo attaccando la sigla, es. `…/widget/` + `SBB` + `.json`.
 
-Per cambiare squadra: tieni premuto il widget → modifica (si apre KWGT) → **Globals** →
-`squadra` e `pagina` → scegli la squadra → salva. Il widget si aggiorna con ★, totali e
-giocatori della squadra scelta. Se trasformi il layout in un *Komponent* e ne esponi i due
-Globals, la scelta compare anche nelle impostazioni rapide del componente.
+**1. Crea il Global**
+1. Apri l'editor del widget (tocca il widget).
+2. Torna alla radice del layout (la prima schermata dell'editor) e apri la scheda **Globals**.
+3. Tocca **+** e scegli il tipo **Lista** (List). Chiamalo `squadra`.
+4. Nell'elenco delle voci aggiungi le sigle, una per voce: `DEMO`, `PIZZ`, `SBB`, `TOT`.
+5. Scegli una voce come valore attuale, per esempio `SBB`.
+
+**2. Usa il Global nelle formule**
+Per la lega demo l'indirizzo è
+`"https://fede-russo.github.io/FantaNBA-Widget/demo/widget/" + gv(squadra) + ".json"`.
+Il titolo diventa:
+
+```
+$wg("https://fede-russo.github.io/FantaNBA-Widget/demo/widget/" + gv(squadra) + ".json", json, ".title")$
+```
+
+La prima riga della classifica:
+
+```
+$wg("https://fede-russo.github.io/FantaNBA-Widget/demo/widget/" + gv(squadra) + ".json", json, ".lines[0]")$
+```
+
+Prima prova di controllo, in un Testo: `$gv(squadra)$` deve mostrare la sigla scelta.
+La riga con la ★ e l'ultima riga (`.lines[9]`) cambiano con la squadra; la top no.
+
+**3. Tocco sul widget → pagina della stessa squadra**
+Scheda **Touch** → **+** → azione **Open link** → indirizzo con formula:
+
+```
+$"https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=" + gv(squadra)$
+```
+
+**4. Cambiare squadra**
+Apri l'editor → **Globals** → `squadra` → scegli un'altra sigla → salva.
+
+**Con la tua lega ESPN collegata** togli `demo/` dagli indirizzi e metti nella lista le sigle
+delle squadre della tua lega, che trovi in https://fede-russo.github.io/FantaNBA-Widget/widget/teams.json
 
 ### Campi per un layout curato
 Le righe pronte (`.lines`) sono testo semplice: usa un font monospazio. Per i **numeri colorati**:

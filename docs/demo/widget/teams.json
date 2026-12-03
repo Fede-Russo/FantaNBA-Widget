@@ -2,40 +2,44 @@
  "site": "https://fede-russo.github.io/FantaNBA-Widget/demo/",
  "teams": [
   {
+   "key": "DEMO",
    "id": 1,
    "name": "Demo Ballers",
    "abbrev": "DEMO",
    "mine": true,
-   "file": "widget/team-1.json",
-   "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/team-1.json",
-   "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=1"
+   "file": "widget/DEMO.json",
+   "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/DEMO.json",
+   "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=DEMO"
   },
   {
+   "key": "PIZZ",
    "id": 4,
    "name": "Pick & Pizza",
    "abbrev": "PIZZ",
    "mine": false,
-   "file": "widget/team-4.json",
-   "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/team-4.json",
-   "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=4"
+   "file": "widget/PIZZ.json",
+   "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/PIZZ.json",
+   "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=PIZZ"
   },
   {
+   "key": "SBB",
    "id": 2,
    "name": "Splash Bros Brianza",
    "abbrev": "SBB",
    "mine": false,
-   "file": "widget/team-2.json",
-   "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/team-2.json",
-   "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=2"
+   "file": "widget/SBB.json",
+   "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/SBB.json",
+   "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=SBB"
   },
   {
+   "key": "TOT",
    "id": 3,
    "name": "Tanking Totti",
    "abbrev": "TOT",
    "mine": false,
-   "file": "widget/team-3.json",
-   "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/team-3.json",
-   "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=3"
+   "file": "widget/TOT.json",
+   "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/TOT.json",
+   "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=TOT"
   }
  ]
 }

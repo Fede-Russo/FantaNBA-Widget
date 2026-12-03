@@ -525,10 +525,17 @@ def cmd_run(args: argparse.Namespace) -> int:
     league_teams = []
     if league:
         use_abbrev = cfg.get("team_label", "name") == "abbrev"
+        used_keys: set[str] = set()
         for t in sorted(league["teams"], key=lambda t: t["name"].lower()):
             tp = [p for p in players if p["fteam"] == t["id"]]
+            # Chiave corta e sicura per gli indirizzi (es. "SBB"): è la voce della lista in KWGT.
+            key = "".join(ch for ch in t["abbrev"].upper() if ch.isascii() and ch.isalnum()) or f"T{t['id']}"
+            if key in used_keys:
+                key = f"{key}{t['id']}"
+            used_keys.add(key)
             league_teams.append({
                 "id": t["id"],
+                "key": key,
                 "name": t["abbrev"] if use_abbrev else t["name"],
                 "abbrev": t["abbrev"],
                 "roster_size": t["roster_size"],
@@ -581,19 +588,19 @@ def cmd_run(args: argparse.Namespace) -> int:
 
     wdir = OUT_DIR / "widget"
     wdir.mkdir(exist_ok=True)
-    for old in wdir.glob("team-*.json"):
+    for old in wdir.glob("*.json"):
         old.unlink()
     base = site_url(cfg)
     index = []
     for t in league_teams:
-        fname = f"widget/team-{t['id']}.json"
+        fname = f"widget/{t['key']}.json"
         w = build_widget(title, widget_top, flops, lambda p, tid=t["id"]: p["fteam"] == tid,
                          t, t["players"], t["totals"], team_rows)
         (OUT_DIR / fname).write_text(json.dumps(w, ensure_ascii=False, indent=1), encoding="utf-8")
-        index.append({"id": t["id"], "name": t["name"], "abbrev": t["abbrev"],
+        index.append({"key": t["key"], "id": t["id"], "name": t["name"], "abbrev": t["abbrev"],
                       "mine": t["id"] == output["default_team_id"],
                       "file": fname, "url": (base + fname) if base else None,
-                      "page": (f"{base}?squadra={t['id']}") if base else None})
+                      "page": (f"{base}?squadra={t['key']}") if base else None})
     (wdir / "teams.json").write_text(json.dumps({"site": base, "teams": index},
                                                 ensure_ascii=False, indent=1), encoding="utf-8")
     archive = OUT_DIR / "nights"

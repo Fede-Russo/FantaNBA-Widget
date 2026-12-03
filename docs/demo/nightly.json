@@ -1,6 +1,6 @@
 {
  "night": "2026-12-02",
- "generated_at": "2026-12-03T19:41:17+00:00",
+ "generated_at": "2026-12-03T20:01:05+00:00",
  "games_final": 11,
  "games_total": 11,
  "categories": [
@@ -23,6 +23,7 @@
  "league_teams": [
   {
    "id": 1,
+   "key": "DEMO",
    "name": "Demo Ballers",
    "abbrev": "DEMO",
    "roster_size": 13,
@@ -832,6 +833,7 @@
   },
   {
    "id": 4,
+   "key": "PIZZ",
    "name": "Pick & Pizza",
    "abbrev": "PIZZ",
    "roster_size": 13,
@@ -1641,6 +1643,7 @@
   },
   {
    "id": 2,
+   "key": "SBB",
    "name": "Splash Bros Brianza",
    "abbrev": "SBB",
    "roster_size": 13,
@@ -2450,6 +2453,7 @@
   },
   {
    "id": 3,
+   "key": "TOT",
    "name": "Tanking Totti",
    "abbrev": "TOT",
    "roster_size": 13,
