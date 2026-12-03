@@ -62,6 +62,17 @@ Su GitHub: **Settings → Secrets and variables → Actions → New repository s
 I cookie danno accesso al tuo account ESPN: non scriverli mai nei file del repository, solo nei
 Secrets. Scadono dopo qualche mese: se la pagina mostra di nuovo "Collega la lega ESPN", rinnovali.
 
+Con la lega collegata la scheda **Squadre** della pagina ha un menu per scegliere una qualsiasi
+squadra della lega: totali della notte, posizione nella lega per ogni categoria (colore verde
+per il 1° posto, rosso per l'ultimo) e i suoi giocatori. La scelta resta salvata sul telefono.
+In Top, Flop e Free agent ogni giocatore mostra la sigla della squadra fantasy che lo possiede
+(arancione = squadra selezionata, grigio = altre, blu FA = libero).
+La squadra predefinita (e quella usata dal widget) è la tua, riconosciuta dal cookie SWID.
+
+**Privacy**: in questo modo i nomi delle squadre e i roster della lega finiscono nei file
+pubblici della pagina. Con `"team_label": "abbrev"` in `config.json` al posto dei nomi
+compaiono solo le sigle ESPN.
+
 **Senza lega collegata** puoi indicare i tuoi giocatori in `config.json`:
 
 ```json

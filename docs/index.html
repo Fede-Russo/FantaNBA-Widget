@@ -26,12 +26,19 @@
          background: var(--card); border: 1px solid var(--line); border-radius: 12px;
          padding: 10px 12px; margin: 8px 0; }
   .rank { color: var(--muted); font-variant-numeric: tabular-nums; text-align: right; }
-  .name { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .name { font-weight: 600; display: flex; align-items: center; min-width: 0; }
+  .name .nm { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
   .name small { color: var(--muted); font-weight: 400; margin-left: 4px; }
+  .name .tag { flex: none; }
   .tag { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 6px; border-radius: 6px;
          margin-left: 6px; vertical-align: 1px; }
   .tag.mine { background: var(--accent); color: #111; }
   .tag.fa { background: #2b4a7a; color: #cfe0ff; }
+  .tag.own { background: #2a2f39; color: #aab2bf; }
+  .picker { display: flex; align-items: center; gap: 8px; margin: 6px 2px 4px; }
+  .picker select { flex: 1; min-width: 0; background: var(--card); color: var(--text); border: 1px solid var(--line);
+                   border-radius: 10px; padding: 10px 12px; font: inherit; font-size: 16px; }
+  .picker-info { color: var(--muted); font-size: 13px; margin: 2px 4px 6px; }
   .val { font-weight: 700; font-variant-numeric: tabular-nums; font-size: 17px; }
   .val.p { color: var(--pos); } .val.n { color: var(--neg); }
   .stats { grid-column: 2 / 4; display: grid; grid-template-columns: repeat(6, 1fr) 1.35fr 1.35fr;
@@ -48,6 +55,7 @@
   .tot { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 8px; text-align: center; }
   .tot span { display: block; color: var(--muted); font-size: 11px; }
   .tot b { font-size: 17px; font-variant-numeric: tabular-nums; }
+  .tot em { display: block; font-style: normal; color: var(--muted); font-size: 11px; font-variant-numeric: tabular-nums; }
   .rank.na { font-size: 12px; }
   .game { display: flex; justify-content: space-between; background: var(--card); border: 1px solid var(--line);
           border-radius: 10px; padding: 10px 14px; margin: 6px 0; font-variant-numeric: tabular-nums; }
@@ -62,7 +70,7 @@
 </header>
 <nav id="tabs">
   <button data-tab="top" class="on">Top</button>
-  <button data-tab="mine">La mia squadra</button>
+  <button data-tab="mine" id="tab-mine">La mia squadra</button>
   <button data-tab="fa">Free agent</button>
   <button data-tab="flops">Flop</button>
   <button data-tab="games">Partite</button>
@@ -72,21 +80,39 @@
 
 <script>
 const CATS = [["pts","PTS"],["reb","REB"],["ast","AST"],["stl","STL"],["blk","BLK"],["tpm","3PM"],["fg","FG"],["ft","FT"]];
-let data = null, tab = "top";
+let data = null, tab = "top", selectedTeam = null;
+const TEAM_KEY = "fanta-nba-squadra";
+
+const teams = () => data.league_teams || [];
+const teamById = id => teams().find(t => t.id === id);
+
+function initTeam() {
+  // Squadra scelta su questo telefono; altrimenti quella collegata ai cookie ESPN.
+  const saved = Number(localStorage.getItem(TEAM_KEY));
+  selectedTeam = teamById(saved) ? saved : (data.default_team_id ?? teams()[0]?.id ?? null);
+  if (teams().length) document.getElementById("tab-mine").textContent = "Squadre";
+}
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const sign = (v, d = 2) => { const s = v.toFixed(d); return /^-0\.0+$/.test(s) ? s.slice(1) : (v > 0 ? "+" : "") + s; };
 
 function playerRow(p, idx) {
-  const tags = (p.mine ? '<span class="tag mine">MIO</span>' : "") +
-               (p.fa ? '<span class="tag fa">FA</span>' : "");
+  let tags = "";
+  if (p.fteam != null) {
+    const ft = teamById(p.fteam);
+    tags = `<span class="tag ${p.fteam === selectedTeam ? "mine" : "own"}" title="${esc(ft?.name)}">${esc(ft?.abbrev ?? "?")}</span>`;
+  } else if (p.fa) {
+    tags = '<span class="tag fa">FA</span>';
+  } else if (p.mine) {
+    tags = '<span class="tag mine">MIO</span>';
+  }
   // Ogni numero ha il colore del suo impatto (calcolato dallo script: grigio = neutro).
   const stats = CATS.map(([k, l]) =>
     `<div class="st" title="impatto ${sign(p.z[k], 1)}"><span>${l}</span><b style="color:${p.c[k]}">${esc(p.s[k])}</b></div>`).join("");
   const rank = idx ?? `<span title="meno di ${data.min_minutes} minuti">–</span>`;
   return `<div class="row">
     <div class="rank${idx == null ? " na" : ""}">${rank}</div>
-    <div class="name">${esc(p.name)}<small>${esc(p.team)} vs ${esc(p.opp)} · ${p.min}'</small>${tags}</div>
+    <div class="name"><span class="nm">${esc(p.name)}<small>${esc(p.team)} vs ${esc(p.opp)} · ${p.min}'</small></span>${tags}</div>
     <div class="val ${p.value >= 0 ? "p" : "n"}">${sign(p.value)}</div>
     <div class="stats">${stats}</div>
   </div>`;
@@ -108,14 +134,35 @@ function render() {
       ? list(data.free_agents, "Nessun free agent rilevante stanotte.")
       : `<div class="empty">Collega la lega ESPN (vedi README) per vedere i free agent.</div>`;
   if (tab === "mine") {
-    const t = data.my_team.totals;
-    const pct = (m, a) => a ? `${(m / a * 100).toFixed(1)}<small style="color:var(--muted);font-size:11px;font-weight:400"> ${m}/${a}</small>` : "–";
-    const tile = (k, l, v) => `<div class="tot"><span>${l}</span><b style="color:${t.c[k]}">${v}</b></div>`;
+    let header = "", players = data.my_team.players, t = data.my_team.totals;
+    let empty = "Nessun tuo giocatore in campo stanotte.";
+    if (teams().length) {
+      const team = teamById(selectedTeam) || teams()[0];
+      players = team.players; t = team.totals;
+      empty = "Nessun giocatore di questa squadra in campo stanotte.";
+      const opts = teams().map(x =>
+        `<option value="${x.id}" ${x.id === team.id ? "selected" : ""}>${esc(x.name)}${x.id === data.default_team_id ? " (tu)" : ""}</option>`).join("");
+      header = `<div class="picker"><select id="team-select" aria-label="Squadra">${opts}</select></div>
+        <div class="picker-info">${team.players.length}/${team.roster_size} giocatori in campo` +
+        (t ? ` · valore della notte <b style="color:${t.value >= 0 ? "var(--pos)" : "var(--neg)"}">${sign(t.value)}</b>` : "") + `</div>`;
+    }
+    const pct = (m, a) => a ? (m / a * 100).toFixed(1) : "–";
+    // Con la lega collegata: posizione della squadra nella categoria, stanotte.
+    const tile = (k, l, v, sub = "") => {
+      const r = t.rank?.[k];
+      const extra = [sub, r ? `${r}° su ${t.rank_of}` : ""].filter(Boolean).map(x => `<em>${x}</em>`).join("");
+      return `<div class="tot"><span>${l}</span><b style="color:${t.c[k]}">${v}</b>${extra}</div>`;
+    };
     const totals = t ? `<div class="totals">
         ${tile("pts", "PTS", t.pts)}${tile("reb", "REB", t.reb)}${tile("ast", "AST", t.ast)}${tile("tpm", "3PM", t.tpm)}
-        ${tile("stl", "STL", t.stl)}${tile("blk", "BLK", t.blk)}${tile("fg", "FG%", pct(t.fgm, t.fga))}${tile("ft", "FT%", pct(t.ftm, t.fta))}
+        ${tile("stl", "STL", t.stl)}${tile("blk", "BLK", t.blk)}${tile("fg", "FG%", pct(t.fgm, t.fga), `${t.fgm}/${t.fga}`)}${tile("ft", "FT%", pct(t.ftm, t.fta), `${t.ftm}/${t.fta}`)}
       </div>` : "";
-    m.innerHTML = totals + list(data.my_team.players, "Nessun tuo giocatore in campo stanotte.");
+    m.innerHTML = header + totals + list(players, empty);
+    document.getElementById("team-select")?.addEventListener("change", e => {
+      selectedTeam = Number(e.target.value);
+      localStorage.setItem(TEAM_KEY, String(selectedTeam));
+      render();
+    });
   }
   if (tab === "games") {
     m.innerHTML = data.games.map(g => {
@@ -143,11 +190,11 @@ fetch(night ? `nights/${encodeURIComponent(night)}.json` : "nightly.json", {cach
     document.getElementById("title").textContent =
       "La notte del " + n.toLocaleDateString("it-IT", {weekday: "long", day: "numeric", month: "long"});
     document.getElementById("sub").textContent =
-      `${d.games_final}/${d.games_total} partite finite · valore 8-cat · top e flop con almeno ${d.min_minutes}'` +
-      (d.my_team_name ? ` · ${d.my_team_name}` : "");
+      `${d.games_final}/${d.games_total} partite finite · valore 8-cat · top e flop con almeno ${d.min_minutes}'`;
     const upd = new Date(d.generated_at);
     document.getElementById("foot").textContent =
       `Aggiornato ${upd.toLocaleString("it-IT")} · baseline ${d.baseline.source === "season" ? "stagionale (" + d.baseline.players + " giocatori)" : "di riserva"} · dati ESPN`;
+    initTeam();
     render();
   })
   .catch(err => { document.getElementById("sub").textContent = "Dati non disponibili (" + err.message + ")"; });

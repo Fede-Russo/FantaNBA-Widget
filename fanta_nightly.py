@@ -188,19 +188,23 @@ def fetch_league(season: int) -> dict | None:
     else:
         my_team_id = next((t["id"] for t in teams
                            if swid_norm in [o.upper() for o in t.get("owners", [])]), None)
-    rostered: dict[str, str] = {}
+    rostered: dict[str, int] = {}     # id giocatore -> id squadra fantasy
     mine: set[str] = set()
-    team_names = {}
+    team_info = []
     for team in teams:
         tname = team.get("name") or f"{team.get('location', '')} {team.get('nickname', '')}".strip()
-        team_names[team["id"]] = tname
-        for entry in team.get("roster", {}).get("entries", []):
+        entries = team.get("roster", {}).get("entries", [])
+        team_info.append({"id": team["id"], "name": tname or f"Squadra {team['id']}",
+                          "abbrev": team.get("abbrev") or tname[:4].upper(),
+                          "roster_size": len(entries)})
+        for entry in entries:
             pid = str(entry["playerPoolEntry"]["player"]["id"])
-            rostered[pid] = tname
+            rostered[pid] = team["id"]
             if team["id"] == my_team_id:
                 mine.add(pid)
-    return {"rostered": rostered, "mine": mine,
-            "my_team": team_names.get(my_team_id) if my_team_id is not None else None}
+    my_name = next((t["name"] for t in team_info if t["id"] == my_team_id), None)
+    return {"teams": team_info, "rostered": rostered, "mine": mine,
+            "my_team_id": my_team_id, "my_team": my_name}
 
 
 # ---------------------------------------------------------------- storico stagionale
@@ -344,7 +348,7 @@ def evaluate(rows: list[dict], b: dict, league: dict | None, my_names: set[str],
             "compact": compact_line(r),
             "mine": mine,
             "fa": (pid not in league["rostered"]) if league else None,
-            "owner": league["rostered"].get(pid) if league else None,
+            "fteam": league["rostered"].get(pid) if league else None,  # squadra fantasy
         })
     out.sort(key=lambda p: p["value"], reverse=True)
     rank = 0
@@ -365,6 +369,37 @@ def team_totals(players: list[dict]) -> dict:
     t["z"] = {c: round(sum(p["z"][c] for p in players), 2) for c in CATEGORIES}
     t["c"] = {c: impact_color(v) for c, v in t["z"].items()}
     return t
+
+
+def rank_league_categories(league_teams: list[dict]) -> None:
+    """Posizione di ogni squadra in ogni categoria nella notte, e colore in base alla posizione.
+
+    Sostituisce i colori dei totali: 1° = verde pieno, ultimo = rosso pieno.
+    """
+    ranked = [t for t in league_teams if t["totals"]]
+    n = len(ranked)
+    if n < 2:
+        return
+
+    def cat_value(tot: dict, cat: str):
+        if cat in PCT:
+            return tot[f"{cat}_pct"]
+        return tot[cat]
+
+    for t in ranked:
+        t["totals"]["rank"] = {}
+        t["totals"]["rank_of"] = n
+    for cat in CATEGORIES:
+        vals = [(cat_value(t["totals"], cat), t) for t in ranked]
+        valid = sorted((v for v in vals if v[0] is not None), key=lambda v: v[0], reverse=True)
+        for v, t in vals:
+            if v is None:
+                t["totals"]["rank"][cat] = None
+                t["totals"]["c"][cat] = impact_color(0)
+                continue
+            r = 1 + sum(1 for w, _ in valid if w > v)          # a pari merito, stessa posizione
+            t["totals"]["rank"][cat] = r
+            t["totals"]["c"][cat] = impact_color((1 - 2 * (r - 1) / (n - 1)) * 2.5)
 
 
 def widget_row(p: dict, idx: int) -> str:
@@ -427,6 +462,22 @@ def cmd_run(args: argparse.Namespace) -> int:
     if mine:
         widget_lines.append(f"La mia squadra: {len(mine)} in campo, valore {team_totals(mine)['value']:+.2f}")
 
+    # Tutte le squadre della lega, per poterle scegliere nella pagina.
+    league_teams = []
+    if league:
+        use_abbrev = cfg.get("team_label", "name") == "abbrev"
+        for t in sorted(league["teams"], key=lambda t: t["name"].lower()):
+            tp = [p for p in players if p["fteam"] == t["id"]]
+            league_teams.append({
+                "id": t["id"],
+                "name": t["abbrev"] if use_abbrev else t["name"],
+                "abbrev": t["abbrev"],
+                "roster_size": t["roster_size"],
+                "players": tp,
+                "totals": team_totals(tp) if tp else None,
+            })
+        rank_league_categories(league_teams)
+
     output = {
         "night": night.isoformat(),
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -435,7 +486,11 @@ def cmd_run(args: argparse.Namespace) -> int:
         "categories": [CAT_LABELS[c] for c in CATEGORIES],
         "baseline": {"source": baselines["source"], "players": baselines["players"]},
         "league_connected": league is not None,
-        "my_team_name": league["my_team"] if league else None,
+        "my_team_name": (league["my_team"] if cfg.get("team_label", "name") != "abbrev"
+                         else next((t["abbrev"] for t in league["teams"]
+                                    if t["id"] == league["my_team_id"]), None)) if league else None,
+        "default_team_id": league["my_team_id"] if league else None,
+        "league_teams": league_teams,
         "min_minutes": min_minutes,
         "games": games,
         "top": qualified[:top_n],
