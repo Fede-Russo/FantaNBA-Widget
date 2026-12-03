@@ -524,6 +524,27 @@ def build_widget(title: str, top: list[dict], flops: list[dict], is_mine, team: 
     }
 
 
+def render_images(stem: Path, cfg: dict, *, night: str, games: int, top: list[dict],
+                  flop: dict | None, is_mine, team: dict | None, team_players: list[dict],
+                  totals: dict | None) -> None:
+    """PNG del widget in stile Nothing: <stem>.png (scuro) e <stem>-light.png (chiaro)."""
+    try:
+        import render_widget
+    except ImportError:
+        print("Pillow non installato: immagini del widget saltate", file=sys.stderr)
+        return
+    updated = datetime.now(ZoneInfo("Europe/Rome")).strftime("%H:%M")
+    for theme in cfg.get("widget_images", ["dark", "light"]):
+        suffix = "" if theme == "dark" else f"-{theme}"
+        render_widget.render(
+            stem.with_name(stem.name + suffix + ".png"), theme, night=night, games=games,
+            updated=updated, top=top, flop=flop, is_mine=is_mine,
+            team_name=(team["name"] if team else ("La mia squadra" if team_players else None)),
+            team_played=len(team_players),
+            team_roster=team["roster_size"] if team else len(team_players),
+            team_value=totals["value"] if totals else None, totals=totals)
+
+
 def widget_row(p: dict, idx: int, mine: bool | None = None) -> str:
     mine = p["mine"] if mine is None else mine
     tag = "★" if mine else ("+" if p["fa"] else " ")
@@ -649,10 +670,18 @@ def cmd_run(args: argparse.Namespace) -> int:
                               default_team["players"], default_team["totals"], team_rows)
     (OUT_DIR / "widget.json").write_text(json.dumps(widget, ensure_ascii=False, indent=1),
                                          encoding="utf-8")
+    img_args = {"night": night.isoformat(), "games": len(finals), "top": widget_top,
+                "flop": flops[0] if flops else None}
+    if default_team:
+        render_images(OUT_DIR / "widget", cfg, is_mine=lambda p: p["mine"], team=default_team,
+                      team_players=default_team["players"], totals=default_team["totals"], **img_args)
+    else:
+        render_images(OUT_DIR / "widget", cfg, is_mine=lambda p: p["mine"], team=None,
+                      team_players=mine, totals=team_totals(mine) if mine else None, **img_args)
 
     wdir = OUT_DIR / "widget"
     wdir.mkdir(exist_ok=True)
-    for old in wdir.glob("*.json"):
+    for old in [*wdir.glob("*.json"), *wdir.glob("*.png")]:
         old.unlink()
     base = site_url(cfg)
     index = []
@@ -661,9 +690,12 @@ def cmd_run(args: argparse.Namespace) -> int:
         w = build_widget(title, widget_top, flops, lambda p, tid=t["id"]: p["fteam"] == tid,
                          t, t["players"], t["totals"], team_rows)
         (OUT_DIR / fname).write_text(json.dumps(w, ensure_ascii=False, indent=1), encoding="utf-8")
+        render_images(wdir / t["key"], cfg, is_mine=lambda p, tid=t["id"]: p["fteam"] == tid,
+                      team=t, team_players=t["players"], totals=t["totals"], **img_args)
         index.append({"key": t["key"], "id": t["id"], "name": t["name"], "abbrev": t["abbrev"],
                       "mine": t["id"] == output["default_team_id"],
                       "file": fname, "url": (base + fname) if base else None,
+                      "image": (f"{base}widget/{t['key']}.png") if base else None,
                       "page": (f"{base}?squadra={t['key']}") if base else None})
     (wdir / "teams.json").write_text(json.dumps({"site": base, "teams": index},
                                                 ensure_ascii=False, indent=1), encoding="utf-8")

@@ -94,7 +94,37 @@ Nota sulla sintassi: in KWGT l'indirizzo e il percorso JSON vanno **tra virgolet
 es. `$wg("https://…/widget.json", json, ".title")$`. I testi si uniscono con `+`, e `gv(squadra)`
 va fuori dalle virgolette: `"https://…/widget/" + gv(squadra) + ".json"`.
 
-### Configurazione veloce: un solo elemento
+### Il modo più semplice: il widget come immagine (stile Nothing)
+Ogni mattina lo script disegna il widget già pronto come immagine PNG: card scura o chiara
+con angoli arrotondati, font dot-matrix (Doto) e Space Mono, palette Nothing (bianco/grigio
+per l'impatto positivo/neutro, rosso per quello negativo, punto rosso sui giocatori della
+squadra scelta, cerchio vuoto sui free agent).
+
+| File | Contenuto |
+|---|---|
+| `widget.png` / `widget-light.png` | la tua squadra, tema scuro / chiaro |
+| `widget/<SIGLA>.png` / `widget/<SIGLA>-light.png` | una squadra della lega |
+| `demo/widget/<SIGLA>.png` | lega demo |
+
+In KWGT:
+1. Widget 4×4 (l'immagine è quasi quadrata) → editor → **+** → **Immagine**.
+2. Nel campo dell'immagine (Bitmap) usa una formula con l'indirizzo, per la lega demo:
+
+```
+$"https://fede-russo.github.io/FantaNBA-Widget/demo/widget/" + gv(squadra) + ".png?h=" + df(yyyyMMddHH)$
+```
+
+   per la tua squadra senza Global:
+
+```
+$"https://fede-russo.github.io/FantaNBA-Widget/widget.png?h=" + df(yyyyMMddHH)$
+```
+
+3. Larghezza dell'immagine = larghezza del widget. Per il tema chiaro usa `-light.png`.
+
+Non servono font sul telefono né sfondo: è tutto nell'immagine, leggibile su qualsiasi wallpaper.
+
+### Configurazione veloce: un solo elemento di testo
 Ogni file widget contiene anche il widget **già impaginato in un unico testo**:
 - `rich`: con i numeri colorati (tag colore di Kustom `[c=#RRGGBB]…[/c]`);
 - `text`: lo stesso senza colori, se i tag non vengono interpretati.

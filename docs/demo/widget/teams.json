@@ -9,6 +9,7 @@
    "mine": true,
    "file": "widget/DEMO.json",
    "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/DEMO.json",
+   "image": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/DEMO.png",
    "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=DEMO"
   },
   {
@@ -19,6 +20,7 @@
    "mine": false,
    "file": "widget/PIZZ.json",
    "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/PIZZ.json",
+   "image": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/PIZZ.png",
    "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=PIZZ"
   },
   {
@@ -29,6 +31,7 @@
    "mine": false,
    "file": "widget/SBB.json",
    "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/SBB.json",
+   "image": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/SBB.png",
    "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=SBB"
   },
   {
@@ -39,6 +42,7 @@
    "mine": false,
    "file": "widget/TOT.json",
    "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/TOT.json",
+   "image": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/TOT.png",
    "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=TOT"
   }
  ]

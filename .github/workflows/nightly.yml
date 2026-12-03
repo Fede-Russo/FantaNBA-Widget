@@ -29,6 +29,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Installa Pillow (immagini del widget)
+        run: pip install pillow
+
       - name: Calcola la notte
         env:
           ESPN_LEAGUE_ID: ${{ secrets.ESPN_LEAGUE_ID }}
