@@ -85,6 +85,10 @@ compaiono solo le sigle ESPN.
 KWGT (Kustom Widget Maker, Play Store) legge i file JSON da internet e li impagini come vuoi.
 I colori calcolati e i Globals di tipo lista richiedono **KWGT Pro**.
 
+Nota sulla sintassi: in KWGT l'indirizzo e il percorso JSON vanno **tra virgolette**,
+es. `$wg("https://…/widget.json", json, ".title")$`. Se l'indirizzo arriva da un Global si scrive
+`gv(squadra)` senza virgolette.
+
 ### File disponibili
 - `widget.json`: la tua squadra (quella del cookie SWID).
 - `widget/team-<id>.json`: uno per ogni squadra della lega, stessa struttura.
@@ -100,8 +104,8 @@ I colori calcolati e i Globals di tipo lista richiedono **KWGT Pro**.
 3. Aggiungi un secondo Global di tipo **Lista**, nome `pagina`, con le stesse voci ma come valore
    il campo `page` della squadra (serve per aprire la pagina giusta al tocco).
 4. In tutte le formule usa `gv(squadra)` come indirizzo, per esempio:
-   - titolo: `$wg(gv(squadra), json, .title)$`
-   - riga di classifica: `$wg(gv(squadra), json, .lines[0])$` (da `[0]` a `[9]`)
+   - titolo: `$wg(gv(squadra), json, ".title")$`
+   - riga di classifica: `$wg(gv(squadra), json, ".lines[0]")$` (da `[0]` a `[9]`)
 5. **Touch → Open link** con la formula `$gv(pagina)$`.
 
 Per cambiare squadra: tieni premuto il widget → modifica (si apre KWGT) → **Globals** →
@@ -115,7 +119,7 @@ Le righe pronte (`.lines`) sono testo semplice: usa un font monospazio. Per i **
   `.mine` giocatore della squadra scelta, `.fa` free agent (lo stesso vale per `.flop`)
 - `.top[0].s.pts`, `.s.reb`, `.s.ast`, `.s.stl`, `.s.blk`, `.s.tpm`, `.s.fg`, `.s.ft`: i numeri
 - `.top[0].c.pts`, `.c.reb`, …: il colore esadecimale di ciascun numero (es. `#2EE07A`);
-  in KWGT, colore del testo con formula: `$wg(gv(squadra), json, .top[0].c.ft)$`
+  in KWGT, colore del testo con formula: `$wg(gv(squadra), json, ".top[0].c.ft")$`
 - `.team.name`, `.team.value`, `.team.played`, `.team.roster_size`: la squadra scelta
 - `.team.totals.pts`, `.reb`, … e `.team.totals.s.fg` / `.s.ft` (percentuali già formattate),
   `.team.totals.c.<cat>` colore, `.team.totals.rank.<cat>` posizione nella lega stanotte
