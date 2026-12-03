@@ -94,6 +94,30 @@ Nota sulla sintassi: in KWGT l'indirizzo e il percorso JSON vanno **tra virgolet
 es. `$wg("https://…/widget.json", json, ".title")$`. I testi si uniscono con `+`, e `gv(squadra)`
 va fuori dalle virgolette: `"https://…/widget/" + gv(squadra) + ".json"`.
 
+### Configurazione veloce: un solo elemento
+Ogni file widget contiene anche il widget **già impaginato in un unico testo**:
+- `rich`: con i numeri colorati (tag colore di Kustom `[c=#RRGGBB]…[/c]`);
+- `text`: lo stesso senza colori, se i tag non vengono interpretati.
+
+1. Widget KWGT 4×3 → editor → **+** → **Testo**.
+2. Nel campo del testo metti (squadra scelta dal Global `squadra`, lega demo):
+
+```
+$wg("https://fede-russo.github.io/FantaNBA-Widget/demo/widget/" + gv(squadra) + ".json", json, ".rich")$
+```
+
+   oppure, senza Global, la tua squadra:
+
+```
+$wg("https://fede-russo.github.io/FantaNBA-Widget/widget.json", json, ".rich")$
+```
+
+3. Font **monospazio** (es. Roboto Mono, Ubuntu Mono, Source Code Pro) per le colonne allineate;
+   regola la dimensione finché le righe stanno nella larghezza.
+4. Sfondo: nella scheda **Background** o con una forma (Shape) dietro al testo.
+
+Se vedi comparire i `[c=#…]` come testo, sostituisci `.rich` con `.text`.
+
 ### Primo test (5 minuti)
 1. Aggiungi un widget KWGT alla home e toccalo per aprire l'editor.
 2. Aggiungi un elemento **Testo** con la formula:

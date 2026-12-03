@@ -419,6 +419,57 @@ def wplayer(p: dict, mine: bool) -> dict:
             "s": p["s"], "c": p["c"], "mine": mine, "fa": bool(p["fa"])}
 
 
+# ---------------------------------------------------------------- testo pronto per KWGT
+
+MUTED = "#8B93A1"
+
+
+def kc(text, color: str) -> str:
+    """Testo colorato con i tag di Kustom."""
+    return f"[c={color}]{text}[/c]"
+
+
+def _pad(colored: str, plain: str, width: int) -> str:
+    return colored + " " * max(0, width - len(plain))
+
+
+def rich_row(p: dict, idx, mine: bool) -> str:
+    """Una riga del widget: ogni numero colorato in base al suo impatto, colonne allineate."""
+    c = p["c"]
+    tag = "★" if mine else ("+" if p["fa"] else " ")
+    name = p["short"].split(". ", 1)[-1][:10]
+    core_plain = f"{p['pts']}/{p['reb']}/{p['ast']}"
+    core = "/".join(kc(p[k], c[k]) for k in ("pts", "reb", "ast"))
+    ex = [(f"{p[k]}{sfx}", c[k]) for k, sfx in (("stl", "s"), ("blk", "b"), ("tpm", "t")) if p[k]]
+    ex_plain = "".join(t for t, _ in ex)
+    extras = "".join(kc(t, col) for t, col in ex)
+    fg_plain = f"{p['fgm']}-{p['fga']}"
+    ft_plain = f"{p['ftm']}-{p['fta']}" if p["fta"] else ""
+    head = f"{idx:>2}{tag}" if isinstance(idx, int) else f"{idx:>3}"
+    return (f"{head}{name:<10} " + _pad(core, core_plain, 9) + _pad(extras, ex_plain, 7)
+            + _pad(kc(fg_plain, c["fg"]), fg_plain, 6)
+            + _pad(kc(ft_plain, c["ft"]) if ft_plain else "", ft_plain, 6)
+            + kc(f"{p['value']:+.2f}", impact_color(p["value"], scale=1.5)))
+
+
+def rich_team(team: dict | None, team_players: list[dict], totals: dict | None) -> list[str]:
+    if not totals:
+        return []
+    name = team["name"] if team else "La mia squadra"
+    roster = team["roster_size"] if team else len(team_players)
+    out = [f"[b]{name}[/b] {kc(f'{len(team_players)}/{roster} in campo', MUTED)} "
+           + kc(f"{totals['value']:+.2f}", impact_color(totals["value"] / 3, scale=1.5))]
+    cc = totals["c"]
+    fg = f"{totals['fg_pct'] * 100:.1f}" if totals["fg_pct"] is not None else "–"
+    ft = f"{totals['ft_pct'] * 100:.1f}" if totals["ft_pct"] is not None else "–"
+    cells = [("PTS", totals["pts"], "pts"), ("REB", totals["reb"], "reb"), ("AST", totals["ast"], "ast"),
+             ("3PM", totals["tpm"], "tpm"), ("STL", totals["stl"], "stl"), ("BLK", totals["blk"], "blk"),
+             ("FG%", fg, "fg"), ("FT%", ft, "ft")]
+    for chunk in (cells[:4], cells[4:]):
+        out.append("  ".join(f"{kc(lbl, MUTED)} {kc(v, cc[k])}" for lbl, v, k in chunk))
+    return out
+
+
 def build_widget(title: str, top: list[dict], flops: list[dict], is_mine, team: dict | None,
                  team_players: list[dict], totals: dict | None, team_rows: int) -> dict:
     """Contenuto del widget, con ★ e blocco squadra riferiti alla squadra indicata."""
@@ -447,9 +498,22 @@ def build_widget(title: str, top: list[dict], flops: list[dict], is_mine, team: 
                        if totals else None),
             "players": [wplayer(p, True) for p in team_players[:team_rows]],
         }
+    updated = datetime.now(ZoneInfo("Europe/Rome")).strftime("%H:%M")
+    # Tutto il widget in un solo testo: basta un elemento Testo in KWGT.
+    rich = [f"[b]{title}[/b]  " + kc(f"agg. {updated}", MUTED)]
+    rich += [rich_row(p, i, is_mine(p)) for i, p in enumerate(top, 1)]
+    if flops:
+        rich.append(rich_row(flops[0], "▼", is_mine(flops[0])))
+    team_lines = rich_team(team, team_players, totals)
+    if team_lines:
+        rich.append("")
+        rich += team_lines
+    plain = [f"{title}  agg. {updated}"] + lines
     return {
         "title": title,
-        "updated": datetime.now(ZoneInfo("Europe/Rome")).strftime("%H:%M"),
+        "updated": updated,
+        "rich": "\n".join(rich),
+        "text": "\n".join(plain),
         "lines": lines,
         "top": [wplayer(p, is_mine(p)) for p in top],
         "flop": wplayer(flops[0], is_mine(flops[0])) if flops else None,
