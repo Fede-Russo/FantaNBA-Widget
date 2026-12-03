@@ -187,7 +187,7 @@ Le righe pronte (`.lines`) sono testo semplice: usa un font monospazio. Per i **
   `.mine` giocatore della squadra scelta, `.fa` free agent (lo stesso vale per `.flop`)
 - `.top[0].s.pts`, `.s.reb`, `.s.ast`, `.s.stl`, `.s.blk`, `.s.tpm`, `.s.fg`, `.s.ft`: i numeri
 - `.top[0].c.pts`, `.c.reb`, …: il colore esadecimale di ciascun numero (es. `#2EE07A`);
-  in KWGT, colore del testo con formula: `$wg(gv(squadra), json, ".top[0].c.ft")$`
+  in KWGT, colore del testo con formula: `$wg("https://fede-russo.github.io/FantaNBA-Widget/demo/widget/" + gv(squadra) + ".json?h=" + df(yyyyMMddHH), json, ".top[0].c.ft")$`
 - `.team.name`, `.team.value`, `.team.played`, `.team.roster_size`: la squadra scelta
 - `.team.totals.pts`, `.reb`, … e `.team.totals.s.fg` / `.s.ft` (percentuali già formattate),
   `.team.totals.c.<cat>` colore, `.team.totals.rank.<cat>` posizione nella lega stanotte
