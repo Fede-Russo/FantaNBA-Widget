@@ -5,7 +5,8 @@ Ogni mattina calcola le migliori (e peggiori) prestazioni della notte NBA con un
 post "top performers" basati su Basketball Monster. Pubblica:
 
 - `docs/index.html`: pagina mobile con Top, La mia squadra, Free agent, Flop, Partite
-- `docs/widget.json`: file piccolo da leggere con un widget Android (KWGT)
+- `docs/widget.json` e `docs/widget/team-<id>.json`: file piccoli per il widget Android (KWGT),
+  uno per squadra, così la squadra si sceglie dalle impostazioni del widget
 - `docs/nightly.json`: tutti i dati della notte (base per bot, notifiche, ecc.)
 - `docs/nights/AAAA-MM-GG.json`: archivio delle notti (`index.html?notte=2026-12-02`)
 
@@ -81,25 +82,47 @@ compaiono solo le sigle ESPN.
 
 ## Widget Android con KWGT
 
-KWGT (Kustom Widget Maker, Play Store) legge `widget.json` da internet e lo impagini come vuoi.
+KWGT (Kustom Widget Maker, Play Store) legge i file JSON da internet e li impagini come vuoi.
+I colori calcolati e i Globals di tipo lista richiedono **KWGT Pro**.
 
-1. Aggiungi un widget KWGT 4×3 sulla home, toccalo per modificarlo.
-2. Aggiungi un **Testo** per il titolo con la formula:
-   `$wg("https://<tuo-utente>.github.io/fanta-nba-nightly/widget.json", json, .title)$`
-3. Aggiungi un **Testo** per la classifica, una riga per giocatore (da `.lines[0]` a `.lines[8]`):
-   `$wg("https://<tuo-utente>.github.io/fanta-nba-nightly/widget.json", json, .lines[0])$`
-   Usa un font monospazio per tenere allineate le colonne. Le righe pronte non hanno colori.
-   Per un layout più curato con i **numeri colorati**, usa i campi separati:
-   - `.top[0].n` nome, `.top[0].t` squadra, `.top[0].m` minuti, `.top[0].v` valore
-   - `.top[0].s.pts`, `.s.reb`, `.s.ast`, `.s.stl`, `.s.blk`, `.s.tpm`, `.s.fg`, `.s.ft`: i numeri
-   - `.top[0].c.pts`, `.c.reb`, …: il colore esadecimale di ciascun numero (es. `#2EE07A`).
-     In KWGT imposta il colore del testo con una formula: `$wg(URL, json, .top[0].c.ft)$`
-   - `.top[0].vc` colore del valore, `.top[0].mine` tuo giocatore, `.top[0].fa` free agent
-   - lo stesso schema vale per `.flop`.
-4. **Touch → Open link** verso la pagina `index.html` per aprire il dettaglio.
+### File disponibili
+- `widget.json`: la tua squadra (quella del cookie SWID).
+- `widget/team-<id>.json`: uno per ogni squadra della lega, stessa struttura.
+- `widget/teams.json`: l'elenco delle squadre con, per ciascuna, `url` (il file del widget)
+  e `page` (la pagina già aperta su quella squadra). Aprilo nel browser per copiare gli indirizzi.
 
-Nelle righe pronte: `★` = tuo giocatore, `+` = free agent; `5s 1b 7t` = rubate, stoppate, triple;
-`13-25` = tiri dal campo.
+### Scegliere la squadra dalle impostazioni del widget
+1. Aggiungi un widget KWGT 4×3 sulla home e toccalo per aprire l'editor.
+2. Scheda **Globals** → **+** → tipo **Lista**, nome `squadra`.
+   Per ogni squadra aggiungi una voce: etichetta = nome della squadra,
+   valore = il suo `url` preso da `widget/teams.json`
+   (es. `https://<tuo-utente>.github.io/fanta-nba-nightly/widget/team-3.json`).
+3. Aggiungi un secondo Global di tipo **Lista**, nome `pagina`, con le stesse voci ma come valore
+   il campo `page` della squadra (serve per aprire la pagina giusta al tocco).
+4. In tutte le formule usa `gv(squadra)` come indirizzo, per esempio:
+   - titolo: `$wg(gv(squadra), json, .title)$`
+   - riga di classifica: `$wg(gv(squadra), json, .lines[0])$` (da `[0]` a `[9]`)
+5. **Touch → Open link** con la formula `$gv(pagina)$`.
+
+Per cambiare squadra: tieni premuto il widget → modifica (si apre KWGT) → **Globals** →
+`squadra` e `pagina` → scegli la squadra → salva. Il widget si aggiorna con ★, totali e
+giocatori della squadra scelta. Se trasformi il layout in un *Komponent* e ne esponi i due
+Globals, la scelta compare anche nelle impostazioni rapide del componente.
+
+### Campi per un layout curato
+Le righe pronte (`.lines`) sono testo semplice: usa un font monospazio. Per i **numeri colorati**:
+- `.top[0].n` nome, `.t` squadra NBA, `.m` minuti, `.v` valore, `.vc` colore del valore,
+  `.mine` giocatore della squadra scelta, `.fa` free agent (lo stesso vale per `.flop`)
+- `.top[0].s.pts`, `.s.reb`, `.s.ast`, `.s.stl`, `.s.blk`, `.s.tpm`, `.s.fg`, `.s.ft`: i numeri
+- `.top[0].c.pts`, `.c.reb`, …: il colore esadecimale di ciascun numero (es. `#2EE07A`);
+  in KWGT, colore del testo con formula: `$wg(gv(squadra), json, .top[0].c.ft)$`
+- `.team.name`, `.team.value`, `.team.played`, `.team.roster_size`: la squadra scelta
+- `.team.totals.pts`, `.reb`, … e `.team.totals.s.fg` / `.s.ft` (percentuali già formattate),
+  `.team.totals.c.<cat>` colore, `.team.totals.rank.<cat>` posizione nella lega stanotte
+- `.team.players[0]`…: i giocatori della squadra scelta scesi in campo, stessi campi di `.top`
+
+Nelle righe pronte: `★` = giocatore della squadra scelta, `+` = free agent;
+`5s 1b 7t` = rubate, stoppate, triple; `13-25` = tiri dal campo.
 
 ## Uso da riga di comando
 

@@ -402,8 +402,67 @@ def rank_league_categories(league_teams: list[dict]) -> None:
             t["totals"]["c"][cat] = impact_color((1 - 2 * (r - 1) / (n - 1)) * 2.5)
 
 
-def widget_row(p: dict, idx: int) -> str:
-    tag = "★" if p["mine"] else ("+" if p["fa"] else " ")
+def site_url(cfg: dict) -> str | None:
+    """Indirizzo pubblico della pagina: da config, oppure dedotto da GitHub Actions."""
+    if cfg.get("site_url"):
+        return cfg["site_url"].rstrip("/") + "/"
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    if repo and "/" in repo:
+        owner, name = repo.split("/", 1)
+        return f"https://{owner.lower()}.github.io/{name}/"
+    return None
+
+
+def wplayer(p: dict, mine: bool) -> dict:
+    return {"n": p["short"], "t": p["team"], "m": p["min"], "l": p["compact"],
+            "v": f"{p['value']:+.2f}", "vc": impact_color(p["value"], scale=1.5),
+            "s": p["s"], "c": p["c"], "mine": mine, "fa": bool(p["fa"])}
+
+
+def build_widget(title: str, top: list[dict], flops: list[dict], is_mine, team: dict | None,
+                 team_players: list[dict], totals: dict | None, team_rows: int) -> dict:
+    """Contenuto del widget, con ★ e blocco squadra riferiti alla squadra indicata."""
+    lines = [widget_row(p, i, is_mine(p)) for i, p in enumerate(top, 1)]
+    if flops:
+        f = flops[0]
+        lines.append(f"Flop: {f['short']} {f['team']}  {f['compact']}  {f['value']:+.2f}")
+    if team_players:
+        label = team["name"] if team else "La mia squadra"
+        lines.append(f"{label}: {len(team_players)} in campo, valore {totals['value']:+.2f}")
+    team_block = None
+    if team or team_players:
+        team_block = {
+            "id": team["id"] if team else None,
+            "name": team["name"] if team else "La mia squadra",
+            "abbrev": team["abbrev"] if team else "",
+            "played": len(team_players),
+            "roster_size": team["roster_size"] if team else len(team_players),
+            "value": f"{totals['value']:+.2f}" if totals else None,
+            "vc": impact_color(totals["value"] / 3, scale=1.5) if totals else impact_color(0),
+            "totals": ({**{k: totals[k] for k in ("pts", "reb", "ast", "stl", "blk", "tpm",
+                                                   "fgm", "fga", "ftm", "fta")},
+                        "s": {"fg": f"{totals['fg_pct'] * 100:.1f}" if totals["fg_pct"] is not None else "–",
+                              "ft": f"{totals['ft_pct'] * 100:.1f}" if totals["ft_pct"] is not None else "–"},
+                        "c": totals["c"], "rank": totals.get("rank"), "rank_of": totals.get("rank_of")}
+                       if totals else None),
+            "players": [wplayer(p, True) for p in team_players[:team_rows]],
+        }
+    return {
+        "title": title,
+        "updated": datetime.now(ZoneInfo("Europe/Rome")).strftime("%H:%M"),
+        "lines": lines,
+        "top": [wplayer(p, is_mine(p)) for p in top],
+        "flop": wplayer(flops[0], is_mine(flops[0])) if flops else None,
+        "team": team_block,
+        # compatibilità con la versione precedente
+        "my_value": team_block["value"] if team_block else None,
+        "my_count": len(team_players),
+    }
+
+
+def widget_row(p: dict, idx: int, mine: bool | None = None) -> str:
+    mine = p["mine"] if mine is None else mine
+    tag = "★" if mine else ("+" if p["fa"] else " ")
     return f"{idx:>2} {tag} {p['short']} {p['team']}  {p['compact']}  {p['value']:+.2f}"
 
 
@@ -507,22 +566,36 @@ def cmd_run(args: argparse.Namespace) -> int:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     (OUT_DIR / "nightly.json").write_text(json.dumps(output, ensure_ascii=False, indent=1),
                                           encoding="utf-8")
-    def wplayer(p: dict) -> dict:
-        return {"n": p["short"], "t": p["team"], "m": p["min"], "l": p["compact"],
-                "v": f"{p['value']:+.2f}", "vc": impact_color(p["value"], scale=1.5),
-                "s": p["s"], "c": p["c"], "mine": p["mine"], "fa": bool(p["fa"])}
-
-    widget = {
-        "title": output["widget"]["title"],
-        "updated": datetime.now(ZoneInfo("Europe/Rome")).strftime("%H:%M"),
-        "lines": widget_lines,
-        "top": [wplayer(p) for p in widget_top],
-        "flop": wplayer(flops[0]) if flops else None,
-        "my_value": f"{team_totals(mine)['value']:+.2f}" if mine else None,
-        "my_count": len(mine),
-    }
+    # Widget: widget.json per la tua squadra, più un file per ogni squadra della lega,
+    # così in KWGT la squadra si sceglie da un Global di tipo lista.
+    title = output["widget"]["title"]
+    team_rows = cfg.get("widget_team_rows", 6)
+    default_team = next((t for t in league_teams if t["id"] == output["default_team_id"]), None)
+    widget = build_widget(title, widget_top, flops, lambda p: p["mine"], default_team, mine,
+                          team_totals(mine) if mine else None, team_rows)
+    if default_team:   # totali con le posizioni nella lega
+        widget = build_widget(title, widget_top, flops, lambda p: p["mine"], default_team,
+                              default_team["players"], default_team["totals"], team_rows)
     (OUT_DIR / "widget.json").write_text(json.dumps(widget, ensure_ascii=False, indent=1),
                                          encoding="utf-8")
+
+    wdir = OUT_DIR / "widget"
+    wdir.mkdir(exist_ok=True)
+    for old in wdir.glob("team-*.json"):
+        old.unlink()
+    base = site_url(cfg)
+    index = []
+    for t in league_teams:
+        fname = f"widget/team-{t['id']}.json"
+        w = build_widget(title, widget_top, flops, lambda p, tid=t["id"]: p["fteam"] == tid,
+                         t, t["players"], t["totals"], team_rows)
+        (OUT_DIR / fname).write_text(json.dumps(w, ensure_ascii=False, indent=1), encoding="utf-8")
+        index.append({"id": t["id"], "name": t["name"], "abbrev": t["abbrev"],
+                      "mine": t["id"] == output["default_team_id"],
+                      "file": fname, "url": (base + fname) if base else None,
+                      "page": (f"{base}?squadra={t['id']}") if base else None})
+    (wdir / "teams.json").write_text(json.dumps({"site": base, "teams": index},
+                                                ensure_ascii=False, indent=1), encoding="utf-8")
     archive = OUT_DIR / "nights"
     archive.mkdir(exist_ok=True)
     (archive / f"{night.isoformat()}.json").write_text(

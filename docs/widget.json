@@ -1,6 +1,6 @@
 {
  "title": "Notte 02/12 · 11 partite",
- "updated": "19:42",
+ "updated": "19:46",
  "lines": [
   " 1   L. Doncic LAL  45/12/11 5s 1b 7t 13-25  +1.91",
   " 2   V. Wembanyama SA  34/11/5 2s 2b 3t 11-19  +1.16",
@@ -284,6 +284,7 @@
   "mine": false,
   "fa": false
  },
+ "team": null,
  "my_value": null,
  "my_count": 0
 }
