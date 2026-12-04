@@ -11,7 +11,8 @@ post "top performers" basati su Basketball Monster. Pubblica:
 - `docs/index.html`: pagina mobile con Top, La mia squadra, Free agent, Flop, Partite
 - `docs/widget.json` e `docs/widget/<SIGLA>.json`: file piccoli per il widget Android (KWGT),
   uno per squadra, così la squadra si sceglie dalle impostazioni del widget
-- `docs/nightly.json`: tutti i dati della notte (base per bot, notifiche, ecc.)
+- `docs/nightly.json`: tutti i dati della notte (base per bot, notifiche, ecc.), compresi
+  `week` (migliori della settimana) e `matchups` (matchup ESPN della settimana)
 - `docs/nights/AAAA-MM-GG.json`: archivio delle notti (`index.html?notte=2026-12-02`)
 
 ## Come si calcola il valore
@@ -36,8 +37,12 @@ Le baseline si ricalcolano ogni mattina, quindi si adattano alla stagione.
 ## Messa online (una volta sola)
 
 1. Il progetto vive nel repository `Fede-Russo/FantaNBA-Widget` (pubblico).
-2. **Settings → Pages**: "Deploy from a branch", branch `main`, cartella `/docs`.
+2. **Settings → Pages**: "Deploy from a branch", branch **`gh-pages`**, cartella **`/ (root)`**.
    La pagina sarà su `https://fede-russo.github.io/FantaNBA-Widget/`.
+   Il ramo `gh-pages` lo crea il workflow alla prima esecuzione e lo riscrive da zero ogni
+   mattina: lì finiscono pagina, JSON e immagini del widget, mentre su `main` restano solo il
+   codice, lo storico (`data/`) e l'archivio delle notti (`docs/nights/`). Così le ~90 immagini
+   al giorno non si accumulano nel repository.
    Con un account gratuito Pages richiede un repository **pubblico**: i segreti restano
    comunque privati, ma la classifica (e chi sono i tuoi giocatori) è visibile a chi ha il link.
 3. **Settings → Actions → General → Workflow permissions**: "Read and write permissions".
@@ -125,6 +130,40 @@ $"https://fede-russo.github.io/FantaNBA-Widget/widget.png?h=" + df(yyyyMMddHH)$
 3. Larghezza dell'immagine = larghezza del widget. Per il tema chiaro usa `-light.png`.
 
 Non servono font sul telefono né sfondo: è tutto nell'immagine, leggibile su qualsiasi wallpaper.
+
+### Widget a sezioni: un tocco per passare alla successiva
+Per ogni squadra ci sono quattro immagini, tutte della stessa misura. In alto un indicatore
+mostra la sezione attiva (`● TOP ○ FLOP ○ SQUADRE ○ SETTIMANA`):
+
+| Sezione | Contenuto |
+|---|---|
+| `top` | migliori 8 della notte (almeno 20 minuti) e totali della squadra scelta con la posizione nella lega |
+| `flop` | peggiori 12 della notte (almeno 20 minuti) |
+| `squadre` | matchup ufficiali ESPN della settimana: le 8 categorie di ogni squadra, in bianco quelle vinte, e il punteggio V-P(-N). Prima c'è il matchup della squadra scelta |
+| `settimana` | migliori 12 dall'inizio della settimana di matchup a ieri notte: totali, partite giocate (`3G`) e somma dei valori. Si aggiorna ogni mattina |
+
+Indirizzi: `widget/<SIGLA>-<sezione>.png` (tema chiaro: `widget/<SIGLA>-<sezione>-light.png`),
+per la tua squadra senza Global `widget-<sezione>.png`. `widget/<SIGLA>.png` resta uguale alla
+sezione `top`, quindi un widget già fatto continua a funzionare.
+
+In KWGT (sul widget immagine che hai già):
+1. Scheda **Globals** → **+** → **Lista**, nome `sezione`. Voci, in quest'ordine:
+   `top`, `flop`, `squadre`, `settimana`. Valore attuale: `top`.
+2. Nell'elemento **Immagine**, campo Bitmap:
+
+```
+$"https://fede-russo.github.io/FantaNBA-Widget/widget/" + gv(squadra) + "-" + gv(sezione) + ".png?h=" + df(yyyyMMddHH)$
+```
+
+3. Sempre sull'immagine, scheda **Touch** → **+** → azione **Switch Global**, Global `sezione`,
+   operazione **Next value** (valore successivo). Dopo `settimana` ricomincia da `top`.
+4. Per aprire la pagina, al posto del tocco sull'immagine: aggiungi sopra l'intestazione (la
+   zona "NBA … data") una **Forma** trasparente con Touch → **Open link**
+   `$"https://fede-russo.github.io/FantaNBA-Widget/?squadra=" + gv(squadra)$`.
+
+Senza lega ESPN collegata la sezione `squadre` mostra un messaggio. Se la lettura dei matchup
+ESPN non riesce, mostra una **stima**: i totali della settimana dei roster attuali (panchina
+compresa) e la posizione nella lega per categoria.
 
 ### Configurazione veloce: un solo elemento di testo
 Ogni file widget contiene anche il widget **già impaginato in un unico testo**:
@@ -247,6 +286,5 @@ dai server cloud, per questo non viene usata.
 ## Idee per i prossimi passi
 
 - Notifica Telegram al mattino con la top 5 e i tuoi giocatori
-- Matchup della settimana ESPN: confronto categoria per categoria con l'avversario
 - Classifica a 7 e 14 giorni (giocatori in forma) e alert sui free agent caldi
 - App Android nativa (Jetpack Glance) che legge lo stesso `nightly.json`

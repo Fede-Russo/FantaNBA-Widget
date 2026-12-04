@@ -74,15 +74,39 @@ jobs:
             python fanta_nightly.py run
           fi
 
-      - name: Salva i risultati
+      # Su main restano solo lo storico (data/) e l'archivio delle notti: le immagini
+      # del widget (circa 90 al giorno) andrebbero ad appesantire il repository.
+      - name: Salva lo storico
         if: steps.gate.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs data
+          git add data docs/nights
           if git diff --cached --quiet; then
             echo "Nessuna novità"
           else
             git commit -m "Notte NBA $(date -u +%Y-%m-%d)"
             git push
           fi
+
+      # Il sito (pagina, JSON e immagini) va sul ramo gh-pages, riscritto da zero ogni volta:
+      # le immagini dei giorni passati non si accumulano.
+      # Impostazione una tantum: Settings -> Pages -> branch "gh-pages", cartella "/ (root)".
+      - name: Pubblica il sito (ramo gh-pages)
+        if: steps.gate.outputs.run == 'true'
+        env:
+          TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          format="$(git rev-parse --show-object-format)"
+          rm -rf /tmp/site
+          cp -r docs /tmp/site
+          touch /tmp/site/.nojekyll
+          cd /tmp/site
+          git init -q --object-format="$format" -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Sito $(date -u +%Y-%m-%d)"
+          git push -f "https://x-access-token:${TOKEN}@github.com/${REPO}.git" gh-pages
+          echo "Pubblicati $(git ls-files | wc -l) file sul ramo gh-pages"

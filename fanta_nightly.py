@@ -20,6 +20,7 @@ import csv
 import json
 import math
 import os
+import shutil
 import statistics
 import sys
 import time
@@ -39,8 +40,16 @@ CONFIG_FILE = ROOT / "config.json"
 
 ESPN_SCOREBOARD = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={d}"
 ESPN_SUMMARY = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event={gid}"
-ESPN_FANTASY = ("https://lm-api-reads.fantasy.espn.com/apis/v3/games/fba/seasons/{season}"
-                "/segments/0/leagues/{league}?view=mRoster&view=mTeam")
+ESPN_FANTASY_SEASON = "https://lm-api-reads.fantasy.espn.com/apis/v3/games/fba/seasons/{season}"
+ESPN_FANTASY = ESPN_FANTASY_SEASON + "/segments/0/leagues/{league}?view=mRoster&view=mTeam"
+ESPN_MATCHUPS = (ESPN_FANTASY_SEASON + "/segments/0/leagues/{league}"
+                 "?view=mMatchupScore&view=mScoreboard&view=mSettings&view=mStatus")
+# Calendario NBA nelle "giornate" (scoring period) di ESPN Fantasy: serve per sapere
+# a quale settimana di matchup appartiene la notte.
+ESPN_PRO_SCHEDULE = ESPN_FANTASY_SEASON + "?view=proTeamSchedules_wl"
+# id delle statistiche ESPN Fantasy basket -> nostre categorie
+ESPN_STAT_IDS = {"0": "pts", "6": "reb", "3": "ast", "2": "stl", "1": "blk", "17": "tpm",
+                 "19": "fg", "20": "ft"}
 
 ET = ZoneInfo("America/New_York")
 USER_AGENT = "fanta-nba-nightly/1.0"
@@ -171,15 +180,23 @@ def fetch_box(game: dict, night: date) -> list[dict]:
     return rows
 
 
-def fetch_league(season: int) -> dict | None:
-    """Roster della lega ESPN privata. Ritorna None se mancano le credenziali."""
+def espn_credentials() -> tuple[str, dict] | None:
     league = os.environ.get("ESPN_LEAGUE_ID")
     s2 = os.environ.get("ESPN_S2")
     swid = os.environ.get("ESPN_SWID")
     if not (league and s2 and swid):
         return None
-    data = http_json(ESPN_FANTASY.format(season=season, league=league),
-                     cookies={"espn_s2": s2, "SWID": swid})
+    return league, {"espn_s2": s2, "SWID": swid}
+
+
+def fetch_league(season: int) -> dict | None:
+    """Roster della lega ESPN privata. Ritorna None se mancano le credenziali."""
+    cred = espn_credentials()
+    if not cred:
+        return None
+    league, cookies = cred
+    swid = cookies["SWID"]
+    data = http_json(ESPN_FANTASY.format(season=season, league=league), cookies=cookies)
     teams = data.get("teams", [])
     forced_team = os.environ.get("ESPN_TEAM_ID")
     swid_norm = swid.strip().upper()
@@ -205,6 +222,104 @@ def fetch_league(season: int) -> dict | None:
     my_name = next((t["name"] for t in team_info if t["id"] == my_team_id), None)
     return {"teams": team_info, "rostered": rostered, "mine": mine,
             "my_team_id": my_team_id, "my_team": my_name}
+
+
+def _week_bounds(night: date, sp_night: int | None, sps: list[int] | None) -> tuple[date, date]:
+    """Primo e ultimo giorno della settimana di matchup (fuso USA). Senza dati ESPN: lun-dom."""
+    if sp_night and sps:
+        return (night - timedelta(days=sp_night - min(sps)),
+                night + timedelta(days=max(sps) - sp_night))
+    start = night - timedelta(days=night.weekday())
+    return start, start + timedelta(days=6)
+
+
+def _scoring_period_of(season: int, game_ids: set[str]) -> int | None:
+    """Giornata ESPN Fantasy che contiene le partite della notte."""
+    if not game_ids:
+        return None
+    pro = http_json(ESPN_PRO_SCHEDULE.format(season=season))
+    for team in pro.get("settings", {}).get("proTeams", []):
+        for sp, games in (team.get("proGamesByScoringPeriod") or {}).items():
+            if any(str(g.get("id")) in game_ids for g in games):
+                return int(sp)
+    return None
+
+
+def _matchup_side(side: dict | None) -> dict | None:
+    if not side:
+        return None
+    score = side.get("cumulativeScore") or {}
+    live = side.get("cumulativeScoreLive") or {}
+    if live.get("scoreByStat"):          # punteggio in tempo reale, se ESPN lo fornisce
+        score = live
+    stats, results = {}, {}
+    for sid, v in (score.get("scoreByStat") or {}).items():
+        cat = ESPN_STAT_IDS.get(str(sid))
+        if cat and isinstance(v, dict) and v.get("score") is not None:
+            stats[cat] = v["score"]
+            results[cat] = (v.get("result") or "").upper() or None
+    return {"team_id": side.get("teamId"), "wins": score.get("wins") or 0,
+            "losses": score.get("losses") or 0, "ties": score.get("ties") or 0,
+            "stats": stats, "results": results}
+
+
+def _settle(home: dict, away: dict | None) -> None:
+    """Esito di ogni categoria (se ESPN non lo indica) e conteggio vinte/perse/pari."""
+    if not away:
+        return
+    w = l = t = 0
+    for cat in CATEGORIES:
+        a, b = home["stats"].get(cat), away["stats"].get(cat)
+        if a is None or b is None:
+            continue
+        if not home["results"].get(cat) or not away["results"].get(cat):
+            r = "WIN" if a > b else "LOSS" if a < b else "TIE"
+            home["results"][cat] = r
+            away["results"][cat] = {"WIN": "LOSS", "LOSS": "WIN"}.get(r, "TIE")
+        r = home["results"][cat]
+        w, l, t = w + (r == "WIN"), l + (r == "LOSS"), t + (r == "TIE")
+    if not (home["wins"] or home["losses"] or home["ties"]):
+        home.update(wins=w, losses=l, ties=t)
+        away.update(wins=l, losses=w, ties=t)
+
+
+def fetch_matchups(season: int, night: date, game_ids: set[str]) -> dict | None:
+    """Matchup ufficiali ESPN della settimana che contiene la notte (categorie e punteggio)."""
+    cred = espn_credentials()
+    if not cred:
+        return None
+    league, cookies = cred
+    data = http_json(ESPN_MATCHUPS.format(season=season, league=league), cookies=cookies)
+    periods = {int(k): v for k, v in (data.get("settings", {}).get("scheduleSettings", {})
+                                      .get("matchupPeriods") or {}).items()}
+    sp_night = None
+    try:
+        sp_night = _scoring_period_of(season, game_ids)
+    except RuntimeError as err:
+        print(f"Attenzione: calendario ESPN non disponibile ({err})", file=sys.stderr)
+    period = next((k for k, sps in periods.items() if sp_night in sps), None) if sp_night else None
+    if period is None:
+        period = data.get("status", {}).get("currentMatchupPeriod")
+    start, end = _week_bounds(night, sp_night, periods.get(period))
+    games = []
+    for m in data.get("schedule", []):
+        if m.get("matchupPeriodId") != period:
+            continue
+        home, away = _matchup_side(m.get("home")), _matchup_side(m.get("away"))
+        if not home:
+            continue
+        _settle(home, away)
+        games.append({"home": home, "away": away})
+    # Riepilogo nel log di GitHub Actions (nessun dato riservato) per controllare il formato.
+    sample = next((m for m in data.get("schedule", []) if m.get("matchupPeriodId") == period), {})
+    print(f"Matchup ESPN: settimana {period}, giornata {sp_night}, {start}..{end}, "
+          f"{len(games)} sfide; campi: {sorted(sample)}; "
+          f"lato: {sorted((sample.get('home') or {}))}; "
+          f"categorie: {sorted(((sample.get('home') or {}).get('cumulativeScore') or {}).get('scoreByStat') or {})}")
+    if not games:
+        return None
+    return {"source": "espn", "period": period, "start": start.isoformat(),
+            "end": end.isoformat(), "games": games}
 
 
 # ---------------------------------------------------------------- storico stagionale
@@ -358,6 +473,70 @@ def evaluate(rows: list[dict], b: dict, league: dict | None, my_names: set[str],
             rank += 1
         p["rank"] = rank if p["qualified"] else None
     return out
+
+
+def week_players(log: list[dict], start: date, end: date, b: dict, league: dict | None,
+                 my_names: set[str], my_ids: set[str]) -> list[dict]:
+    """Classifica della settimana: somma dei valori di ogni partita giocata da `start` a `end`.
+
+    Somma (non media): in un fanta a categorie conta anche quante partite gioca un giocatore.
+    """
+    rows = [r for r in log if start.isoformat() <= r["date"] <= end.isoformat()]
+    agg: dict[str, dict] = {}
+    for p in evaluate(rows, b, league, my_names, my_ids, 0):
+        a = agg.get(p["player_id"])
+        if a is None:
+            a = agg[p["player_id"]] = {
+                **{k: p[k] for k in ("player_id", "name", "short", "team", "mine", "fa", "fteam")},
+                **{k: 0 for k in ("gp", "min", "pts", "reb", "ast", "stl", "blk", "tpm", "tpa",
+                                  "fgm", "fga", "ftm", "fta", "to")},
+                "value": 0.0, "zsum": {c: 0.0 for c in CATEGORIES}}
+        a["gp"] += 1
+        a["value"] += p["value"]
+        for k in ("min", "pts", "reb", "ast", "stl", "blk", "tpm", "tpa", "fgm", "fga", "ftm", "fta", "to"):
+            a[k] += p[k]
+        for c in CATEGORIES:
+            a["zsum"][c] += p["z"][c]
+    out = []
+    for a in agg.values():
+        zsum = a.pop("zsum")
+        a["value"] = round(a["value"], 2)
+        a["z"] = {c: round(v / a["gp"], 2) for c, v in zsum.items()}      # impatto medio a partita
+        a["c"] = {c: impact_color(v) for c, v in a["z"].items()}
+        a["s"] = stat_strings(a)
+        a["compact"] = compact_line(a)
+        out.append(a)
+    out.sort(key=lambda a: a["value"], reverse=True)
+    for i, a in enumerate(out, 1):
+        a["rank"] = i
+    return out
+
+
+def estimate_matchups(week: list[dict], league_teams: list[dict], start: date, end: date) -> dict | None:
+    """Ripiego senza matchup ESPN: totali della settimana per squadra (roster attuali,
+    panchina compresa), con la posizione nella lega per categoria."""
+    sides = []
+    for t in league_teams:
+        ps = [p for p in week if p["fteam"] == t["id"]]
+        tot = {k: sum(p[k] for p in ps) for k in ("pts", "reb", "ast", "stl", "blk", "tpm",
+                                                   "fgm", "fga", "ftm", "fta")}
+        stats = {k: tot[k] for k in COUNTING}
+        stats["fg"] = tot["fgm"] / tot["fga"] if tot["fga"] else None
+        stats["ft"] = tot["ftm"] / tot["fta"] if tot["fta"] else None
+        sides.append({"team_id": t["id"], "wins": 0, "losses": 0, "ties": 0,
+                      "stats": {k: v for k, v in stats.items() if v is not None}, "results": {}})
+    if not sides:
+        return None
+    n = len(sides)
+    for side in sides:
+        side["rank"] = {}
+    for cat in CATEGORIES:
+        vals = [s["stats"].get(cat) for s in sides]
+        for side, v in zip(sides, vals):
+            side["rank"][cat] = (1 + sum(1 for w in vals if w is not None and w > v)) if v is not None else n
+    sides.sort(key=lambda s: sum(s["rank"].values()))
+    return {"source": "stima", "period": None, "start": start.isoformat(), "end": end.isoformat(),
+            "games": [{"home": s, "away": None} for s in sides]}
 
 
 def team_totals(players: list[dict]) -> dict:
@@ -524,25 +703,34 @@ def build_widget(title: str, top: list[dict], flops: list[dict], is_mine, team: 
     }
 
 
-def render_images(stem: Path, cfg: dict, *, night: str, games: int, top: list[dict],
-                  flop: dict | None, is_mine, team: dict | None, team_players: list[dict],
-                  totals: dict | None, team_keys: dict | None = None) -> None:
-    """PNG del widget in stile Nothing: <stem>.png (scuro) e <stem>-light.png (chiaro)."""
+def render_images(stem: Path, cfg: dict, ctx: dict) -> None:
+    """PNG del widget in stile Nothing, una per sezione e tema:
+    <stem>-top.png, <stem>-flop.png, <stem>-squadre.png, <stem>-settimana.png (scuro) e
+    <stem>-<sezione>-light.png (chiaro). <stem>.png resta la sezione top (indirizzo di prima)."""
     try:
         import render_widget
     except ImportError:
         print("Pillow non installato: immagini del widget saltate", file=sys.stderr)
         return
-    updated = datetime.now(ZoneInfo("Europe/Rome")).strftime("%H:%M")
     for theme in cfg.get("widget_images", ["dark", "light"]):
         suffix = "" if theme == "dark" else f"-{theme}"
-        render_widget.render(
-            stem.with_name(stem.name + suffix + ".png"), theme, night=night, games=games,
-            updated=updated, top=top, flop=flop, is_mine=is_mine,
-            team_name=(team["name"] if team else ("La mia squadra" if team_players else None)),
-            team_played=len(team_players),
-            team_roster=team["roster_size"] if team else len(team_players),
-            team_value=totals["value"] if totals else None, totals=totals, team_keys=team_keys)
+        for section, _ in render_widget.SECTIONS:
+            render_widget.render(stem.with_name(f"{stem.name}-{section}{suffix}.png"), theme,
+                                 section, ctx)
+        shutil.copyfile(stem.with_name(f"{stem.name}-top{suffix}.png"),
+                        stem.with_name(f"{stem.name}{suffix}.png"))
+
+
+def image_context(t: dict | None, *, is_mine, players: list[dict], totals: dict | None,
+                  base: dict) -> dict:
+    """Dati per le immagini riferiti a una squadra (t=None: lega non collegata)."""
+    return {**base, "is_mine": is_mine,
+            "team_id": t["id"] if t else None,
+            "team_name": t["name"] if t else ("La mia squadra" if players else None),
+            "team_played": len(players),
+            "team_roster": t["roster_size"] if t else len(players),
+            "team_value": totals["value"] if totals else None,
+            "totals": totals}
 
 
 def widget_row(p: dict, idx: int, mine: bool | None = None) -> str:
@@ -629,6 +817,29 @@ def cmd_run(args: argparse.Namespace) -> int:
             })
         rank_league_categories(league_teams)
 
+    # Settimana: matchup ufficiali ESPN e migliori giocatori da inizio settimana.
+    matchups = None
+    if league:
+        try:
+            matchups = fetch_matchups(season, night, {str(g["id"]) for g in games})
+        except (RuntimeError, KeyError, TypeError, ValueError, AttributeError) as err:
+            print(f"Attenzione: matchup ESPN non disponibili ({err!r})", file=sys.stderr)
+    if matchups:
+        week_start = date.fromisoformat(matchups["start"])
+        week_end = date.fromisoformat(matchups["end"])
+    else:
+        week_start, week_end = _week_bounds(night, None, None)
+    week = week_players(log, week_start, night, baselines, league, my_names, my_ids)
+    if not matchups and league_teams:
+        matchups = estimate_matchups(week, league_teams, week_start, week_end)
+    if matchups:
+        by_id = {t["id"]: t for t in league_teams}
+        for m in matchups["games"]:
+            for side in (m["home"], m["away"]):
+                if side and side["team_id"] in by_id:
+                    side["key"] = by_id[side["team_id"]]["key"]
+                    side["name"] = by_id[side["team_id"]]["name"]
+
     output = {
         "night": night.isoformat(),
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -648,6 +859,9 @@ def cmd_run(args: argparse.Namespace) -> int:
         "flops": flops,
         "my_team": {"players": mine, "totals": team_totals(mine) if mine else None},
         "free_agents": free_agents,
+        "week": {"start": week_start.isoformat(), "end": night.isoformat(),
+                 "week_end": week_end.isoformat(), "players": week[: cfg.get("week_n", 25)]},
+        "matchups": matchups,
         "all": players,
         "widget": {
             "title": f"Notte {night.strftime('%d/%m')} · {len(finals)} partite",
@@ -670,15 +884,22 @@ def cmd_run(args: argparse.Namespace) -> int:
                               default_team["players"], default_team["totals"], team_rows)
     (OUT_DIR / "widget.json").write_text(json.dumps(widget, ensure_ascii=False, indent=1),
                                          encoding="utf-8")
-    img_args = {"night": night.isoformat(), "games": len(finals), "top": widget_top,
-                "flop": flops[0] if flops else None,
-                "team_keys": {t["id"]: t["key"] for t in league_teams} if league else None}
+    img_base = {"night": night.isoformat(), "games": len(finals),
+                "updated": datetime.now(ZoneInfo("Europe/Rome")).strftime("%H:%M"),
+                "top": qualified[:12],
+                "flops": sorted((p for p in qualified if p["value"] < 0), key=lambda p: p["value"])[:12],
+                "team_keys": {t["id"]: t["key"] for t in league_teams} if league else None,
+                "matchups": matchups,
+                "week": {"start": week_start.isoformat(), "end": night.isoformat(),
+                         "players": week[:12]}}
     if default_team:
-        render_images(OUT_DIR / "widget", cfg, is_mine=lambda p: p["mine"], team=default_team,
-                      team_players=default_team["players"], totals=default_team["totals"], **img_args)
+        render_images(OUT_DIR / "widget", cfg, image_context(
+            default_team, is_mine=lambda p: p["mine"], players=default_team["players"],
+            totals=default_team["totals"], base=img_base))
     else:
-        render_images(OUT_DIR / "widget", cfg, is_mine=lambda p: p["mine"], team=None,
-                      team_players=mine, totals=team_totals(mine) if mine else None, **img_args)
+        render_images(OUT_DIR / "widget", cfg, image_context(
+            None, is_mine=lambda p: p["mine"], players=mine,
+            totals=team_totals(mine) if mine else None, base=img_base))
 
     wdir = OUT_DIR / "widget"
     wdir.mkdir(exist_ok=True)
@@ -691,12 +912,16 @@ def cmd_run(args: argparse.Namespace) -> int:
         w = build_widget(title, widget_top, flops, lambda p, tid=t["id"]: p["fteam"] == tid,
                          t, t["players"], t["totals"], team_rows)
         (OUT_DIR / fname).write_text(json.dumps(w, ensure_ascii=False, indent=1), encoding="utf-8")
-        render_images(wdir / t["key"], cfg, is_mine=lambda p, tid=t["id"]: p["fteam"] == tid,
-                      team=t, team_players=t["players"], totals=t["totals"], **img_args)
+        render_images(wdir / t["key"], cfg, image_context(
+            t, is_mine=lambda p, tid=t["id"]: p["fteam"] == tid, players=t["players"],
+            totals=t["totals"], base=img_base))
         index.append({"key": t["key"], "id": t["id"], "name": t["name"], "abbrev": t["abbrev"],
                       "mine": t["id"] == output["default_team_id"],
                       "file": fname, "url": (base + fname) if base else None,
                       "image": (f"{base}widget/{t['key']}.png") if base else None,
+                      "images": ({sec: f"{base}widget/{t['key']}-{sec}.png"
+                                  for sec in ("top", "flop", "squadre", "settimana")}
+                                 if base else None),
                       "page": (f"{base}?squadra={t['key']}") if base else None})
     (wdir / "teams.json").write_text(json.dumps({"site": base, "teams": index},
                                                 ensure_ascii=False, indent=1), encoding="utf-8")

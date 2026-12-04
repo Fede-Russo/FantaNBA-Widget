@@ -10,6 +10,12 @@
    "file": "widget/DEMO.json",
    "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/DEMO.json",
    "image": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/DEMO.png",
+   "images": {
+    "top": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/DEMO-top.png",
+    "flop": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/DEMO-flop.png",
+    "squadre": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/DEMO-squadre.png",
+    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/DEMO-settimana.png"
+   },
    "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=DEMO"
   },
   {
@@ -21,6 +27,12 @@
    "file": "widget/PIZZ.json",
    "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/PIZZ.json",
    "image": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/PIZZ.png",
+   "images": {
+    "top": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/PIZZ-top.png",
+    "flop": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/PIZZ-flop.png",
+    "squadre": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/PIZZ-squadre.png",
+    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/PIZZ-settimana.png"
+   },
    "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=PIZZ"
   },
   {
@@ -32,6 +44,12 @@
    "file": "widget/SBB.json",
    "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/SBB.json",
    "image": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/SBB.png",
+   "images": {
+    "top": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/SBB-top.png",
+    "flop": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/SBB-flop.png",
+    "squadre": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/SBB-squadre.png",
+    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/SBB-settimana.png"
+   },
    "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=SBB"
   },
   {
@@ -43,6 +61,12 @@
    "file": "widget/TOT.json",
    "url": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/TOT.json",
    "image": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/TOT.png",
+   "images": {
+    "top": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/TOT-top.png",
+    "flop": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/TOT-flop.png",
+    "squadre": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/TOT-squadre.png",
+    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/TOT-settimana.png"
+   },
    "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=TOT"
   }
  ]
