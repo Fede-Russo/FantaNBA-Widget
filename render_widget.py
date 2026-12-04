@@ -73,15 +73,22 @@ def _dotnum(d, x_right, y, s, font, fill):
     d.text((x_right - wdec - gap, y), whole, font=font, fill=fill, anchor="rs")
 
 
-def _player_row(d, y, p, rank_label, mine, th, f):
+def _surname(p: dict) -> str:
+    return p["short"].split(". ", 1)[-1].upper()
+
+
+def _player_row(d, y, p, rank_label, mine, th, f, dup_surnames=frozenset()):
     _text(d, (PAD + 34, y), rank_label, f["row"], th["muted"], "rs")
     cx, cy = PAD + 50, y - 10
     if mine:
         d.ellipse((cx - 7, cy - 7, cx + 7, cy + 7), fill=th["accent"])
     elif p.get("fa"):
         d.ellipse((cx - 7, cy - 7, cx + 7, cy + 7), outline=th["muted"], width=2)
-    name = p["short"].split(". ", 1)[-1].upper()
-    if len(name) > 9:
+    name = _surname(p)
+    if name in dup_surnames:   # due "MITCHELL" in lista: "DONOVAN M" / "DAVION M"
+        first = p["name"].split(" ", 1)[0].upper()
+        name = f"{first} {name[:1]}"[:9]
+    elif len(name) > 9:
         name = name[:8] + "."
     _text(d, (X_NAME, y), name, f["name"], th["fg"])
     x = X_STATS
@@ -110,6 +117,8 @@ def render(path: Path, theme: str, *, night: str, games: int, updated: str,
          "cell": _font("SpaceMono-Bold", 30)}
 
     rows = len(top) + (1 if flop else 0)
+    names = [_surname(p) for p in top + ([flop] if flop else [])]
+    dups = frozenset(n for n in names if names.count(n) > 1)
     h = PAD + 92 + 46 + 40 + rows * ROW_H + (36 if flop else 0)
     if totals:
         h += 40 + 70 + 104
@@ -145,14 +154,14 @@ def render(path: Path, theme: str, *, night: str, games: int, updated: str,
     y += 22
     for i, p in enumerate(top, 1):
         y += ROW_H
-        _player_row(d, y, p, str(i), is_mine(p), th, f)
+        _player_row(d, y, p, str(i), is_mine(p), th, f, dups)
 
     if flop:
         y += 30
         _dotted(d, y, th, PAD + 90)
         _text(d, (PAD, y + 8), "FLOP", f["smallb"], th["accent"], "lm")
         y += ROW_H
-        _player_row(d, y, flop, "", is_mine(flop), th, f)
+        _player_row(d, y, flop, "", is_mine(flop), th, f, dups)
 
     if totals:
         y += 34
