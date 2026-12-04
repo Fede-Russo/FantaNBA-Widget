@@ -224,13 +224,19 @@ def fetch_league(season: int) -> dict | None:
             "my_team_id": my_team_id, "my_team": my_name}
 
 
-def _week_bounds(night: date, sp_night: int | None, sps: list[int] | None) -> tuple[date, date]:
-    """Primo e ultimo giorno della settimana di matchup (fuso USA). Senza dati ESPN: lun-dom."""
-    if sp_night and sps:
-        return (night - timedelta(days=sp_night - min(sps)),
-                night + timedelta(days=max(sps) - sp_night))
-    start = night - timedelta(days=night.weekday())
-    return start, start + timedelta(days=6)
+def _week_bounds(night: date, sp_night: int | None = None,
+                 first_sp: int | None = None) -> tuple[date, date]:
+    """Primo e ultimo giorno della settimana di matchup (fuso USA).
+
+    L'inizio viene dalla prima giornata già conteggiata da ESPN nel matchup; senza dati ESPN
+    è il lunedì. La fine è la domenica (le settimane lunghe, es. All-Star, finiscono più tardi).
+    """
+    if sp_night and first_sp:
+        start = night - timedelta(days=sp_night - first_sp)
+    else:
+        start = night - timedelta(days=night.weekday())
+    last = max(night, start + timedelta(days=6))
+    return start, last + timedelta(days=6 - last.weekday())
 
 
 def _scoring_period_of(season: int, game_ids: set[str]) -> int | None:
@@ -290,19 +296,37 @@ def fetch_matchups(season: int, night: date, game_ids: set[str]) -> dict | None:
         return None
     league, cookies = cred
     data = http_json(ESPN_MATCHUPS.format(season=season, league=league), cookies=cookies)
-    periods = {int(k): v for k, v in (data.get("settings", {}).get("scheduleSettings", {})
-                                      .get("matchupPeriods") or {}).items()}
+    schedule = data.get("schedule", [])
     sp_night = None
     try:
         sp_night = _scoring_period_of(season, game_ids)
     except RuntimeError as err:
         print(f"Attenzione: calendario ESPN non disponibile ({err})", file=sys.stderr)
-    period = next((k for k, sps in periods.items() if sp_night in sps), None) if sp_night else None
-    if period is None:
-        period = data.get("status", {}).get("currentMatchupPeriod")
-    start, end = _week_bounds(night, sp_night, periods.get(period))
+
+    def played_days(period) -> list[int]:
+        """Giornate già conteggiate nel matchup (chiavi di pointsByScoringPeriod)."""
+        out = set()
+        for m in schedule:
+            if m.get("matchupPeriodId") != period:
+                continue
+            for side in (m.get("home"), m.get("away")):
+                for k in ((side or {}).get("pointsByScoringPeriod") or {}):
+                    if str(k).isdigit():
+                        out.add(int(k))
+        return sorted(out)
+
+    # La settimana corrente per ESPN; il lunedì mattina ESPN può essere già passato alla
+    # settimana nuova mentre la notte appena finita (domenica) appartiene alla precedente.
+    period = data.get("status", {}).get("currentMatchupPeriod")
+    days = played_days(period)
+    if sp_night and period and period > 1 and (not days or min(days) > sp_night):
+        prev = played_days(period - 1)
+        if prev and min(prev) <= sp_night:
+            period, days = period - 1, prev
+    days = [x for x in days if sp_night and sp_night - 14 <= x <= sp_night]   # al massimo 2 settimane
+    start, end = _week_bounds(night, sp_night, min(days) if (days and sp_night) else None)
     games = []
-    for m in data.get("schedule", []):
+    for m in schedule:
         if m.get("matchupPeriodId") != period:
             continue
         home, away = _matchup_side(m.get("home")), _matchup_side(m.get("away"))
@@ -311,11 +335,16 @@ def fetch_matchups(season: int, night: date, game_ids: set[str]) -> dict | None:
         _settle(home, away)
         games.append({"home": home, "away": away})
     # Riepilogo nel log di GitHub Actions (nessun dato riservato) per controllare il formato.
-    sample = next((m for m in data.get("schedule", []) if m.get("matchupPeriodId") == period), {})
-    print(f"Matchup ESPN: settimana {period}, giornata {sp_night}, {start}..{end}, "
+    sample = next((m for m in schedule if m.get("matchupPeriodId") == period), {})
+    print(f"Matchup ESPN: settimana {period}, giornata {sp_night}, giornate {days}, {start}..{end}, "
           f"{len(games)} sfide; campi: {sorted(sample)}; "
           f"lato: {sorted((sample.get('home') or {}))}; "
           f"categorie: {sorted(((sample.get('home') or {}).get('cumulativeScore') or {}).get('scoreByStat') or {})}")
+    h = sample.get("home") or {}
+    for label in ("cumulativeScore", "cumulativeScoreLive"):
+        cs = h.get(label) or {}
+        print(f"  {label}: V-P-N {cs.get('wins')}-{cs.get('losses')}-{cs.get('ties')}, "
+              f"punti {(cs.get('scoreByStat') or {}).get('0', {}).get('score')}")
     if not games:
         return None
     return {"source": "espn", "period": period, "start": start.isoformat(),
