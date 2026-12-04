@@ -2,10 +2,13 @@ name: Notte NBA
 
 on:
   schedule:
-    # 06:40 e 08:40 UTC = 07:40 e 09:40 in Italia (ora solare).
-    # Il secondo giro recupera le partite della West Coast finite tardi.
-    - cron: "40 6 * * *"
-    - cron: "40 8 * * *"
+    # Ogni mattina alle 8:00 ora italiana. GitHub usa solo l'ora UTC, quindi:
+    #   07:00 UTC = 8:00 con l'ora solare (inverno)
+    #   06:00 UTC = 8:00 con l'ora legale (estate)
+    # Il passaggio "Solo alle 8 ora italiana" tiene solo quello giusto del giorno.
+    # GitHub può far partire le esecuzioni programmate con qualche minuto di ritardo.
+    - cron: "0 7 * * *"
+    - cron: "0 6 * * *"
   workflow_dispatch:
     inputs:
       date:
@@ -23,29 +26,56 @@ jobs:
   nightly:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Solo alle 8 ora italiana
+        id: gate
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [ "$(TZ=Europe/Rome date +%z)" = "+0200" ]; then want="0 6 * * *"; else want="0 7 * * *"; fi
+          if [ "$EVENT" != "schedule" ] || [ "$SCHEDULE" = "$want" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "In Italia non sono le 8: salto questa esecuzione."
+          fi
+
+      # Il repository usa hash SHA-256: actions/checkout non lo scarica, git clone sì.
+      - name: Scarica il repository
+        if: steps.gate.outputs.run == 'true'
+        env:
+          TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${REPO}.git" .
+          git log --oneline -1
 
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'true'
         with:
           python-version: "3.12"
 
       - name: Installa Pillow (immagini del widget)
+        if: steps.gate.outputs.run == 'true'
         run: pip install pillow
 
       - name: Calcola la notte
+        if: steps.gate.outputs.run == 'true'
         env:
+          NIGHT: ${{ inputs.date }}
           ESPN_LEAGUE_ID: ${{ secrets.ESPN_LEAGUE_ID }}
           ESPN_S2: ${{ secrets.ESPN_S2 }}
           ESPN_SWID: ${{ secrets.ESPN_SWID }}
           ESPN_TEAM_ID: ${{ secrets.ESPN_TEAM_ID }}
         run: |
-          if [ -n "${{ inputs.date }}" ]; then
-            python fanta_nightly.py run --date "${{ inputs.date }}"
+          if [ -n "$NIGHT" ]; then
+            python fanta_nightly.py run --date "$NIGHT"
           else
             python fanta_nightly.py run
           fi
 
       - name: Salva i risultati
+        if: steps.gate.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

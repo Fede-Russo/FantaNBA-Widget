@@ -43,7 +43,7 @@ Le baseline si ricalcolano ogni mattina, quindi si adattano alla stagione.
 3. **Settings → Actions → General → Workflow permissions**: "Read and write permissions".
 4. **Actions → Notte NBA → Run workflow** per la prima esecuzione manuale.
 
-Da lì il job gira da solo alle 07:40 e alle 09:40 (ora italiana) e ricalcola la notte.
+Da lì il job gira da solo ogni mattina alle 8:00 ora italiana (anche con l'ora legale) e calcola la notte.
 
 ## Collegare la lega ESPN privata
 
