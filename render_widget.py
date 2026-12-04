@@ -27,10 +27,12 @@ RADIUS = 56
 ROW_H = 54
 
 # colonne statistiche: (chiave, etichetta, larghezza)
-COLS = [("pts", "PTS", 64), ("reb", "REB", 64), ("ast", "AST", 64), ("stl", "STL", 52),
-        ("blk", "BLK", 52), ("tpm", "3PM", 56), ("fg", "FG", 104), ("ft", "FT", 92)]
+COLS = [("pts", "PTS", 60), ("reb", "REB", 60), ("ast", "AST", 60), ("stl", "STL", 50),
+        ("blk", "BLK", 50), ("tpm", "3PM", 56), ("fg", "FG", 100), ("ft", "FT", 88)]
+NAME_CHARS = 12
 X_NAME = PAD + 70
-X_STATS = PAD + 226
+X_TEAM = X_NAME + 204      # squadra fantasy (sigla) o FA
+X_STATS = X_TEAM + 62
 
 
 def _font(name: str, size: int) -> ImageFont.FreeTypeFont:
@@ -77,20 +79,29 @@ def _surname(p: dict) -> str:
     return p["short"].split(". ", 1)[-1].upper()
 
 
-def _player_row(d, y, p, rank_label, mine, th, f, dup_surnames=frozenset()):
+def _display_name(p: dict, dup_surnames) -> str:
+    """Cognome; se in lista c'è un altro giocatore con lo stesso cognome, anche l'inizio del
+    nome di battesimo: "MITCHELL DON" / "MITCHELL DAV"."""
+    name = _surname(p)
+    if name in dup_surnames:
+        first = p["name"].split(" ", 1)[0].upper()
+        return f"{name[:NAME_CHARS - 4]} {first[:3]}"
+    return name if len(name) <= NAME_CHARS else name[:NAME_CHARS - 1] + "."
+
+
+def _player_row(d, y, p, rank_label, mine, th, f, dup_surnames=frozenset(), team_keys=None):
     _text(d, (PAD + 34, y), rank_label, f["row"], th["muted"], "rs")
     cx, cy = PAD + 50, y - 10
     if mine:
         d.ellipse((cx - 7, cy - 7, cx + 7, cy + 7), fill=th["accent"])
-    elif p.get("fa"):
-        d.ellipse((cx - 7, cy - 7, cx + 7, cy + 7), outline=th["muted"], width=2)
-    name = _surname(p)
-    if name in dup_surnames:   # due "MITCHELL" in lista: "DONOVAN M" / "DAVION M"
-        first = p["name"].split(" ", 1)[0].upper()
-        name = f"{first} {name[:1]}"[:9]
-    elif len(name) > 9:
-        name = name[:8] + "."
-    _text(d, (X_NAME, y), name, f["name"], th["fg"])
+    _text(d, (X_NAME, y), _display_name(p, dup_surnames), f["name"], th["fg"])
+    if team_keys is not None:
+        if p.get("fa"):
+            tag, col = "FA", th["fg"]
+        else:
+            tag = team_keys.get(p.get("fteam"), "")
+            col = th["accent"] if mine else th["muted"]
+        _text(d, (X_TEAM, y), tag, f["tag"], col)
     x = X_STATS
     for key, _, width in COLS:
         if key == "fg":
@@ -108,11 +119,13 @@ def _player_row(d, y, p, rank_label, mine, th, f, dup_surnames=frozenset()):
 def render(path: Path, theme: str, *, night: str, games: int, updated: str,
            top: list[dict], flop: dict | None, is_mine, team_name: str | None,
            team_played: int = 0, team_roster: int = 0, team_value: float | None = None,
-           totals: dict | None = None) -> None:
+           totals: dict | None = None, team_keys: dict | None = None) -> None:
+    """team_keys: id squadra fantasy -> sigla; se None (lega non collegata) niente colonna squadra."""
     th = THEMES[theme]
     f = {"big": _font("Doto-Black", 74), "value": _font("Doto-Black", 34),
          "teamval": _font("Doto-Black", 58),
-         "row": _font("SpaceMono-Regular", 27), "name": _font("SpaceMono-Regular", 28),
+         "row": _font("SpaceMono-Regular", 26), "name": _font("SpaceMono-Regular", 26),
+         "tag": _font("SpaceMono-Bold", 22),
          "small": _font("SpaceMono-Regular", 21), "smallb": _font("SpaceMono-Bold", 21),
          "cell": _font("SpaceMono-Bold", 30)}
 
@@ -144,6 +157,8 @@ def render(path: Path, theme: str, *, night: str, games: int, updated: str,
 
     # intestazione colonne
     y += 50
+    if team_keys is not None:
+        _text(d, (X_TEAM, y), "TEAM", f["small"], th["muted"])
     x = X_STATS
     for _, label, width in COLS:
         _text(d, (x + width / 2, y), label, f["small"], th["muted"], "ms")
@@ -154,14 +169,14 @@ def render(path: Path, theme: str, *, night: str, games: int, updated: str,
     y += 22
     for i, p in enumerate(top, 1):
         y += ROW_H
-        _player_row(d, y, p, str(i), is_mine(p), th, f, dups)
+        _player_row(d, y, p, str(i), is_mine(p), th, f, dups, team_keys)
 
     if flop:
         y += 30
         _dotted(d, y, th, PAD + 90)
         _text(d, (PAD, y + 8), "FLOP", f["smallb"], th["accent"], "lm")
         y += ROW_H
-        _player_row(d, y, flop, "", is_mine(flop), th, f, dups)
+        _player_row(d, y, flop, "", is_mine(flop), th, f, dups, team_keys)
 
     if totals:
         y += 34

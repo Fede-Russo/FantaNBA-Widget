@@ -97,8 +97,10 @@ va fuori dalle virgolette: `"https://…/widget/" + gv(squadra) + ".json"`.
 ### Il modo più semplice: il widget come immagine (stile Nothing)
 Ogni mattina lo script disegna il widget già pronto come immagine PNG: card scura o chiara
 con angoli arrotondati, font dot-matrix (Doto) e Space Mono, palette Nothing (bianco/grigio
-per l'impatto positivo/neutro, rosso per quello negativo, punto rosso sui giocatori della
-squadra scelta, cerchio vuoto sui free agent).
+per l'impatto positivo/neutro, rosso per quello negativo). Accanto al cognome c'è la colonna
+**TEAM** con la sigla della squadra fantasy che possiede il giocatore (rossa, con il punto rosso,
+se è la squadra scelta) oppure **FA** se è sul mercato. Se due giocatori hanno lo stesso cognome
+si aggiunge l'inizio del nome: "MITCHELL DON" / "MITCHELL DAV".
 
 | File | Contenuto |
 |---|---|

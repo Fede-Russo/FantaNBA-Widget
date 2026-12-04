@@ -526,7 +526,7 @@ def build_widget(title: str, top: list[dict], flops: list[dict], is_mine, team: 
 
 def render_images(stem: Path, cfg: dict, *, night: str, games: int, top: list[dict],
                   flop: dict | None, is_mine, team: dict | None, team_players: list[dict],
-                  totals: dict | None) -> None:
+                  totals: dict | None, team_keys: dict | None = None) -> None:
     """PNG del widget in stile Nothing: <stem>.png (scuro) e <stem>-light.png (chiaro)."""
     try:
         import render_widget
@@ -542,7 +542,7 @@ def render_images(stem: Path, cfg: dict, *, night: str, games: int, top: list[di
             team_name=(team["name"] if team else ("La mia squadra" if team_players else None)),
             team_played=len(team_players),
             team_roster=team["roster_size"] if team else len(team_players),
-            team_value=totals["value"] if totals else None, totals=totals)
+            team_value=totals["value"] if totals else None, totals=totals, team_keys=team_keys)
 
 
 def widget_row(p: dict, idx: int, mine: bool | None = None) -> str:
@@ -671,7 +671,8 @@ def cmd_run(args: argparse.Namespace) -> int:
     (OUT_DIR / "widget.json").write_text(json.dumps(widget, ensure_ascii=False, indent=1),
                                          encoding="utf-8")
     img_args = {"night": night.isoformat(), "games": len(finals), "top": widget_top,
-                "flop": flops[0] if flops else None}
+                "flop": flops[0] if flops else None,
+                "team_keys": {t["id"]: t["key"] for t in league_teams} if league else None}
     if default_team:
         render_images(OUT_DIR / "widget", cfg, is_mine=lambda p: p["mine"], team=default_team,
                       team_players=default_team["players"], totals=default_team["totals"], **img_args)
