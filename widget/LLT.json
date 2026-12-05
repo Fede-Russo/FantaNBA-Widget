@@ -1,0 +1,302 @@
+{
+ "title": "Notte 04/12 · 2 partite",
+ "updated": "17:00",
+ "rich": "[b]Notte 04/12 · 2 partite[/b]  [c=#8B93A1]agg. 17:00[/c]\n 1+Gafford    [c=#50DB8E]32[/c]/[c=#5FD997]11[/c]/[c=#A1CEBD]5[/c]  [c=#55DA91]3s[/c][c=#A5CEC0]1b[/c][c=#8BD2B1]3t[/c] [c=#3ADE81]12-17[/c] [c=#EF625C]5-8[/c]   [c=#61D898]+0.89[/c]\n 2 Flagg      [c=#2EE07A]38[/c]/[c=#A2CEBE]7[/c]/[c=#62D899]8[/c]   [c=#A5CEC0]1b[/c][c=#B5CBC9]2t[/c]   [c=#90D1B4]13-25[/c] [c=#33DF7D]10-10[/c] [c=#63D899]+0.87[/c]\n 3 Wembanyama [c=#2EE07A]40[/c]/[c=#B7CBCB]6[/c]/[c=#D8999C]2[/c]   [c=#C7C1C9]1s[/c][c=#66D79B]2b[/c][c=#8BD2B1]3t[/c] [c=#54DA90]13-21[/c] [c=#8DD1B2]11-13[/c] [c=#66D79B]+0.84[/c]\n 4 Embiid     [c=#82D3AB]24[/c]/[c=#A2CEBE]7[/c]/[c=#50DB8E]9[/c]   [c=#55DA91]3s[/c][c=#66D79B]2b[/c][c=#B5CBC9]2t[/c] [c=#AFCCC6]7-14[/c]  [c=#C4C9D2]8-10[/c]  [c=#67D79C]+0.82[/c]\n 5 James      [c=#68D79C]28[/c]/[c=#D3A5A9]4[/c]/[c=#BCCACE]4[/c]   [c=#C7C1C9]1s[/c][c=#49DC8A]5t[/c]   [c=#67D79B]10-16[/c] [c=#8DD1B2]3-3[/c]   [c=#83D3AC]+0.53[/c]\n 6 Fox        [c=#A8CDC1]19[/c]/[c=#6ED6A0]10[/c]/[c=#2EE07A]13[/c] [c=#D3A4A8]1t[/c]     [c=#9ECFBC]6-11[/c]  [c=#D4A3A7]6-8[/c]   [c=#97D0B8]+0.33[/c]\n 7 Harper     [c=#56DA91]31[/c]/[c=#DA9495]3[/c]/[c=#BCCACE]4[/c]   [c=#B5CBC9]2t[/c]     [c=#62D899]13-22[/c] [c=#8DD1B2]3-3[/c]   [c=#A5CEC0]+0.21[/c]\n 8 Johnson    [c=#89D2B0]23[/c]/[c=#7ED4A9]9[/c]/[c=#8AD2B0]6[/c]          [c=#79D4A6]8-13[/c]  [c=#8DD1B2]7-8[/c]   [c=#A7CDC1]+0.19[/c]\n  ▼Simons     [c=#F35750]0[/c]/[c=#ED6661]0[/c]/[c=#D8999C]2[/c]    [c=#C7C1C9]1s[/c]     [c=#E2817F]0-4[/c]         [c=#EB6C68]-0.88[/c]",
+ "text": "Notte 04/12 · 2 partite  agg. 17:00\n 1 + D. Gafford DAL  32/11/5 3s 1b 3t 12-17  +0.89\n 2   C. Flagg DAL  38/7/8 1b 2t 13-25  +0.87\n 3   V. Wembanyama SA  40/6/2 1s 2b 3t 13-21  +0.84\n 4   J. Embiid PHI  24/7/9 3s 2b 2t 7-14  +0.82\n 5   L. James PHI  28/4/4 1s 5t 10-16  +0.53\n 6   D. Fox SA  19/10/13 1t 6-11  +0.33\n 7   D. Harper SA  31/3/4 2t 13-22  +0.21\n 8   J. Johnson ATL  23/9/6 8-13  +0.19\nFlop: A. Simons PHI  0/0/2 1s 0-4  -0.88",
+ "lines": [
+  " 1 + D. Gafford DAL  32/11/5 3s 1b 3t 12-17  +0.89",
+  " 2   C. Flagg DAL  38/7/8 1b 2t 13-25  +0.87",
+  " 3   V. Wembanyama SA  40/6/2 1s 2b 3t 13-21  +0.84",
+  " 4   J. Embiid PHI  24/7/9 3s 2b 2t 7-14  +0.82",
+  " 5   L. James PHI  28/4/4 1s 5t 10-16  +0.53",
+  " 6   D. Fox SA  19/10/13 1t 6-11  +0.33",
+  " 7   D. Harper SA  31/3/4 2t 13-22  +0.21",
+  " 8   J. Johnson ATL  23/9/6 8-13  +0.19",
+  "Flop: A. Simons PHI  0/0/2 1s 0-4  -0.88"
+ ],
+ "top": [
+  {
+   "n": "D. Gafford",
+   "t": "DAL",
+   "m": 33,
+   "l": "32/11/5 3s 1b 3t 12-17",
+   "v": "+0.89",
+   "vc": "#61D898",
+   "s": {
+    "pts": "32",
+    "reb": "11",
+    "ast": "5",
+    "stl": "3",
+    "blk": "1",
+    "tpm": "3",
+    "fg": "12/17",
+    "ft": "5/8"
+   },
+   "c": {
+    "pts": "#50DB8E",
+    "reb": "#5FD997",
+    "ast": "#A1CEBD",
+    "stl": "#55DA91",
+    "blk": "#A5CEC0",
+    "tpm": "#8BD2B1",
+    "fg": "#3ADE81",
+    "ft": "#EF625C"
+   },
+   "mine": false,
+   "fa": true
+  },
+  {
+   "n": "C. Flagg",
+   "t": "DAL",
+   "m": 41,
+   "l": "38/7/8 1b 2t 13-25",
+   "v": "+0.87",
+   "vc": "#63D899",
+   "s": {
+    "pts": "38",
+    "reb": "7",
+    "ast": "8",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "2",
+    "fg": "13/25",
+    "ft": "10/10"
+   },
+   "c": {
+    "pts": "#2EE07A",
+    "reb": "#A2CEBE",
+    "ast": "#62D899",
+    "stl": "#DF8787",
+    "blk": "#A5CEC0",
+    "tpm": "#B5CBC9",
+    "fg": "#90D1B4",
+    "ft": "#33DF7D"
+   },
+   "mine": false,
+   "fa": false
+  },
+  {
+   "n": "V. Wembanyama",
+   "t": "SA",
+   "m": 36,
+   "l": "40/6/2 1s 2b 3t 13-21",
+   "v": "+0.84",
+   "vc": "#66D79B",
+   "s": {
+    "pts": "40",
+    "reb": "6",
+    "ast": "2",
+    "stl": "1",
+    "blk": "2",
+    "tpm": "3",
+    "fg": "13/21",
+    "ft": "11/13"
+   },
+   "c": {
+    "pts": "#2EE07A",
+    "reb": "#B7CBCB",
+    "ast": "#D8999C",
+    "stl": "#C7C1C9",
+    "blk": "#66D79B",
+    "tpm": "#8BD2B1",
+    "fg": "#54DA90",
+    "ft": "#8DD1B2"
+   },
+   "mine": false,
+   "fa": false
+  },
+  {
+   "n": "J. Embiid",
+   "t": "PHI",
+   "m": 35,
+   "l": "24/7/9 3s 2b 2t 7-14",
+   "v": "+0.82",
+   "vc": "#67D79C",
+   "s": {
+    "pts": "24",
+    "reb": "7",
+    "ast": "9",
+    "stl": "3",
+    "blk": "2",
+    "tpm": "2",
+    "fg": "7/14",
+    "ft": "8/10"
+   },
+   "c": {
+    "pts": "#82D3AB",
+    "reb": "#A2CEBE",
+    "ast": "#50DB8E",
+    "stl": "#55DA91",
+    "blk": "#66D79B",
+    "tpm": "#B5CBC9",
+    "fg": "#AFCCC6",
+    "ft": "#C4C9D2"
+   },
+   "mine": false,
+   "fa": false
+  },
+  {
+   "n": "L. James",
+   "t": "PHI",
+   "m": 36,
+   "l": "28/4/4 1s 5t 10-16",
+   "v": "+0.53",
+   "vc": "#83D3AC",
+   "s": {
+    "pts": "28",
+    "reb": "4",
+    "ast": "4",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "5",
+    "fg": "10/16",
+    "ft": "3/3"
+   },
+   "c": {
+    "pts": "#68D79C",
+    "reb": "#D3A5A9",
+    "ast": "#BCCACE",
+    "stl": "#C7C1C9",
+    "blk": "#D99798",
+    "tpm": "#49DC8A",
+    "fg": "#67D79B",
+    "ft": "#8DD1B2"
+   },
+   "mine": false,
+   "fa": false
+  },
+  {
+   "n": "D. Fox",
+   "t": "SA",
+   "m": 34,
+   "l": "19/10/13 1t 6-11",
+   "v": "+0.33",
+   "vc": "#97D0B8",
+   "s": {
+    "pts": "19",
+    "reb": "10",
+    "ast": "13",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "6/11",
+    "ft": "6/8"
+   },
+   "c": {
+    "pts": "#A8CDC1",
+    "reb": "#6ED6A0",
+    "ast": "#2EE07A",
+    "stl": "#DF8787",
+    "blk": "#D99798",
+    "tpm": "#D3A4A8",
+    "fg": "#9ECFBC",
+    "ft": "#D4A3A7"
+   },
+   "mine": false,
+   "fa": false
+  },
+  {
+   "n": "D. Harper",
+   "t": "SA",
+   "m": 36,
+   "l": "31/3/4 2t 13-22",
+   "v": "+0.21",
+   "vc": "#A5CEC0",
+   "s": {
+    "pts": "31",
+    "reb": "3",
+    "ast": "4",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "13/22",
+    "ft": "3/3"
+   },
+   "c": {
+    "pts": "#56DA91",
+    "reb": "#DA9495",
+    "ast": "#BCCACE",
+    "stl": "#DF8787",
+    "blk": "#D99798",
+    "tpm": "#B5CBC9",
+    "fg": "#62D899",
+    "ft": "#8DD1B2"
+   },
+   "mine": false,
+   "fa": false
+  },
+  {
+   "n": "J. Johnson",
+   "t": "ATL",
+   "m": 34,
+   "l": "23/9/6 8-13",
+   "v": "+0.19",
+   "vc": "#A7CDC1",
+   "s": {
+    "pts": "23",
+    "reb": "9",
+    "ast": "6",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "8/13",
+    "ft": "7/8"
+   },
+   "c": {
+    "pts": "#89D2B0",
+    "reb": "#7ED4A9",
+    "ast": "#8AD2B0",
+    "stl": "#DF8787",
+    "blk": "#D99798",
+    "tpm": "#E28180",
+    "fg": "#79D4A6",
+    "ft": "#8DD1B2"
+   },
+   "mine": false,
+   "fa": false
+  }
+ ],
+ "flop": {
+  "n": "A. Simons",
+  "t": "PHI",
+  "m": 20,
+  "l": "0/0/2 1s 0-4",
+  "v": "-0.88",
+  "vc": "#EB6C68",
+  "s": {
+   "pts": "0",
+   "reb": "0",
+   "ast": "2",
+   "stl": "1",
+   "blk": "0",
+   "tpm": "0",
+   "fg": "0/4",
+   "ft": "0/0"
+  },
+  "c": {
+   "pts": "#F35750",
+   "reb": "#ED6661",
+   "ast": "#D8999C",
+   "stl": "#C7C1C9",
+   "blk": "#D99798",
+   "tpm": "#E28180",
+   "fg": "#E2817F",
+   "ft": "#C4C9D2"
+  },
+  "mine": false,
+  "fa": true
+ },
+ "team": {
+  "id": 7,
+  "name": "Luka's Loud Team",
+  "abbrev": "LLT",
+  "played": 0,
+  "roster_size": 13,
+  "value": null,
+  "vc": "#C4C9D2",
+  "totals": null,
+  "players": []
+ },
+ "my_value": null,
+ "my_count": 0
+}
