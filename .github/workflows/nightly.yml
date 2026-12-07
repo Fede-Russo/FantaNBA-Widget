@@ -2,13 +2,18 @@ name: Notte NBA
 
 on:
   schedule:
-    # Ogni mattina alle 8:00 ora italiana. GitHub usa solo l'ora UTC, quindi:
-    #   07:00 UTC = 8:00 con l'ora solare (inverno)
-    #   06:00 UTC = 8:00 con l'ora legale (estate)
-    # Il passaggio "Solo alle 8 ora italiana" tiene solo quello giusto del giorno.
-    # GitHub può far partire le esecuzioni programmate con qualche minuto di ritardo.
-    - cron: "0 7 * * *"
-    - cron: "0 6 * * *"
+    # Obiettivo: dati pronti verso le 8:00 ora italiana.
+    # Le esecuzioni programmate di GitHub possono partire con ore di ritardo (soprattutto
+    # quelle allo scoccare dell'ora), quindi ce ne sono diverse a minuti "dispari": la prima
+    # che parte dopo le 8 italiane calcola la notte, le altre vedono che è già fatta ed escono
+    # in pochi secondi. Orari UTC: 06:13 = 8:13 con l'ora legale, 07:13 = 8:13 con l'ora solare.
+    - cron: "13 6 * * *"
+    - cron: "43 6 * * *"
+    - cron: "13 7 * * *"
+    - cron: "43 7 * * *"
+    - cron: "23 8 * * *"
+    - cron: "23 10 * * *"
+    - cron: "23 13 * * *"
   workflow_dispatch:
     inputs:
       date:
@@ -26,29 +31,35 @@ jobs:
   nightly:
     runs-on: ubuntu-latest
     steps:
-      - name: Solo alle 8 ora italiana
-        id: gate
-        env:
-          EVENT: ${{ github.event_name }}
-          SCHEDULE: ${{ github.event.schedule }}
-        run: |
-          if [ "$(TZ=Europe/Rome date +%z)" = "+0200" ]; then want="0 6 * * *"; else want="0 7 * * *"; fi
-          if [ "$EVENT" != "schedule" ] || [ "$SCHEDULE" = "$want" ]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "run=false" >> "$GITHUB_OUTPUT"
-            echo "In Italia non sono le 8: salto questa esecuzione."
-          fi
-
       # Il repository usa hash SHA-256: actions/checkout non lo scarica, git clone sì.
       - name: Scarica il repository
-        if: steps.gate.outputs.run == 'true'
         env:
           TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
         run: |
           git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${REPO}.git" .
           git log --oneline -1
+
+      - name: Serve calcolare la notte?
+        id: gate
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          now=$(TZ=Europe/Rome date +%H%M)
+          night=$(TZ=America/New_York date -d yesterday +%F)
+          if [ "$now" -lt 0800 ]; then
+            echo "In Italia sono le ${now:0:2}:${now:2}: prima delle 8 non calcolo."
+            echo "run=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          f="docs/nights/${night}.json"
+          if [ -f "$f" ] && python3 -c "import json,sys; d=json.load(open('$f')); sys.exit(0 if d['games_final'] == d['games_total'] else 1)"; then
+            echo "La notte $night è già calcolata (tutte le partite finite): niente da fare."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "Calcolo la notte $night."
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
 
       - uses: actions/setup-python@v5
         if: steps.gate.outputs.run == 'true'

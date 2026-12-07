@@ -48,7 +48,9 @@ Le baseline si ricalcolano ogni mattina, quindi si adattano alla stagione.
 3. **Settings → Actions → General → Workflow permissions**: "Read and write permissions".
 4. **Actions → Notte NBA → Run workflow** per la prima esecuzione manuale.
 
-Da lì il job gira da solo ogni mattina alle 8:00 ora italiana (anche con l'ora legale) e calcola la notte.
+Da lì il job gira da solo ogni mattina dalle 8:00 ora italiana (anche con l'ora legale). GitHub può ritardare
+le esecuzioni programmate anche di ore: per questo ce ne sono diverse tra le 8 e le 15, e la prima che
+parte calcola la notte (le altre vedono che è già fatta ed escono subito).
 
 ## Collegare la lega ESPN privata
 
