@@ -331,6 +331,7 @@ h1{font-size:22px;margin:0 0 4px}h2{font-size:15px;letter-spacing:.08em;text-tra
 .note{color:#bdbdbd;font-size:13px;margin-top:4px}.tag{font-size:11px;border:1px solid #444;border-radius:8px;padding:1px 6px;margin-left:6px;color:#bbb}
 .red{border-color:#d71921;color:#ff5a5f}.cats{font-size:13px;margin-top:4px}
 table{border-collapse:collapse;width:100%;font-size:13px}td,th{padding:4px 2px;text-align:center}th{color:#8c8c8c;font-weight:400}
+.t8{font-size:11.5px}.t8 td,.t8 th{padding:4px 1px}
 """
 
 
@@ -341,17 +342,30 @@ def _cls(v: float) -> str:
 def html_report(team_name: str, a: dict, horizon: int, night: str, generated: str, others: list) -> str:
     e = html.escape
     prof = a["profile"]
-    top_w = [k for k in sorted(prof["weight"], key=lambda k: -prof["weight"][k])[:3] if prof["weight"][k] >= 1.1]
+    top_w = [k for k in sorted(prof["weight"], key=lambda k: -prof["weight"][k])[:3]
+             if prof["weight"][k] >= 1.1 and (prof.get("status") or {}).get(k, "bilico") == "bilico"]
     h = [f"<!doctype html><html lang=it><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'>"
          f"<title>Analisi · {e(team_name)}</title><style>{CSS}</style><body>",
          f"<h1>{e(team_name)}</h1><div class=sub>Dati fino alla notte del {night[8:10]}/{night[5:7]} · "
          f"proiezione sui prossimi {horizon} giorni · aggiornato {e(generated)}</div>"]
-    h.append("<h2>La rosa nella lega</h2><div class=card><table><tr>" +
-             "".join(f"<th>{LABEL[c]}</th>" for c in ("pts", "reb", "ast", "tpm", "stl", "blk", "fg", "ft")) +
-             "</tr><tr>" + "".join(
-                 f"<td class='{'neg' if c in top_w else ''}'><b>{prof['rank'][c]}°</b></td>"
-                 for c in ("pts", "reb", "ast", "tpm", "stl", "blk", "fg", "ft")) +
-             f"</tr></table><div class=note>In rosso le categorie su cui puntano i consigli. "
+    order = ("pts", "reb", "ast", "tpm", "stl", "blk", "fg", "ft")
+    pc, st = prof.get("p_cat"), prof.get("status") or {}
+    rows = ["<tr><th></th>" + "".join(f"<th>{LABEL[c]}</th>" for c in order) + "</tr>",
+            "<tr><th>pos.</th>" + "".join(f"<td>{prof['rank'][c]}°</td>" for c in order) + "</tr>"]
+    if pc:
+        rows.append("<tr><th>vinta</th>" + "".join(
+            f"<td class='{'mut' if st.get(c) == 'punt' else _cls(pc[c] - 0.5)}'><b>{pc[c] * 100:.0f}%</b></td>"
+            for c in order) + "</tr>")
+        rows.append("<tr><th>stato</th>" + "".join(
+            f"<td class='{'neg' if c in top_w else 'mut'}'>{st.get(c, '')}</td>" for c in order) + "</tr>")
+        rows.append("<tr><th>peso</th>" + "".join(f"<td class=mut>{prof['weight'][c]}</td>" for c in order) + "</tr>")
+    intro = (f"Probabilità stimata di vincere il matchup (almeno 5 categorie su 8) contro una squadra "
+             f"della lega: <b>{prof['p_win'] * 100:.0f}%</b>. " if pc else "")
+    h.append("<h2>Strategia 5 su 8</h2><div class=card><div style='overflow-x:auto'><table class=t8>"
+             + "".join(rows) + "</table></div>"
+             f"<div class=note>{intro}I consigli puntano sulle categorie <b>in bilico</b> (in rosso le "
+             "tre con più peso), proteggono quelle <b>sicure</b> e ignorano quelle <b>punt</b>, già perse in "
+             "partenza: lì un free agent può anche peggiorare le cose senza danni. "
              f"Centri in rosa: {a['centers']}/{a['max_centers']}.</div></div>")
     h.append("<h2>Mosse consigliate</h2>")
     if not a["moves"]:
@@ -448,7 +462,7 @@ def main() -> int:
 
     form = fn.player_form(log, b, night)
     hist = History(log, b)
-    profiles = fn.team_profiles(form, league["rosters"])
+    profiles = fn.team_profiles(form, league["rosters"], fn.category_noise(log, b))
     zero = {k: 0 for k in fn.INT_FIELDS}
     zero_z = fn.z_scores(zero, b)
     max_c = cfg.get("max_centers", 4)

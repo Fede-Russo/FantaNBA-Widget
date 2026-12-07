@@ -678,8 +678,7 @@ def team_games_left(pro: list[dict] | None, log: list[dict], sp_night: int | Non
 
 
 def _cat_weight(rank: int, n: int) -> float:
-    """Peso di una categoria nei consigli: conta di più dove sei indietro ma in corsa,
-    meno dove sei già primo o staccato in fondo."""
+    """Peso di ripiego (senza modello di probabilità): più peso a metà classifica."""
     if n < 3:
         return 1.0
     if rank == 1:
@@ -689,19 +688,115 @@ def _cat_weight(rank: int, n: int) -> float:
     return 1.0 + 0.4 * (rank - 1) / (n - 1)
 
 
-def team_profiles(form: dict[str, dict], rosters: dict[int, list[dict]]) -> dict[int, dict]:
-    """Forza di ogni squadra per categoria (somma degli impatti a partita del roster attivo)
-    e posizione nella lega."""
+# Modello del matchup settimanale: ogni squadra schiera ~10 giocatori per ~3.5 partite.
+ACTIVE_SLOTS = 10
+GAMES_PER_WEEK = 3.5
+CATS_TO_WIN = 5          # categorie da vincere su 8
+PUNT_BELOW = 0.28        # sotto questa probabilità di vincerla, la categoria si lascia perdere
+PUNT_BELOW_VOLATILE = 0.35   # ... soglia per le categorie più variabili (STL, FG%, FT%, ...)
+SAFE_ABOVE = 0.85        # sopra, la categoria è considerata sicura
+
+
+def category_noise(log: list[dict], b: dict, min_games: int = 8) -> dict[str, float]:
+    """Variabilità di ogni categoria da una partita all'altra dello stesso giocatore
+    (varianza media degli impatti a partita). Rubate, stoppate e percentuali oscillano
+    molto più dei punti: lì un vantaggio piccolo conta poco."""
+    per: dict[str, list[dict]] = {}
+    for r in log:
+        per.setdefault(str(r["player_id"]), []).append(z_scores(r, b))
+    sums, n = {c: 0.0 for c in CATEGORIES}, 0
+    for zs in per.values():
+        if len(zs) < min_games:
+            continue
+        n += 1
+        for c in CATEGORIES:
+            vals = [z[c] for z in zs]
+            sums[c] += statistics.variance(vals)
+    return {c: round(sums[c] / n, 3) if n else 1.0 for c in CATEGORIES}
+
+
+def _phi(x: float) -> float:
+    return 0.5 * (1 + math.erf(x / math.sqrt(2)))
+
+
+def _win_matchup(ps: list[float], k: int = CATS_TO_WIN) -> float:
+    """Probabilità di vincere almeno k categorie (pareggio 4-4 = mezza vittoria)."""
+    dist = [1.0]
+    for p in ps:
+        new = [0.0] * (len(dist) + 1)
+        for i, q in enumerate(dist):
+            new[i] += q * (1 - p)
+            new[i + 1] += q * p
+        dist = new
+    half = len(ps) / 2
+    tie = dist[int(half)] if half == int(half) else 0.0
+    return sum(dist[k:]) + 0.5 * tie
+
+
+def _cat_probs(me: dict, opp: dict, noise: dict) -> dict[str, float]:
+    g, n = GAMES_PER_WEEK, ACTIVE_SLOTS
+    return {c: _phi(g * (me[c] - opp[c]) / math.sqrt(2 * g * n * noise[c])) for c in CATEGORIES}
+
+
+def matchup_odds(me: dict, others: list[dict], noise: dict) -> tuple[float, dict[str, float]]:
+    """Probabilità media di vincere il matchup contro le altre squadre e, per categoria,
+    di vincere quella categoria."""
+    wins, pc = [], {c: 0.0 for c in CATEGORIES}
+    for o in others:
+        ps = _cat_probs(me, o, noise)
+        wins.append(_win_matchup([ps[c] for c in CATEGORIES]))
+        for c in CATEGORIES:
+            pc[c] += ps[c] / len(others)
+    return sum(wins) / len(wins), pc
+
+
+def team_profiles(form: dict[str, dict], rosters: dict[int, list[dict]],
+                  noise: dict[str, float] | None = None) -> dict[int, dict]:
+    """Forza di ogni squadra per categoria (somma degli impatti a partita dei 10 giocatori più
+    utili, IR esclusi), posizione nella lega e peso di ogni categoria nei consigli.
+
+    Con `noise` (variabilità delle categorie) il peso viene dal modello del matchup: quanto sale
+    la probabilità di vincere almeno 5 categorie su 8 migliorando un po' quella categoria.
+    Così pesano poco le categorie già sicure e quelle perse in partenza (punt), soprattutto se
+    molto variabili, e molto quelle in bilico."""
     strength = {}
     for tid, roster in rosters.items():
-        strength[tid] = {c: sum(form[p["pid"]]["z"][c] for p in roster
-                                if p["pid"] in form and p["slot"] != IR_SLOT) for c in CATEGORIES}
+        active = sorted((form[p["pid"]] for p in roster if p["pid"] in form and p["slot"] != IR_SLOT),
+                        key=lambda f: -f["value"])[:ACTIVE_SLOTS]
+        strength[tid] = {c: sum(f["z"][c] for f in active) for c in CATEGORIES}
     n = len(strength)
     out = {}
     for tid, st in strength.items():
         rank = {c: 1 + sum(1 for o in strength.values() if o[c] > st[c]) for c in CATEGORIES}
-        out[tid] = {"rank": rank, "n": n, "weight": {c: round(_cat_weight(rank[c], n), 2)
-                                                     for c in CATEGORIES}}
+        prof = {"rank": rank, "n": n,
+                "weight": {c: round(_cat_weight(rank[c], n), 2) for c in CATEGORIES}}
+        others = [o for t, o in strength.items() if t != tid]
+        if noise and others:
+            win, pc = matchup_odds(st, others, noise)
+            step = 0.5
+            grad = {}
+            for c in CATEGORIES:
+                up, down = dict(st), dict(st)
+                up[c] += step
+                down[c] -= step
+                grad[c] = (matchup_odds(up, others, noise)[0] - matchup_odds(down, others, noise)[0]) / (2 * step)
+            # Strategia "5 su 8": si lasciano perdere le categorie compromesse (punt), con
+            # soglia più alta per quelle molto variabili, dove investire rende poco e in modo
+            # incostante; quelle già sicure si proteggono senza inseguirle.
+            volatile = sorted(noise.values())[len(noise) // 2]
+            status = {}
+            for c in CATEGORIES:
+                cut = PUNT_BELOW_VOLATILE if noise[c] >= volatile else PUNT_BELOW
+                status[c] = "punt" if pc[c] < cut else "sicura" if pc[c] > SAFE_ABOVE else "bilico"
+            factor = {"punt": 0.2, "sicura": 0.6, "bilico": 1.0}
+            raw = {c: max(0.0, grad[c]) * factor[status[c]] for c in CATEGORIES}
+            mean = sum(raw.values()) / len(raw)
+            if mean > 0:
+                prof["weight"] = {c: round(max(0.05, raw[c] / mean), 2) for c in CATEGORIES}
+            prof["p_cat"] = {c: round(v, 2) for c, v in pc.items()}
+            prof["p_win"] = round(win, 2)
+            prof["status"] = status
+        out[tid] = prof
     return out
 
 
@@ -1072,7 +1167,7 @@ def cmd_run(args: argparse.Namespace) -> int:
     if league and league.get("rosters"):
         form = player_form(log, baselines, night)
         games_left = team_games_left(pro, log, sp_night, night, week_end)
-        profiles = team_profiles(form, league["rosters"])
+        profiles = team_profiles(form, league["rosters"], category_noise(log, baselines))
         free_agents = None
         try:
             free_agents = fetch_free_agents(season)
@@ -1090,6 +1185,10 @@ def cmd_run(args: argparse.Namespace) -> int:
         mine_market = market.get(league["my_team_id"])
         if mine_market:
             print(f"Centri in rosa: {mine_market['centers']}/{mine_market['max_centers']}")
+            pr = mine_market["profile"]
+            if "p_cat" in pr:
+                print(f"Matchup: vittoria stimata {pr['p_win']:.0%}; per categoria " + ", ".join(
+                    f"{c} {pr['p_cat'][c]:.0%} (peso {pr['weight'][c]})" for c in CATEGORIES))
             print("Mercato:", "; ".join(f"{m['short']} al posto di {m['drop']['short']} ({m['gain']:+.2f})"
                                         for m in mine_market["picks"]) or "nessun consiglio")
     if matchups:

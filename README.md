@@ -342,9 +342,18 @@ Nelle righe pronte: `★` = giocatore della squadra scelta, `+` = free agent;
 1. **Forma**: per ogni giocatore l'impatto medio a partita per categoria, 60% ultimi 14 giorni
    e 40% stagione. Sono candidati i free agent con almeno 2 partite negli ultimi 14 giorni e
    almeno 18 minuti di media.
-2. **Bisogni della squadra**: somma degli impatti del roster (escluso lo slot IR) confrontata
-   con le altre squadre. Le categorie in cui la squadra è indietro ma in corsa pesano di più
-   (fino a 1.4), quella in cui è prima o ultima meno (0.6 / 0.8).
+2. **Strategia 5 su 8**: l'obiettivo è vincere almeno 5 categorie su 8, non essere discreti in
+   tutte. Per ogni categoria si stima la probabilità di vincerla contro ciascuna squadra della lega,
+   dalla forza dei 10 giocatori più utili (IR esclusi) e dalla **variabilità** della categoria,
+   misurata sullo storico (rubate, percentuali e stoppate oscillano molto più di punti, rimbalzi e
+   assist). Da qui la probabilità di vincere il matchup e, per ogni categoria, quanto salirebbe
+   migliorandola: è il suo peso nei consigli. Inoltre:
+   - **punt**: categorie quasi perse (sotto il 28% di probabilità; 35% per le più variabili)
+     pesano pochissimo: non conviene inseguirle, e un free agent può anche peggiorarle;
+   - **sicure** (oltre l'85%): pesano meno, ma non si sacrificano;
+   - **in bilico**: ricevono quasi tutto il peso, per portarle in alto e vincerle più spesso.
+   Nel widget, in fondo: `VITTORIA 58%` e la probabilità di vincere ogni categoria
+   (rosso = obiettivo, grigio = punt). Le soglie sono in cima a `fanta_nightly.py`.
 3. **Scambio**: per ogni free agent si prova a metterlo al posto di ciascun giocatore della rosa;
    si tiene lo scambio con il guadagno pesato più alto. I 4 free agent con il guadagno maggiore
    finiscono nel widget.

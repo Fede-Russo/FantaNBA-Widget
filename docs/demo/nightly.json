@@ -1,6 +1,6 @@
 {
  "night": "2026-12-03",
- "generated_at": "2026-12-07T10:49:12+00:00",
+ "generated_at": "2026-12-07T14:18:21+00:00",
  "games_final": 3,
  "games_total": 3,
  "categories": [
@@ -5724,7 +5724,7 @@
       "injury": "ACTIVE",
       "games_left": 2
      },
-     "gain": 1.63,
+     "gain": 2.07,
      "delta": {
       "pts": 3.31,
       "reb": 2.43,
@@ -5736,6 +5736,58 @@
       "ft": -0.28
      },
      "center": false,
+     "waivers": false
+    },
+    {
+     "player_id": "4433134",
+     "name": "Scottie Barnes",
+     "short": "S. Barnes",
+     "team": "TOR",
+     "gp": 5,
+     "min": 37.4,
+     "avg": {
+      "pts": 34.8,
+      "reb": 5.0,
+      "ast": 6.2,
+      "stl": 1.2,
+      "blk": 1.8,
+      "tpm": 1.6
+     },
+     "fg_pct": 0.5511811023622047,
+     "ft_pct": 0.896551724137931,
+     "z": {
+      "pts": 2.14,
+      "reb": -0.15,
+      "ast": 0.81,
+      "stl": 0.1,
+      "blk": 1.22,
+      "tpm": -0.13,
+      "fg": 1.15,
+      "ft": 0.67
+     },
+     "value": 0.57,
+     "games_left": 0,
+     "drop": {
+      "player_id": "4712896",
+      "name": "Noah Clowney",
+      "short": "N. Clowney",
+      "team": "BKN",
+      "value": -0.37,
+      "injury": "ACTIVE",
+      "games_left": 2
+     },
+     "gain": 1.1,
+     "delta": {
+      "pts": 2.62,
+      "reb": 0.55,
+      "ast": 1.46,
+      "stl": 0.87,
+      "blk": 1.02,
+      "tpm": -0.25,
+      "fg": 0.92,
+      "ft": 0.37
+     },
+     "center": true,
      "waivers": false
     },
     {
@@ -5776,7 +5828,7 @@
       "injury": "ACTIVE",
       "games_left": 2
      },
-     "gain": 1.4,
+     "gain": 1.01,
      "delta": {
       "pts": 3.11,
       "reb": 0.32,
@@ -5791,108 +5843,56 @@
      "waivers": false
     },
     {
-     "player_id": "3112335",
-     "name": "Nikola Jokic",
-     "short": "N. Jokic",
-     "team": "DEN",
-     "gp": 7,
-     "min": 37.6,
+     "player_id": "3136195",
+     "name": "Karl-Anthony Towns",
+     "short": "K. Towns",
+     "team": "NY",
+     "gp": 5,
+     "min": 32.2,
      "avg": {
-      "pts": 24.0,
-      "reb": 12.0,
-      "ast": 8.9,
-      "stl": 1.3,
-      "blk": 0.4,
-      "tpm": 1.4
+      "pts": 22.2,
+      "reb": 11.4,
+      "ast": 5.4,
+      "stl": 1.0,
+      "blk": 1.6,
+      "tpm": 2.0
      },
-     "fg_pct": 0.5575221238938053,
-     "ft_pct": 0.8648648648648648,
+     "fg_pct": 0.547945205479452,
+     "ft_pct": 0.6774193548387097,
      "z": {
-      "pts": 0.89,
-      "reb": 1.82,
-      "ast": 1.74,
-      "stl": 0.18,
-      "blk": -0.22,
-      "tpm": -0.23,
-      "fg": 0.79,
-      "ft": 0.41
+      "pts": 0.68,
+      "reb": 1.66,
+      "ast": 0.52,
+      "stl": -0.07,
+      "blk": 1.01,
+      "tpm": 0.12,
+      "fg": 0.63,
+      "ft": -0.92
      },
-     "value": 0.68,
-     "games_left": 4,
+     "value": 0.44,
+     "games_left": 3,
      "drop": {
-      "player_id": "4712896",
-      "name": "Noah Clowney",
-      "short": "N. Clowney",
-      "team": "BKN",
-      "value": -0.37,
+      "player_id": "3136196",
+      "name": "Trey Lyles",
+      "short": "T. Lyles",
+      "team": "MIN",
+      "value": -0.47,
       "injury": "ACTIVE",
       "games_left": 2
      },
-     "gain": 0.99,
+     "gain": 0.92,
      "delta": {
-      "pts": 1.71,
-      "reb": 2.25,
-      "ast": 2.54,
-      "stl": 0.87,
-      "blk": 0.01,
-      "tpm": -0.27,
-      "fg": 0.76,
-      "ft": 0.59
+      "pts": 1.73,
+      "reb": 2.04,
+      "ast": 1.23,
+      "stl": 0.49,
+      "blk": 1.17,
+      "tpm": 0.41,
+      "fg": 0.71,
+      "ft": -0.55
      },
-     "center": true,
+     "center": false,
      "waivers": false
-    },
-    {
-     "player_id": "5041939",
-     "name": "Cooper Flagg",
-     "short": "C. Flagg",
-     "team": "DAL",
-     "gp": 6,
-     "min": 35.2,
-     "avg": {
-      "pts": 25.5,
-      "reb": 6.2,
-      "ast": 7.8,
-      "stl": 2.5,
-      "blk": 1.5,
-      "tpm": 1.8
-     },
-     "fg_pct": 0.4385964912280702,
-     "ft_pct": 0.7924528301886792,
-     "z": {
-      "pts": 1.06,
-      "reb": 0.18,
-      "ast": 1.38,
-      "stl": 1.26,
-      "blk": 0.91,
-      "tpm": 0.02,
-      "fg": -0.36,
-      "ft": -0.09
-     },
-     "value": 0.52,
-     "games_left": 2,
-     "drop": {
-      "player_id": "4712896",
-      "name": "Noah Clowney",
-      "short": "N. Clowney",
-      "team": "BKN",
-      "value": -0.37,
-      "injury": "ACTIVE",
-      "games_left": 2
-     },
-     "gain": 0.97,
-     "delta": {
-      "pts": 1.84,
-      "reb": 0.73,
-      "ast": 2.04,
-      "stl": 1.75,
-      "blk": 0.72,
-      "tpm": -0.06,
-      "fg": -0.17,
-      "ft": 0.3
-     },
-     "center": true,
-     "waivers": true
     }
    ],
    "profile": {
@@ -5900,22 +5900,43 @@
      "pts": 2,
      "reb": 1,
      "ast": 2,
-     "stl": 2,
-     "blk": 2,
+     "stl": 1,
+     "blk": 1,
      "tpm": 3,
      "fg": 1,
-     "ft": 2
+     "ft": 3
     },
     "n": 4,
     "weight": {
-     "pts": 1.13,
-     "reb": 0.6,
-     "ast": 1.13,
-     "stl": 1.13,
-     "blk": 1.13,
-     "tpm": 1.27,
-     "fg": 0.6,
-     "ft": 1.13
+     "pts": 1.16,
+     "reb": 0.69,
+     "ast": 0.36,
+     "stl": 1.48,
+     "blk": 1.89,
+     "tpm": 0.12,
+     "fg": 1.44,
+     "ft": 0.86
+    },
+    "p_cat": {
+     "pts": 0.52,
+     "reb": 0.93,
+     "ast": 0.68,
+     "stl": 0.8,
+     "blk": 0.8,
+     "tpm": 0.21,
+     "fg": 0.83,
+     "ft": 0.56
+    },
+    "p_win": 0.79,
+    "status": {
+     "pts": "bilico",
+     "reb": "sicura",
+     "ast": "bilico",
+     "stl": "bilico",
+     "blk": "bilico",
+     "tpm": "punt",
+     "fg": "bilico",
+     "ft": "bilico"
     }
    },
    "games_label": "SETT.",
@@ -5956,76 +5977,24 @@
      "value": 1.18,
      "games_left": 2,
      "drop": {
-      "player_id": "4433174",
-      "name": "Dylan Cardwell",
-      "short": "D. Cardwell",
-      "team": "SAC",
-      "value": -0.63,
+      "player_id": "4683771",
+      "name": "Ronald Holland II",
+      "short": "R. Holland II",
+      "team": "DET",
+      "value": -0.57,
       "injury": "ACTIVE",
       "games_left": 2
      },
-     "gain": 2.02,
+     "gain": 2.15,
      "delta": {
-      "pts": 3.84,
-      "reb": 2.51,
-      "ast": 0.92,
-      "stl": 1.61,
-      "blk": 2.97,
-      "tpm": 1.53,
-      "fg": 0.98,
-      "ft": 0.1
-     },
-     "center": false,
-     "waivers": false
-    },
-    {
-     "player_id": "3945274",
-     "name": "Luka Doncic",
-     "short": "L. Doncic",
-     "team": "LAL",
-     "gp": 6,
-     "min": 36.5,
-     "avg": {
-      "pts": 32.2,
-      "reb": 5.7,
-      "ast": 8.3,
-      "stl": 2.2,
-      "blk": 0.5,
-      "tpm": 3.5
-     },
-     "fg_pct": 0.43708609271523174,
-     "ft_pct": 0.8695652173913043,
-     "z": {
-      "pts": 1.83,
-      "reb": 0.04,
-      "ast": 1.55,
-      "stl": 0.96,
-      "blk": -0.14,
-      "tpm": 1.03,
-      "fg": -0.5,
-      "ft": 0.63
-     },
-     "value": 0.76,
-     "games_left": 2,
-     "drop": {
-      "player_id": "4433174",
-      "name": "Dylan Cardwell",
-      "short": "D. Cardwell",
-      "team": "SAC",
-      "value": -0.63,
-      "injury": "ACTIVE",
-      "games_left": 2
-     },
-     "gain": 1.31,
-     "delta": {
-      "pts": 3.63,
-      "reb": 0.41,
-      "ast": 2.74,
-      "stl": 1.54,
-      "blk": -0.33,
-      "tpm": 2.4,
-      "fg": -0.52,
-      "ft": 1.2
+      "pts": 3.31,
+      "reb": 2.76,
+      "ast": 0.44,
+      "stl": 1.45,
+      "blk": 3.4,
+      "tpm": 1.05,
+      "fg": 1.44,
+      "ft": 0.09
      },
      "center": false,
      "waivers": false
@@ -6060,24 +6029,76 @@
      "value": 0.44,
      "games_left": 3,
      "drop": {
-      "player_id": "4433174",
-      "name": "Dylan Cardwell",
-      "short": "D. Cardwell",
-      "team": "SAC",
-      "value": -0.63,
+      "player_id": "4683771",
+      "name": "Ronald Holland II",
+      "short": "R. Holland II",
+      "team": "DET",
+      "value": -0.57,
       "injury": "ACTIVE",
       "games_left": 2
      },
      "gain": 1.13,
      "delta": {
-      "pts": 2.25,
-      "reb": 2.13,
-      "ast": 1.62,
-      "stl": 0.55,
-      "blk": 0.46,
-      "tpm": 1.21,
-      "fg": 0.47,
-      "ft": -0.17
+      "pts": 1.73,
+      "reb": 2.38,
+      "ast": 1.14,
+      "stl": 0.39,
+      "blk": 0.9,
+      "tpm": 0.74,
+      "fg": 0.93,
+      "ft": -0.18
+     },
+     "center": false,
+     "waivers": false
+    },
+    {
+     "player_id": "3945274",
+     "name": "Luka Doncic",
+     "short": "L. Doncic",
+     "team": "LAL",
+     "gp": 6,
+     "min": 36.5,
+     "avg": {
+      "pts": 32.2,
+      "reb": 5.7,
+      "ast": 8.3,
+      "stl": 2.2,
+      "blk": 0.5,
+      "tpm": 3.5
+     },
+     "fg_pct": 0.43708609271523174,
+     "ft_pct": 0.8695652173913043,
+     "z": {
+      "pts": 1.83,
+      "reb": 0.04,
+      "ast": 1.55,
+      "stl": 0.96,
+      "blk": -0.14,
+      "tpm": 1.03,
+      "fg": -0.5,
+      "ft": 0.63
+     },
+     "value": 0.76,
+     "games_left": 2,
+     "drop": {
+      "player_id": "4683771",
+      "name": "Ronald Holland II",
+      "short": "R. Holland II",
+      "team": "DET",
+      "value": -0.57,
+      "injury": "ACTIVE",
+      "games_left": 2
+     },
+     "gain": 1.03,
+     "delta": {
+      "pts": 3.11,
+      "reb": 0.66,
+      "ast": 2.26,
+      "stl": 1.38,
+      "blk": 0.1,
+      "tpm": 1.92,
+      "fg": -0.05,
+      "ft": 1.19
      },
      "center": false,
      "waivers": false
@@ -6112,24 +6133,24 @@
      "value": 0.37,
      "games_left": 2,
      "drop": {
-      "player_id": "4433174",
-      "name": "Dylan Cardwell",
-      "short": "D. Cardwell",
-      "team": "SAC",
-      "value": -0.63,
+      "player_id": "4683771",
+      "name": "Ronald Holland II",
+      "short": "R. Holland II",
+      "team": "DET",
+      "value": -0.57,
       "injury": "ACTIVE",
       "games_left": 2
      },
-     "gain": 0.99,
+     "gain": 0.95,
      "delta": {
-      "pts": 3.57,
-      "reb": -0.16,
-      "ast": 2.06,
-      "stl": 0.36,
-      "blk": -0.12,
-      "tpm": 1.62,
-      "fg": -0.12,
-      "ft": 0.78
+      "pts": 3.05,
+      "reb": 0.09,
+      "ast": 1.58,
+      "stl": 0.2,
+      "blk": 0.31,
+      "tpm": 1.14,
+      "fg": 0.34,
+      "ft": 0.77
      },
      "center": false,
      "waivers": false
@@ -6143,19 +6164,40 @@
      "stl": 4,
      "blk": 3,
      "tpm": 1,
-     "fg": 3,
-     "ft": 3
+     "fg": 2,
+     "ft": 2
     },
     "n": 4,
     "weight": {
-     "pts": 1.27,
-     "reb": 1.27,
-     "ast": 0.8,
-     "stl": 0.8,
-     "blk": 1.27,
-     "tpm": 0.6,
-     "fg": 1.27,
-     "ft": 1.27
+     "pts": 1.58,
+     "reb": 1.21,
+     "ast": 0.08,
+     "stl": 0.11,
+     "blk": 1.45,
+     "tpm": 0.45,
+     "fg": 2.02,
+     "ft": 1.11
+    },
+    "p_cat": {
+     "pts": 0.5,
+     "reb": 0.37,
+     "ast": 0.06,
+     "stl": 0.07,
+     "blk": 0.4,
+     "tpm": 0.87,
+     "fg": 0.53,
+     "ft": 0.61
+    },
+    "p_win": 0.35,
+    "status": {
+     "pts": "bilico",
+     "reb": "bilico",
+     "ast": "punt",
+     "stl": "punt",
+     "blk": "bilico",
+     "tpm": "sicura",
+     "fg": "bilico",
+     "ft": "bilico"
     }
    },
    "games_label": "SETT.",
@@ -6166,6 +6208,58 @@
   },
   "SBB": {
    "picks": [
+    {
+     "player_id": "3945274",
+     "name": "Luka Doncic",
+     "short": "L. Doncic",
+     "team": "LAL",
+     "gp": 6,
+     "min": 36.5,
+     "avg": {
+      "pts": 32.2,
+      "reb": 5.7,
+      "ast": 8.3,
+      "stl": 2.2,
+      "blk": 0.5,
+      "tpm": 3.5
+     },
+     "fg_pct": 0.43708609271523174,
+     "ft_pct": 0.8695652173913043,
+     "z": {
+      "pts": 1.83,
+      "reb": 0.04,
+      "ast": 1.55,
+      "stl": 0.96,
+      "blk": -0.14,
+      "tpm": 1.03,
+      "fg": -0.5,
+      "ft": 0.63
+     },
+     "value": 0.76,
+     "games_left": 2,
+     "drop": {
+      "player_id": "4702656",
+      "name": "Alijah Martin",
+      "short": "A. Martin",
+      "team": "TOR",
+      "value": -0.78,
+      "injury": "ACTIVE",
+      "games_left": 0
+     },
+     "gain": 1.3,
+     "delta": {
+      "pts": 3.47,
+      "reb": 1.26,
+      "ast": 2.58,
+      "stl": 1.59,
+      "blk": 0.52,
+      "tpm": 2.15,
+      "fg": -0.34,
+      "ft": 1.06
+     },
+     "center": false,
+     "waivers": false
+    },
     {
      "player_id": "5104157",
      "name": "Victor Wembanyama",
@@ -6204,7 +6298,7 @@
       "injury": "ACTIVE",
       "games_left": 0
      },
-     "gain": 1.71,
+     "gain": 1.22,
      "delta": {
       "pts": 3.67,
       "reb": 3.37,
@@ -6219,85 +6313,33 @@
      "waivers": false
     },
     {
-     "player_id": "3945274",
-     "name": "Luka Doncic",
-     "short": "L. Doncic",
-     "team": "LAL",
+     "player_id": "4395725",
+     "name": "Tyler Herro",
+     "short": "T. Herro",
+     "team": "MIL",
      "gp": 6,
-     "min": 36.5,
+     "min": 36.0,
      "avg": {
-      "pts": 32.2,
-      "reb": 5.7,
-      "ast": 8.3,
-      "stl": 2.2,
-      "blk": 0.5,
+      "pts": 28.0,
+      "reb": 5.2,
+      "ast": 6.2,
+      "stl": 1.2,
+      "blk": 0.2,
       "tpm": 3.5
      },
-     "fg_pct": 0.43708609271523174,
-     "ft_pct": 0.8695652173913043,
+     "fg_pct": 0.5333333333333333,
+     "ft_pct": 0.9722222222222222,
      "z": {
-      "pts": 1.83,
-      "reb": 0.04,
-      "ast": 1.55,
-      "stl": 0.96,
-      "blk": -0.14,
+      "pts": 1.35,
+      "reb": -0.1,
+      "ast": 0.79,
+      "stl": 0.07,
+      "blk": -0.49,
       "tpm": 1.03,
-      "fg": -0.5,
-      "ft": 0.63
+      "fg": 0.61,
+      "ft": 1.24
      },
-     "value": 0.76,
-     "games_left": 2,
-     "drop": {
-      "player_id": "4702656",
-      "name": "Alijah Martin",
-      "short": "A. Martin",
-      "team": "TOR",
-      "value": -0.78,
-      "injury": "ACTIVE",
-      "games_left": 0
-     },
-     "gain": 1.45,
-     "delta": {
-      "pts": 3.47,
-      "reb": 1.26,
-      "ast": 2.58,
-      "stl": 1.59,
-      "blk": 0.52,
-      "tpm": 2.15,
-      "fg": -0.34,
-      "ft": 1.06
-     },
-     "center": false,
-     "waivers": false
-    },
-    {
-     "player_id": "3136195",
-     "name": "Karl-Anthony Towns",
-     "short": "K. Towns",
-     "team": "NY",
-     "gp": 5,
-     "min": 32.2,
-     "avg": {
-      "pts": 22.2,
-      "reb": 11.4,
-      "ast": 5.4,
-      "stl": 1.0,
-      "blk": 1.6,
-      "tpm": 2.0
-     },
-     "fg_pct": 0.547945205479452,
-     "ft_pct": 0.6774193548387097,
-     "z": {
-      "pts": 0.68,
-      "reb": 1.66,
-      "ast": 0.52,
-      "stl": -0.07,
-      "blk": 1.01,
-      "tpm": 0.12,
-      "fg": 0.63,
-      "ft": -0.92
-     },
-     "value": 0.44,
+     "value": 0.38,
      "games_left": 3,
      "drop": {
       "player_id": "4702656",
@@ -6308,48 +6350,48 @@
       "injury": "ACTIVE",
       "games_left": 0
      },
-     "gain": 1.1,
+     "gain": 1.07,
      "delta": {
-      "pts": 2.08,
-      "reb": 2.99,
-      "ast": 1.46,
-      "stl": 0.6,
-      "blk": 1.32,
-      "tpm": 0.96,
-      "fg": 0.64,
-      "ft": -0.31
+      "pts": 2.5,
+      "reb": 0.92,
+      "ast": 1.68,
+      "stl": 0.72,
+      "blk": 0.14,
+      "tpm": 1.72,
+      "fg": 0.37,
+      "ft": 1.23
      },
      "center": false,
      "waivers": false
     },
     {
-     "player_id": "1966",
-     "name": "LeBron James",
-     "short": "L. James",
+     "player_id": "4431678",
+     "name": "Tyrese Maxey",
+     "short": "T. Maxey",
      "team": "PHI",
-     "gp": 5,
-     "min": 33.0,
+     "gp": 7,
+     "min": 33.4,
      "avg": {
-      "pts": 22.0,
-      "reb": 7.2,
-      "ast": 6.8,
+      "pts": 22.1,
+      "reb": 3.7,
+      "ast": 5.6,
       "stl": 1.0,
-      "blk": 0.4,
-      "tpm": 2.6
+      "blk": 0.1,
+      "tpm": 1.4
      },
-     "fg_pct": 0.6417910447761194,
-     "ft_pct": 0.7857142857142858,
+     "fg_pct": 0.42241379310344823,
+     "ft_pct": 0.9591836734693878,
      "z": {
-      "pts": 0.65,
-      "reb": 0.47,
-      "ast": 1.02,
+      "pts": 0.67,
+      "reb": -0.51,
+      "ast": 0.59,
       "stl": -0.07,
-      "blk": -0.25,
-      "tpm": 0.48,
-      "fg": 1.3,
-      "ft": -0.05
+      "blk": -0.52,
+      "tpm": -0.23,
+      "fg": -0.47,
+      "ft": 1.33
      },
-     "value": 0.33,
+     "value": 0.16,
      "games_left": 3,
      "drop": {
       "player_id": "4702656",
@@ -6360,16 +6402,16 @@
       "injury": "ACTIVE",
       "games_left": 0
      },
-     "gain": 1.04,
+     "gain": 1.02,
      "delta": {
-      "pts": 1.88,
-      "reb": 1.56,
-      "ast": 2.11,
-      "stl": 0.65,
-      "blk": 0.45,
-      "tpm": 1.02,
-      "fg": 0.92,
-      "ft": 0.24
+      "pts": 2.25,
+      "reb": 0.57,
+      "ast": 1.7,
+      "stl": 0.7,
+      "blk": 0.22,
+      "tpm": 0.83,
+      "fg": -0.22,
+      "ft": 1.5
      },
      "center": false,
      "waivers": false
@@ -6388,14 +6430,35 @@
     },
     "n": 4,
     "weight": {
-     "pts": 0.8,
-     "reb": 0.8,
-     "ast": 1.27,
-     "stl": 1.27,
-     "blk": 0.8,
-     "tpm": 0.8,
-     "fg": 0.8,
-     "ft": 0.6
+     "pts": 0.56,
+     "reb": 0.39,
+     "ast": 0.44,
+     "stl": 1.89,
+     "blk": 0.39,
+     "tpm": 0.36,
+     "fg": 0.99,
+     "ft": 2.98
+    },
+    "p_cat": {
+     "pts": 0.04,
+     "reb": 0.01,
+     "ast": 0.27,
+     "stl": 0.35,
+     "blk": 0.02,
+     "tpm": 0.2,
+     "fg": 0.16,
+     "ft": 0.76
+    },
+    "p_win": 0.03,
+    "status": {
+     "pts": "punt",
+     "reb": "punt",
+     "ast": "punt",
+     "stl": "bilico",
+     "blk": "punt",
+     "tpm": "punt",
+     "fg": "punt",
+     "ft": "bilico"
     }
    },
    "games_label": "SETT.",
@@ -6444,7 +6507,7 @@
       "injury": "ACTIVE",
       "games_left": 2
      },
-     "gain": 1.44,
+     "gain": 2.2,
      "delta": {
       "pts": 3.92,
       "reb": 2.78,
@@ -6459,34 +6522,34 @@
      "waivers": false
     },
     {
-     "player_id": "3112335",
-     "name": "Nikola Jokic",
-     "short": "N. Jokic",
-     "team": "DEN",
-     "gp": 7,
-     "min": 37.6,
+     "player_id": "3032977",
+     "name": "Giannis Antetokounmpo",
+     "short": "G. Antetokounmpo",
+     "team": "MIA",
+     "gp": 5,
+     "min": 33.2,
      "avg": {
-      "pts": 24.0,
-      "reb": 12.0,
-      "ast": 8.9,
-      "stl": 1.3,
-      "blk": 0.4,
-      "tpm": 1.4
+      "pts": 29.2,
+      "reb": 13.6,
+      "ast": 3.8,
+      "stl": 1.0,
+      "blk": 0.8,
+      "tpm": 0.6
      },
-     "fg_pct": 0.5575221238938053,
-     "ft_pct": 0.8648648648648648,
+     "fg_pct": 0.6105263157894737,
+     "ft_pct": 0.6000000000000001,
      "z": {
-      "pts": 0.89,
-      "reb": 1.82,
-      "ast": 1.74,
-      "stl": 0.18,
-      "blk": -0.22,
-      "tpm": -0.23,
-      "fg": 0.79,
-      "ft": 0.41
+      "pts": 1.49,
+      "reb": 2.28,
+      "ast": -0.04,
+      "stl": -0.07,
+      "blk": 0.17,
+      "tpm": -0.73,
+      "fg": 1.5,
+      "ft": -2.17
      },
-     "value": 0.68,
-     "games_left": 4,
+     "value": 0.33,
+     "games_left": 1,
      "drop": {
       "player_id": "4702670",
       "name": "Grant Nelson",
@@ -6496,49 +6559,49 @@
       "injury": "ACTIVE",
       "games_left": 2
      },
-     "gain": 1.05,
+     "gain": 1.16,
      "delta": {
-      "pts": 2.58,
-      "reb": 2.25,
-      "ast": 2.53,
-      "stl": 0.94,
-      "blk": -0.25,
-      "tpm": 0.84,
-      "fg": 0.73,
-      "ft": 0.8
+      "pts": 3.14,
+      "reb": 2.72,
+      "ast": 0.92,
+      "stl": 0.56,
+      "blk": 0.11,
+      "tpm": 0.35,
+      "fg": 1.48,
+      "ft": -1.69
      },
      "center": true,
      "waivers": false
     },
     {
-     "player_id": "3945274",
-     "name": "Luka Doncic",
-     "short": "L. Doncic",
-     "team": "LAL",
-     "gp": 6,
-     "min": 36.5,
+     "player_id": "5105565",
+     "name": "Donovan Clingan",
+     "short": "D. Clingan",
+     "team": "POR",
+     "gp": 7,
+     "min": 30.6,
      "avg": {
-      "pts": 32.2,
-      "reb": 5.7,
-      "ast": 8.3,
-      "stl": 2.2,
-      "blk": 0.5,
-      "tpm": 3.5
+      "pts": 13.3,
+      "reb": 13.0,
+      "ast": 2.7,
+      "stl": 0.4,
+      "blk": 2.4,
+      "tpm": 1.0
      },
-     "fg_pct": 0.43708609271523174,
-     "ft_pct": 0.8695652173913043,
+     "fg_pct": 0.578125,
+     "ft_pct": 0.5714285714285714,
      "z": {
-      "pts": 1.83,
-      "reb": 0.04,
-      "ast": 1.55,
-      "stl": 0.96,
-      "blk": -0.14,
-      "tpm": 1.03,
-      "fg": -0.5,
-      "ft": 0.63
+      "pts": -0.36,
+      "reb": 2.11,
+      "ast": -0.42,
+      "stl": -0.58,
+      "blk": 1.88,
+      "tpm": -0.49,
+      "fg": 0.55,
+      "ft": -0.83
      },
-     "value": 0.76,
-     "games_left": 2,
+     "value": 0.19,
+     "games_left": 3,
      "drop": {
       "player_id": "4702670",
       "name": "Grant Nelson",
@@ -6548,18 +6611,18 @@
       "injury": "ACTIVE",
       "games_left": 2
      },
-     "gain": 1.03,
+     "gain": 1.12,
      "delta": {
-      "pts": 3.71,
-      "reb": 0.67,
-      "ast": 2.27,
-      "stl": 1.55,
-      "blk": -0.31,
-      "tpm": 2.4,
-      "fg": -0.36,
-      "ft": 1.04
+      "pts": 1.25,
+      "reb": 2.46,
+      "ast": 0.28,
+      "stl": 0.13,
+      "blk": 1.61,
+      "tpm": 0.58,
+      "fg": 0.53,
+      "ft": -0.36
      },
-     "center": false,
+     "center": true,
      "waivers": false
     },
     {
@@ -6600,7 +6663,7 @@
       "injury": "ACTIVE",
       "games_left": 2
      },
-     "gain": 0.91,
+     "gain": 1.11,
      "delta": {
       "pts": 2.33,
       "reb": 2.4,
@@ -6620,22 +6683,43 @@
      "pts": 1,
      "reb": 2,
      "ast": 1,
-     "stl": 1,
-     "blk": 1,
+     "stl": 2,
+     "blk": 2,
      "tpm": 2,
-     "fg": 2,
+     "fg": 3,
      "ft": 4
     },
     "n": 4,
     "weight": {
-     "pts": 0.6,
-     "reb": 1.13,
-     "ast": 0.6,
-     "stl": 0.6,
-     "blk": 0.6,
-     "tpm": 1.13,
-     "fg": 1.13,
-     "ft": 0.8
+     "pts": 0.62,
+     "reb": 1.5,
+     "ast": 0.21,
+     "stl": 1.45,
+     "blk": 1.92,
+     "tpm": 0.87,
+     "fg": 1.3,
+     "ft": 0.12
+    },
+    "p_cat": {
+     "pts": 0.94,
+     "reb": 0.69,
+     "ast": 0.99,
+     "stl": 0.78,
+     "blk": 0.79,
+     "tpm": 0.72,
+     "fg": 0.48,
+     "ft": 0.07
+    },
+    "p_win": 0.84,
+    "status": {
+     "pts": "sicura",
+     "reb": "bilico",
+     "ast": "sicura",
+     "stl": "bilico",
+     "blk": "bilico",
+     "tpm": "bilico",
+     "fg": "bilico",
+     "ft": "punt"
     }
    },
    "games_label": "SETT.",

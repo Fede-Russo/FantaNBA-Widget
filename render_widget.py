@@ -478,27 +478,37 @@ def _section_market(d, th, f, c):
             xr -= f["small"].getlength(txt) + 14
         if i < len(picks) - 1:
             _dotted(d, y2 + 30, th, PAD + 60)
-    # profilo della squadra: posizione nella lega per categoria (in rosso le priorità)
+    # profilo della squadra: probabilità di vincere ogni categoria (strategia 5 su 8)
     prof = m.get("profile") or {}
     rank, n, weight = prof.get("rank") or {}, prof.get("n"), prof.get("weight") or {}
     if not rank:
         return
+    pc, status = prof.get("p_cat"), prof.get("status") or {}
     y = Y_ROWS + 4 * MARKET_BLOCK + 34
     _dotted(d, y, th)
     y += 48
-    title = "LA TUA ROSA NELLA LEGA"
+    title = f"VITTORIA {prof['p_win'] * 100:.0f}%" if pc else "LA TUA ROSA NELLA LEGA"
     if m.get("positions_known"):
         title += f" · CENTRI {m['centers']}/{m['max_centers']}"
     _text(d, (PAD, y), title, f["smallb"], th["fg"])
-    _text(d, (W - PAD, y), "IN ROSSO LE PRIORITÀ", f["small"], th["accent"], "rs")
-    top_w = [k for k in sorted(weight, key=lambda k: -weight[k])[:3] if weight[k] >= 1.1]
+    _text(d, (W - PAD, y), "ROSSO = OBIETTIVO · GRIGIO = PUNT" if pc else "IN ROSSO LE PRIORITÀ",
+          f["small"], th["accent"], "rs")
+    top_w = [k for k in sorted(weight, key=lambda k: -weight[k])[:3]
+             if weight[k] >= 1.1 and status.get(k, "bilico") == "bilico"]
     cw = (W - 2 * PAD) / 8
     y += 50
     for j, k in enumerate(("pts", "reb", "ast", "tpm", "stl", "blk", "fg", "ft")):
         cx = PAD + cw * j + cw / 2
-        _text(d, (cx, y), CAT_SHORT[k], f["small"], th["accent"] if k in top_w else th["muted"], "ms")
-        _text(d, (cx, y + 40), f"{rank.get(k, '–')}°", f["cell"], rank_impact(rank.get(k), n, th), "ms")
-
+        punt = status.get(k) == "punt"
+        lcol = th["accent"] if k in top_w else th["dim"] if punt else th["muted"]
+        _text(d, (cx, y), CAT_SHORT[k], f["small"], lcol, "ms")
+        if pc:
+            val, col = f"{pc[k] * 100:.0f}%", impact((pc[k] - 0.5) * 5, th)
+            if punt:
+                col = th["dim"]
+        else:
+            val, col = f"{rank.get(k, '–')}°", rank_impact(rank.get(k), n, th)
+        _text(d, (cx, y + 40), val, f["cell"], col, "ms")
 
 SECTION_DRAW = {"top": _section_top, "flop": _section_flop, "squadre": _section_teams,
                 "settimana": _section_week, "mercato": _section_market}
