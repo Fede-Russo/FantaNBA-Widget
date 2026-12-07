@@ -93,7 +93,7 @@ compaiono solo le sigle ESPN.
 
 KWGT (Kustom Widget Maker, Play Store) legge i file JSON da internet e li impagini come vuoi.
 Si costruisce tutto con la versione gratuita: il Pro serve per togliere la pubblicità e per
-importare preset fatti da altri.
+caricare preset (anche quelli esportati da te).
 
 Nota sulla sintassi: in KWGT l'indirizzo e il percorso JSON vanno **tra virgolette**,
 es. `$wg("https://…/widget.json", json, ".title")$`. I testi si uniscono con `+`, e `gv(squadra)`
@@ -207,8 +207,10 @@ $"https://fede-russo.github.io/FantaNBA-Widget/widget/" + gv(squadra) + "-top.pn
 
 **6. Salva**
 1. Icona del **dischetto** in alto a destra.
-2. Copia di sicurezza: menu **⋮** → **Esporta preset**, nome `FantaNBA`. La ritrovi nell'app
-   KWGT, scheda **Esportati**: se il widget si rompe, aggiungi un KWGT vuoto e caricala da lì.
+2. Copia di sicurezza (facoltativa): menu **⋮** → **Esporta preset**, nome `FantaNBA`.
+   Attenzione: con KWGT gratuito si può esportare ma **non ricaricare** un preset (serve il Pro).
+   Senza Pro il widget va trattato con cura: non rimuoverlo dalla home, si modifica con la
+   pressione lunga; se lo perdi va rifatto seguendo questa guida.
 
 **Uso**
 - **Tocco** sul widget: sezione successiva (il pallino rosso in alto si sposta).
