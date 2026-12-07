@@ -2,6 +2,7 @@
 
 - Pagina: https://fede-russo.github.io/FantaNBA-Widget/
 - Widget (la tua squadra): https://fede-russo.github.io/FantaNBA-Widget/widget.json
+- Analisi rosa e mercato: https://fede-russo.github.io/FantaNBA-Widget/analisi.html
 - Lega di esempio, per le prove: https://fede-russo.github.io/FantaNBA-Widget/demo/
 
 Ogni mattina calcola le migliori (e peggiori) prestazioni della notte NBA con un valore
@@ -358,6 +359,34 @@ Nelle righe pronte: `★` = giocatore della squadra scelta, `+` = free agent;
 
 Le altre posizioni del lineup non sono considerate. `INF` accanto al giocatore da tagliare =
 infortunato secondo ESPN.
+
+## Analisi della rosa e del mercato (con gli infortuni)
+
+Ogni mattina, dopo il widget, `analisi_squadra.py` pubblica una pagina di analisi:
+
+- la tua squadra: https://fede-russo.github.io/FantaNBA-Widget/analisi.html
+- le altre: `analisi/<SIGLA>.html` (link in fondo alla pagina); i dati in `analisi.json`
+
+Cosa contiene:
+1. **Mosse consigliate**: i free agent migliori per la tua squadra, al posto di chi, cosa cambia
+   per categoria e due alternative per il taglio (se un giocatore vuoi tenerlo, guarda quelle).
+2. **La tua rosa**, giocatore per giocatore: valore atteso nei prossimi 21 giorni e forma attuale,
+   più il miglior free agent che lo sostituirebbe.
+3. **Free agent legati agli infortuni**: chi rende di più (o di meno) perché manca un compagno.
+
+**Come entrano gli infortuni** (elenco ufficiale ESPN, con la data di rientro stimata):
+- *propri*: le partite che un giocatore salterà nei prossimi 21 giorni abbassano il suo valore;
+- *dei compagni*: per ogni compagno di squadra NBA oggi fuori e importante (almeno 24 minuti o
+  12 tiri di media) si confronta il rendimento del giocatore nelle partite **con** e **senza** di lui
+  (almeno 3 per parte). Se la differenza è netta, il valore atteso usa la forma attuale fino alla
+  data di rientro e la resa "con lui" dopo. Esempio: Dosunmu rende +0.08 senza Edwards e −0.28
+  con lui; con Edwards stimato di ritorno il 21/12, il suo valore sulle 3 settimane scende.
+- le date ESPN sono stime e spesso slittano; i campioni piccoli sono "ammorbiditi" verso la
+  media stagionale.
+
+Si lancia da solo nel workflow; a mano: `python analisi_squadra.py --squadra AZZ --giorni 28`
+(servono i Secrets ESPN come variabili d'ambiente). L'orizzonte si cambia anche con
+`"analysis_days"` in `config.json`.
 
 ## Uso da riga di comando
 

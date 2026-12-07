@@ -491,7 +491,7 @@ def _section_market(d, th, f, c):
         title += f" · CENTRI {m['centers']}/{m['max_centers']}"
     _text(d, (PAD, y), title, f["smallb"], th["fg"])
     _text(d, (W - PAD, y), "IN ROSSO LE PRIORITÀ", f["small"], th["accent"], "rs")
-    top_w = sorted(weight, key=lambda k: -weight[k])[:3]
+    top_w = [k for k in sorted(weight, key=lambda k: -weight[k])[:3] if weight[k] >= 1.1]
     cw = (W - 2 * PAD) / 8
     y += 50
     for j, k in enumerate(("pts", "reb", "ast", "tpm", "stl", "blk", "fg", "ft")):

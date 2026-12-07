@@ -85,6 +85,18 @@ jobs:
             python fanta_nightly.py run
           fi
 
+      # Analisi della rosa e del mercato con gli infortuni (pagina analisi.html).
+      # Se fallisce non blocca la pubblicazione del widget.
+      - name: Analisi rosa e mercato
+        if: steps.gate.outputs.run == 'true'
+        continue-on-error: true
+        env:
+          ESPN_LEAGUE_ID: ${{ secrets.ESPN_LEAGUE_ID }}
+          ESPN_S2: ${{ secrets.ESPN_S2 }}
+          ESPN_SWID: ${{ secrets.ESPN_SWID }}
+          ESPN_TEAM_ID: ${{ secrets.ESPN_TEAM_ID }}
+        run: python analisi_squadra.py
+
       # Su main restano solo lo storico (data/) e l'archivio delle notti: le immagini
       # del widget (circa 90 al giorno) andrebbero ad appesantire il repository.
       - name: Salva lo storico
