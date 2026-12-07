@@ -134,8 +134,8 @@ $"https://fede-russo.github.io/FantaNBA-Widget/widget.png?h=" + df(yyyyMMddHH)$
 Non servono font sul telefono né sfondo: è tutto nell'immagine, leggibile su qualsiasi wallpaper.
 
 ### Widget a sezioni: un tocco per passare alla successiva
-Per ogni squadra ci sono quattro immagini, tutte della stessa misura. In alto un indicatore
-mostra la sezione attiva (`● TOP ○ FLOP ○ SQUADRE ○ SETTIMANA`):
+Per ogni squadra ci sono cinque immagini, tutte della stessa misura. In alto un indicatore
+mostra la sezione attiva (`● TOP ○ FLOP ○ SQUADRE ○ SETTIMANA ○ MERCATO`):
 
 | Sezione | Contenuto |
 |---|---|
