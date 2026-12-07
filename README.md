@@ -146,24 +146,88 @@ Indirizzi: `widget/<SIGLA>-<sezione>.png` (tema chiaro: `widget/<SIGLA>-<sezione
 per la tua squadra senza Global `widget-<sezione>.png`. `widget/<SIGLA>.png` resta uguale alla
 sezione `top`, quindi un widget già fatto continua a funzionare.
 
-In KWGT (sul widget immagine che hai già):
-1. Scheda **Globals** → **+** → **Lista**, nome `sezione`. Voci, in quest'ordine:
-   `top`, `flop`, `squadre`, `settimana`. Valore attuale: `top`.
-2. Nell'elemento **Immagine**, campo Bitmap:
-
-```
-$"https://fede-russo.github.io/FantaNBA-Widget/widget/" + gv(squadra) + "-" + gv(sezione) + ".png?h=" + df(yyyyMMddHH)$
-```
-
-3. Sempre sull'immagine, scheda **Touch** → **+** → azione **Switch Global**, Global `sezione`,
-   operazione **Next value** (valore successivo). Dopo `settimana` ricomincia da `top`.
-4. Per aprire la pagina, al posto del tocco sull'immagine: aggiungi sopra l'intestazione (la
-   zona "NBA … data") una **Forma** trasparente con Touch → **Open link**
-   `$"https://fede-russo.github.io/FantaNBA-Widget/?squadra=" + gv(squadra)$`.
+La costruzione in KWGT è nella guida passo passo qui sotto.
 
 Senza lega ESPN collegata la sezione `squadre` mostra un messaggio. Se la lettura dei matchup
 ESPN non riesce, mostra una **stima**: i totali della settimana dei roster attuali (panchina
 compresa) e la posizione nella lega per categoria.
+
+### Guida passo passo: il widget a sezioni sul telefono
+
+Il widget è fatto di quattro immagini sovrapposte, una per sezione, già scaricate. Il tocco
+cambia solo quale si vede, quindi è veloce. Serve KWGT (gratuito, Play Store); il Pro non serve.
+
+**1. Metti un widget vuoto sulla home**
+1. Tieni premuto su uno spazio vuoto della home → **Widget** → **KWGT**.
+2. Scegli la misura **4×4** (l'immagine è quasi quadrata) e posizionala.
+3. Tocca il widget appena messo: si apre KWGT. Scegli di **creare un widget nuovo/vuoto**
+   (non un preset già pronto). Si apre l'editor.
+
+**2. Crea i due Global** (nella radice dell'editor, la prima schermata)
+1. Scheda **Globals** → **+** → tipo **Lista**, nome `squadra`.
+   Voci, una per squadra: `AZZ`, `URBA`, `EET`, `FCRB`, `JAPO`, `LLT`, `CANI`, `TC`.
+   Valore attuale: `AZZ` (la tua).
+2. Ancora **+** → tipo **Lista**, nome `sezione`.
+   Voci, in quest'ordine: `top`, `flop`, `squadre`, `settimana`. Valore attuale: `top`.
+
+Tutto minuscolo per le sezioni, maiuscolo per le sigle, senza spazi: diventano parte
+dell'indirizzo delle immagini.
+
+**3. Il gruppo che riceve il tocco**
+1. Scheda **Items** della radice → **+** → **Gruppo sovrapposto** (Overlap Group).
+   Rinominalo `sezioni` (facoltativo, aiuta a orientarsi).
+2. Apri il gruppo → scheda **Touch** → **+** → azione **Switch Global**,
+   Global `sezione`, operazione **Next value**. Dopo `settimana` riparte da `top`.
+
+**4. La prima sezione (top)**
+1. Dentro il gruppo `sezioni` → **+** → **Gruppo sovrapposto**. Rinominalo `top`.
+2. Apri il gruppo `top` → scheda **Layer** → riga **Visibilità** → tocca l'icona a destra
+   della riga e scegli la calcolatrice (formula). Scrivi:
+
+```
+$if(gv(sezione) = "top", ALWAYS, NEVER)$
+```
+
+3. Dentro il gruppo `top` → **+** → **Immagine**. Nel campo **Bitmap** tocca l'icona della
+   formula e scrivi:
+
+```
+$"https://fede-russo.github.io/FantaNBA-Widget/widget/" + gv(squadra) + "-top.png?d=" + df(yyyyMMdd) + if(df(H) >= 9, "b", "a")$
+```
+
+4. Sempre nell'immagine, aumenta la **Larghezza** finché l'immagine riempie il widget
+   nell'anteprima in alto. Per il tema chiaro scrivi `-top-light.png` al posto di `-top.png`.
+
+**5. Le altre tre sezioni**
+1. Nella lista degli elementi seleziona il gruppo `top` (pressione lunga) → **copia** →
+   **incolla** dentro `sezioni`. Ripeti fino ad avere quattro gruppi.
+2. In ogni copia cambia `top` con `flop`, `squadre` e `settimana` in **due** punti:
+   la formula di Visibilità del gruppo e il Bitmap dell'immagine al suo interno.
+   Rinomina i gruppi di conseguenza.
+
+**6. Salva**
+1. Icona del **dischetto** in alto a destra.
+2. Copia di sicurezza: menu **⋮** → **Esporta preset**, nome `FantaNBA`. La ritrovi nell'app
+   KWGT, scheda **Esportati**: se il widget si rompe, aggiungi un KWGT vuoto e caricala da lì.
+
+**Uso**
+- **Tocco** sul widget: sezione successiva (il pallino rosso in alto si sposta).
+- **Modificarlo**: siccome il tocco cambia sezione, l'editor si apre con la **pressione lunga**
+  sul widget → **Modifica widget** (o Impostazioni widget / matita, dipende dal launcher).
+- **Cambiare squadra**: editor → **Globals** → `squadra` → scegli la sigla → dischetto.
+- **Aggiornamento**: i dati sono nuovi ogni mattina alle 8; KWGT riscarica le immagini a
+  mezzanotte e alle 9 (il pezzo `?d=…` della formula). Dopo un'esecuzione manuale del workflow,
+  per vederla subito aggiungi `+ "x"` prima del `$` finale delle quattro formule.
+
+**Se qualcosa non va**
+- **Nessuna immagine**: apri nel browser `https://fede-russo.github.io/FantaNBA-Widget/widget/AZZ-top.png`.
+  Se non si apre, il problema è su GitHub (Pages deve pubblicare dal ramo `gh-pages`).
+  Se si apre, aggiungi un **Testo** con `$"[" + gv(squadra) + "] [" + gv(sezione) + "]"$`:
+  deve mostrare `[AZZ] [top]`, senza spazi né valori vuoti.
+- **Funziona nell'editor ma non sulla home**: salva, chiudi KWGT e riapri; se serve svuota la
+  cache di KWGT dalle impostazioni dell'app.
+- **Un'unica immagine con la formula `gv(sezione)`** nel Bitmap funziona anche, ma a ogni tocco
+  scarica l'immagine nuova e quindi è più lenta.
 
 ### Configurazione veloce: un solo elemento di testo
 Ogni file widget contiene anche il widget **già impaginato in un unico testo**:
