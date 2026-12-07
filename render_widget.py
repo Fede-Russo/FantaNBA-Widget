@@ -429,7 +429,10 @@ def _section_market(d, th, f, c):
     for i, p in enumerate(picks):
         y = Y_ROWS + ROW_H + i * MARKET_BLOCK
         _text(d, (PAD + 34, y), str(i + 1), f["row"], th["muted"], "rs")
-        _text(d, (X_NAME, y), _display_name(p, dups), f["name"], th["fg"])
+        nm = _display_name(p, dups, NAME_CHARS - 1 if p.get("center") else NAME_CHARS)
+        _text(d, (X_NAME, y), nm, f["name"], th["fg"])
+        if p.get("center"):
+            _text(d, (X_NAME + f["name"].getlength(nm) + 8, y), "C", f["small"], th["muted"])
         _text(d, (X_TEAM, y), p["team"], f["tag"], th["muted"])
         x = X_STATS
         for k, _, w in MCOLS:
@@ -464,9 +467,15 @@ def _section_market(d, th, f, c):
             tag = ("+" if v > 0 else "-") + CAT_SHORT[k]
             _text(d, (x, y2), tag, f["smallb"], th["fg"] if v > 0 else th["neg"])
             x += f["smallb"].getlength(tag) + 16
+        right = []
+        if p.get("waivers"):
+            right.append(("WAIVER", th["accent"]))
         if p.get("games_left") is not None:
-            _text(d, (W - PAD, y2), f"{p['games_left']}G {m.get('games_label', '')}".strip(),
-                  f["small"], th["muted"], "rs")
+            right.append((f"{p['games_left']}G {m.get('games_label', '')}".strip(), th["muted"]))
+        xr = W - PAD
+        for txt, col in reversed(right):
+            _text(d, (xr, y2), txt, f["small"], col, "rs")
+            xr -= f["small"].getlength(txt) + 14
         if i < len(picks) - 1:
             _dotted(d, y2 + 30, th, PAD + 60)
     # profilo della squadra: posizione nella lega per categoria (in rosso le priorità)
@@ -477,7 +486,10 @@ def _section_market(d, th, f, c):
     y = Y_ROWS + 4 * MARKET_BLOCK + 34
     _dotted(d, y, th)
     y += 48
-    _text(d, (PAD, y), "LA TUA ROSA NELLA LEGA", f["smallb"], th["fg"])
+    title = "LA TUA ROSA NELLA LEGA"
+    if m.get("positions_known"):
+        title += f" · CENTRI {m['centers']}/{m['max_centers']}"
+    _text(d, (PAD, y), title, f["smallb"], th["fg"])
     _text(d, (W - PAD, y), "IN ROSSO LE PRIORITÀ", f["small"], th["accent"], "rs")
     top_w = sorted(weight, key=lambda k: -weight[k])[:3]
     cw = (W - 2 * PAD) / 8

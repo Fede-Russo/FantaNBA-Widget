@@ -348,9 +348,16 @@ Nelle righe pronte: `★` = giocatore della squadra scelta, `+` = free agent;
    si tiene lo scambio con il guadagno pesato più alto. I 4 free agent con il guadagno maggiore
    finiscono nel widget.
 
-Limiti: non si tiene conto delle posizioni del lineup né dei giocatori in waiver; gli infortuni
-dei free agent si deducono da quanto hanno giocato di recente (quelli della tua rosa vengono da
-ESPN, `INF` accanto al nome).
+4. **Limite dei centri**: al massimo 4 centri in rosa (`"max_centers"` in `config.json`),
+   contati sulla posizione principale ESPN. Con la rosa già a 4 centri, un free agent centro
+   (`C` accanto al nome) viene proposto solo al posto di un altro centro. In fondo al widget:
+   `CENTRI 3/4`.
+5. **Lista ESPN dei free agent**: esclude gli infortunati (OUT) e segnala chi è in **waiver**
+   (`WAIVER` in rosso: si può reclamare ma non arriva subito). Se la lista non si legge, i
+   consigli escono comunque, senza limite dei centri.
+
+Le altre posizioni del lineup non sono considerate. `INF` accanto al giocatore da tagliare =
+infortunato secondo ESPN.
 
 ## Uso da riga di comando
 

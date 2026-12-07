@@ -6,5 +6,6 @@
   "flop_n": 5,
   "min_minutes": 20,
   "fa_n": 5,
-  "pool_size": 150
+  "pool_size": 150,
+  "max_centers": 4
 }

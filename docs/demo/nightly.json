@@ -1,6 +1,6 @@
 {
  "night": "2026-12-03",
- "generated_at": "2026-12-07T10:00:44+00:00",
+ "generated_at": "2026-12-07T10:49:12+00:00",
  "games_final": 3,
  "games_total": 3,
  "categories": [
@@ -1955,298 +1955,2203 @@
    }
   }
  },
- "free_agents": [
-  {
-   "player_id": "4683021",
-   "name": "Deni Avdija",
-   "short": "D. Avdija",
-   "team": "POR",
-   "opp": "UTAH",
-   "min": 33,
-   "pts": 27,
-   "reb": 8,
-   "ast": 10,
-   "stl": 0,
-   "blk": 1,
-   "tpm": 3,
-   "tpa": 6,
-   "fgm": 6,
-   "fga": 11,
-   "ftm": 12,
-   "fta": 14,
-   "to": 5,
-   "value": 0.7,
-   "z": {
-    "pts": 1.23,
-    "reb": 0.7,
-    "ast": 2.14,
-    "stl": -0.96,
-    "blk": 0.38,
-    "tpm": 0.72,
-    "fg": 0.46,
-    "ft": 0.95
-   },
-   "c": {
-    "pts": "#6FD6A0",
-    "reb": "#8ED1B2",
-    "ast": "#40DD84",
-    "stl": "#E08786",
-    "blk": "#A3CEBE",
-    "tpm": "#8CD2B1",
-    "fg": "#9DCFBB",
-    "ft": "#7FD4A9"
-   },
-   "s": {
-    "pts": "27",
-    "reb": "8",
-    "ast": "10",
-    "stl": "0",
-    "blk": "1",
-    "tpm": "3",
-    "fg": "6/11",
-    "ft": "12/14"
-   },
-   "line": "27/8/10 1blk 3×3 · 6-11 FG, 12-14 FT",
-   "compact": "27/8/10 1b 3t 6-11",
-   "mine": false,
-   "fa": true,
-   "fteam": null,
-   "qualified": true,
-   "rank": 1
+ "free_agents": {
+  "1966": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
   },
-  {
-   "player_id": "4431736",
-   "name": "Toumani Camara",
-   "short": "T. Camara",
-   "team": "POR",
-   "opp": "UTAH",
-   "min": 34,
-   "pts": 18,
-   "reb": 8,
-   "ast": 1,
-   "stl": 4,
-   "blk": 1,
-   "tpm": 4,
-   "tpa": 7,
-   "fgm": 7,
-   "fga": 12,
-   "ftm": 0,
-   "fta": 0,
-   "to": 3,
-   "value": 0.62,
-   "z": {
-    "pts": 0.19,
-    "reb": 0.7,
-    "ast": -1.02,
-    "stl": 2.59,
-    "blk": 0.38,
-    "tpm": 1.33,
-    "fg": 0.76,
-    "ft": 0.0
-   },
-   "c": {
-    "pts": "#B1CCC7",
-    "reb": "#8ED1B2",
-    "ast": "#E18483",
-    "stl": "#2EE07A",
-    "blk": "#A3CEBE",
-    "tpm": "#69D79D",
-    "fg": "#8AD2B0",
-    "ft": "#C4C9D2"
-   },
-   "s": {
-    "pts": "18",
-    "reb": "8",
-    "ast": "1",
-    "stl": "4",
-    "blk": "1",
-    "tpm": "4",
-    "fg": "7/12",
-    "ft": "0/0"
-   },
-   "line": "18/8/1 4stl 1blk 4×3 · 7-12 FG, 0-0 FT",
-   "compact": "18/8/1 4s 1b 4t 7-12",
-   "mine": false,
-   "fa": true,
-   "fteam": null,
-   "qualified": true,
-   "rank": 2
+  "2488653": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
   },
-  {
-   "player_id": "5174563",
-   "name": "Kyshawn George",
-   "short": "K. George",
-   "team": "WSH",
-   "opp": "MIA",
-   "min": 30,
-   "pts": 28,
-   "reb": 6,
-   "ast": 7,
-   "stl": 0,
-   "blk": 0,
-   "tpm": 5,
-   "tpa": 10,
-   "fgm": 11,
-   "fga": 20,
-   "ftm": 1,
-   "fta": 1,
-   "to": 4,
-   "value": 0.5,
-   "z": {
-    "pts": 1.35,
-    "reb": 0.13,
-    "ast": 1.09,
-    "stl": -0.96,
-    "blk": -0.67,
-    "tpm": 1.94,
-    "fg": 0.89,
-    "ft": 0.24
-   },
-   "c": {
-    "pts": "#68D79C",
-    "reb": "#B6CBCA",
-    "ast": "#77D5A5",
-    "stl": "#E08786",
-    "blk": "#D9989A",
-    "tpm": "#4ADC8A",
-    "fg": "#82D3AB",
-    "ft": "#ADCDC5"
-   },
-   "s": {
-    "pts": "28",
-    "reb": "6",
-    "ast": "7",
-    "stl": "0",
-    "blk": "0",
-    "tpm": "5",
-    "fg": "11/20",
-    "ft": "1/1"
-   },
-   "line": "28/6/7 5×3 · 11-20 FG, 1-1 FT",
-   "compact": "28/6/7 5t 11-20",
-   "mine": false,
-   "fa": true,
-   "fteam": null,
-   "qualified": true,
-   "rank": 3
+  "2490149": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
   },
-  {
-   "player_id": "5041955",
-   "name": "Darryn Peterson",
-   "short": "D. Peterson",
-   "team": "UTAH",
-   "opp": "POR",
-   "min": 37,
-   "pts": 22,
-   "reb": 2,
-   "ast": 3,
-   "stl": 1,
-   "blk": 6,
-   "tpm": 1,
-   "tpa": 6,
-   "fgm": 7,
-   "fga": 16,
-   "ftm": 7,
-   "fta": 9,
-   "to": 2,
-   "value": 0.48,
-   "z": {
-    "pts": 0.65,
-    "reb": -1.0,
-    "ast": -0.32,
-    "stl": -0.07,
-    "blk": 5.63,
-    "tpm": -0.49,
-    "fg": -0.31,
-    "ft": -0.25
-   },
-   "c": {
-    "pts": "#91D1B4",
-    "reb": "#E08584",
-    "ast": "#CFAEB3",
-    "stl": "#C8C0C8",
-    "blk": "#2EE07A",
-    "tpm": "#D4A2A6",
-    "fg": "#CFAEB3",
-    "ft": "#CDB3B8"
-   },
-   "s": {
-    "pts": "22",
-    "reb": "2",
-    "ast": "3",
-    "stl": "1",
-    "blk": "6",
-    "tpm": "1",
-    "fg": "7/16",
-    "ft": "7/9"
-   },
-   "line": "22/2/3 1stl 6blk 1×3 · 7-16 FG, 7-9 FT",
-   "compact": "22/2/3 1s 6b 1t 7-16",
-   "mine": false,
-   "fa": true,
-   "fteam": null,
-   "qualified": true,
-   "rank": 4
+  "2528210": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
   },
-  {
-   "player_id": "4278053",
-   "name": "Davion Mitchell",
-   "short": "D. Mitchell",
-   "team": "MIA",
-   "opp": "WSH",
-   "min": 37,
-   "pts": 16,
-   "reb": 2,
-   "ast": 12,
-   "stl": 2,
-   "blk": 1,
-   "tpm": 2,
-   "tpa": 3,
-   "fgm": 7,
-   "fga": 9,
-   "ftm": 0,
-   "fta": 1,
-   "to": 2,
-   "value": 0.47,
-   "z": {
-    "pts": -0.04,
-    "reb": -1.0,
-    "ast": 2.84,
-    "stl": 0.81,
-    "blk": 0.38,
-    "tpm": 0.12,
-    "fg": 1.57,
-    "ft": -0.96
-   },
-   "c": {
-    "pts": "#C6C3CC",
-    "reb": "#E08584",
-    "ast": "#2EE07A",
-    "stl": "#87D2AE",
-    "blk": "#A3CEBE",
-    "tpm": "#B7CBCA",
-    "fg": "#5DD995",
-    "ft": "#E08786"
-   },
-   "s": {
-    "pts": "16",
-    "reb": "2",
-    "ast": "12",
-    "stl": "2",
-    "blk": "1",
-    "tpm": "2",
-    "fg": "7/9",
-    "ft": "0/1"
-   },
-   "line": "16/2/12 2stl 1blk 2×3 · 7-9 FG, 0-1 FT",
-   "compact": "16/2/12 2s 1b 2t 7-9",
-   "mine": false,
-   "fa": true,
-   "fteam": null,
-   "qualified": true,
-   "rank": 5
+  "2528426": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "2530530": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "2578185": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "2580365": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "2581184": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "2583632": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "2595516": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2596112": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "2990962": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "2990969": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "2990992": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "2991043": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "2991070": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "2991139": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "2991230": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "2991235": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "2991350": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "2993874": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "2995706": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3032976": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3032977": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3032979": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3037789": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3059318": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3059319": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3062679": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3064290": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3064440": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3064482": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3064514": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3064560": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3078576": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3102529": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3102530": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3112335": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3133602": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3133603": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3133626": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3133628": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3133635": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3134903": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3134907": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3134908": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3134916": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3135045": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3135046": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3136195": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3136777": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3137259": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3138160": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3146557": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3147657": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3149673": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3150844": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3155526": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3155535": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3157465": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3195": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3202": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3213": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3442": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3448": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3899664": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3904625": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3907497": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3907823": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3908809": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3912848": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3913174": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3914044": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3917376": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3934672": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3934723": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3936099": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3936299": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3945274": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3975": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3978": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "3992": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4017837": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4065648": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4065663": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4065673": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4065731": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4065732": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4065733": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4065778": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4065804": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4065813": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4066211": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4066218": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4066259": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4066262": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4066268": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4066328": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4066336": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4066354": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4066372": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4066399": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4066436": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4066650": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4066757": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4066993": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4222252": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4251": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4277811": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4277813": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4277843": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4277847": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4277848": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4277869": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4277905": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4277919": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4277922": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4277951": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4277956": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4277961": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4278039": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4278049": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4278053": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4278067": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4278073": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4278076": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4278077": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4278078": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4278104": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4278129": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4278402": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4278562": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4278572": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4278580": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4278585": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4279318": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4279888": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4280151": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4280245": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4348700": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4351851": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4351852": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4395625": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4395626": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4395628": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4395630": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4395650": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4395702": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4395712": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4395725": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4396907": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4396971": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4396993": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4397014": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4397020": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4397040": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4397077": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4397140": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4397183": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4397204": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4397233": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4397251": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4397424": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4397449": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4397475": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4397688": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4397784": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4397882": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4397886": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4398207": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4398390": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4431671": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4431678": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4431680": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4431684": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4431687": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4431690": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4431734": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4431736": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4431752": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4431767": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4431772": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4431785": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4431786": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4431823": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4431893": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4431941": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432107": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432158": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432165": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432166": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432170": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432174": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432185": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432187": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432194": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432241": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432247": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432573": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432582": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432586": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432639": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432737": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432808": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432810": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432811": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432816": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432819": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432822": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432823": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432827": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432847": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4432848": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432907": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4433076": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4433083": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4433134": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4433136": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4433137": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4433144": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4433149": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4433159": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4433188": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4433192": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4433225": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4433247": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4433249": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4433255": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4433287": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4433569": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4433607": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4433618": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4433621": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4433627": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4433629": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4437244": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4565698": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4576060": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4576086": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4576087": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4578893": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4591725": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4592427": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4592435": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4592479": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4592691": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4592714": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4592829": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4592857": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4592979": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4593016": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4593034": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4593043": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4593125": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4593803": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4594268": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4594326": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4595400": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4596528": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4601023": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4601025": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4602025": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4683021": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4683634": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4683678": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4683689": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4683692": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4683730": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4683736": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4683742": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4683747": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4683750": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4683766": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4683774": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4683778": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4683934": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4683935": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4684208": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4684272": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4684682": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4684740": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4684793": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4684806": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4687718": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4698719": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4700852": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4701208": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4701225": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4701230": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4701233": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4702099": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4702134": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4702177": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4702352": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4702382": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4702384": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4702972": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4703115": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4703396": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4703889": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4706557": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4709138": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4711272": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4712849": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4712862": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4713010": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4781746": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4837356": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4838721": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4845363": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4845367": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4845374": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4848625": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4868423": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4869342": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4869780": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4870562": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4870564": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4871145": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4873090": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4873138": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4873153": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4873201": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4888725": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4895758": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4896372": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4897262": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4897449": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4897943": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4898010": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4898371": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4900671": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4903027": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4917149": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4997526": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4997528": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4997530": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4997536": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "4997538": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5023693": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5037871": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5037873": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5041935": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5041939": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5041953": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5041955": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5044385": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5060631": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5060701": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5061568": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5061575": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5061585": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5061589": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5075626": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5081727": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5093267": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5095151": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5099752": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5104155": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5104157": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5105337": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5105550": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5105555": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5105565": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5105592": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5105623": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5105637": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5105800": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5105806": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5105809": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5105817": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5105832": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5105837": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5105839": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5105841": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5105854": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5105977": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5106040": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5106058": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5106060": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5106258": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5106261": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5106262": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5106283": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5107157": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5107173": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5107199": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5107818": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5107897": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5107968": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5108024": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5112087": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5113969": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5142621": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5142718": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5144091": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5144126": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5149077": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5149115": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5157587": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5159925": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5160992": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5164559": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5170947": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5174563": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5174655": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5175643": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5175647": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5175737": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5177362": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5203685": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5211176": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5211983": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5214640": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5214989": {
+   "pos": 2,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5217746": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5231919": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5238230": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5239561": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5239590": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5241364": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5242496": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5242502": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5254165": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5258459": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5279129": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5279130": {
+   "pos": 3,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5279133": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5281370": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "5289900": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "6442": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "6450": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "6475": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "6478": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "6578": {
+   "pos": 5,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "6585": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "6606": {
+   "pos": 4,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
+  },
+  "6609": {
+   "pos": 1,
+   "status": "FREEAGENT",
+   "injury": "ACTIVE"
   }
- ],
+ },
  "week": {
   "start": "2026-11-30",
   "end": "2026-12-03",
@@ -3829,7 +5734,9 @@
       "tpm": 0.72,
       "fg": 1.22,
       "ft": -0.28
-     }
+     },
+     "center": false,
+     "waivers": false
     },
     {
      "player_id": "3945274",
@@ -3879,7 +5786,9 @@
       "tpm": 1.6,
       "fg": -0.28,
       "ft": 0.82
-     }
+     },
+     "center": false,
+     "waivers": false
     },
     {
      "player_id": "3112335",
@@ -3911,25 +5820,27 @@
      "value": 0.68,
      "games_left": 4,
      "drop": {
-      "player_id": "3136196",
-      "name": "Trey Lyles",
-      "short": "T. Lyles",
-      "team": "MIN",
-      "value": -0.47,
+      "player_id": "4712896",
+      "name": "Noah Clowney",
+      "short": "N. Clowney",
+      "team": "BKN",
+      "value": -0.37,
       "injury": "ACTIVE",
       "games_left": 2
      },
-     "gain": 1.12,
+     "gain": 0.99,
      "delta": {
-      "pts": 1.97,
-      "reb": 1.9,
-      "ast": 2.61,
+      "pts": 1.71,
+      "reb": 2.25,
+      "ast": 2.54,
       "stl": 0.87,
-      "blk": 0.43,
-      "tpm": 0.03,
-      "fg": 0.81,
-      "ft": 0.58
-     }
+      "blk": 0.01,
+      "tpm": -0.27,
+      "fg": 0.76,
+      "ft": 0.59
+     },
+     "center": true,
+     "waivers": false
     },
     {
      "player_id": "5041939",
@@ -3961,25 +5872,27 @@
      "value": 0.52,
      "games_left": 2,
      "drop": {
-      "player_id": "3136196",
-      "name": "Trey Lyles",
-      "short": "T. Lyles",
-      "team": "MIN",
-      "value": -0.47,
+      "player_id": "4712896",
+      "name": "Noah Clowney",
+      "short": "N. Clowney",
+      "team": "BKN",
+      "value": -0.37,
       "injury": "ACTIVE",
       "games_left": 2
      },
-     "gain": 1.1,
+     "gain": 0.97,
      "delta": {
-      "pts": 2.1,
-      "reb": 0.39,
-      "ast": 2.1,
+      "pts": 1.84,
+      "reb": 0.73,
+      "ast": 2.04,
       "stl": 1.75,
-      "blk": 1.14,
-      "tpm": 0.24,
-      "fg": -0.12,
-      "ft": 0.29
-     }
+      "blk": 0.72,
+      "tpm": -0.06,
+      "fg": -0.17,
+      "ft": 0.3
+     },
+     "center": true,
+     "waivers": true
     }
    ],
    "profile": {
@@ -4006,7 +5919,10 @@
     }
    },
    "games_label": "SETT.",
-   "days": 14
+   "days": 14,
+   "centers": 4,
+   "max_centers": 4,
+   "positions_known": true
   },
   "PIZZ": {
    "picks": [
@@ -4058,57 +5974,9 @@
       "tpm": 1.53,
       "fg": 0.98,
       "ft": 0.1
-     }
-    },
-    {
-     "player_id": "3112335",
-     "name": "Nikola Jokic",
-     "short": "N. Jokic",
-     "team": "DEN",
-     "gp": 7,
-     "min": 37.6,
-     "avg": {
-      "pts": 24.0,
-      "reb": 12.0,
-      "ast": 8.9,
-      "stl": 1.3,
-      "blk": 0.4,
-      "tpm": 1.4
      },
-     "fg_pct": 0.5575221238938053,
-     "ft_pct": 0.8648648648648648,
-     "z": {
-      "pts": 0.89,
-      "reb": 1.82,
-      "ast": 1.74,
-      "stl": 0.18,
-      "blk": -0.22,
-      "tpm": -0.23,
-      "fg": 0.79,
-      "ft": 0.41
-     },
-     "value": 0.68,
-     "games_left": 4,
-     "drop": {
-      "player_id": "4433174",
-      "name": "Dylan Cardwell",
-      "short": "D. Cardwell",
-      "team": "SAC",
-      "value": -0.63,
-      "injury": "ACTIVE",
-      "games_left": 2
-     },
-     "gain": 1.37,
-     "delta": {
-      "pts": 2.5,
-      "reb": 1.99,
-      "ast": 2.99,
-      "stl": 0.93,
-      "blk": -0.27,
-      "tpm": 0.84,
-      "fg": 0.57,
-      "ft": 0.96
-     }
+     "center": false,
+     "waivers": false
     },
     {
      "player_id": "3945274",
@@ -4158,37 +6026,39 @@
       "tpm": 2.4,
       "fg": -0.52,
       "ft": 1.2
-     }
+     },
+     "center": false,
+     "waivers": false
     },
     {
-     "player_id": "4433134",
-     "name": "Scottie Barnes",
-     "short": "S. Barnes",
-     "team": "TOR",
+     "player_id": "3136195",
+     "name": "Karl-Anthony Towns",
+     "short": "K. Towns",
+     "team": "NY",
      "gp": 5,
-     "min": 37.4,
+     "min": 32.2,
      "avg": {
-      "pts": 34.8,
-      "reb": 5.0,
-      "ast": 6.2,
-      "stl": 1.2,
-      "blk": 1.8,
-      "tpm": 1.6
+      "pts": 22.2,
+      "reb": 11.4,
+      "ast": 5.4,
+      "stl": 1.0,
+      "blk": 1.6,
+      "tpm": 2.0
      },
-     "fg_pct": 0.5511811023622047,
-     "ft_pct": 0.896551724137931,
+     "fg_pct": 0.547945205479452,
+     "ft_pct": 0.6774193548387097,
      "z": {
-      "pts": 2.14,
-      "reb": -0.15,
-      "ast": 0.81,
-      "stl": 0.1,
-      "blk": 1.22,
-      "tpm": -0.13,
-      "fg": 1.15,
-      "ft": 0.67
+      "pts": 0.68,
+      "reb": 1.66,
+      "ast": 0.52,
+      "stl": -0.07,
+      "blk": 1.01,
+      "tpm": 0.12,
+      "fg": 0.63,
+      "ft": -0.92
      },
-     "value": 0.57,
-     "games_left": 0,
+     "value": 0.44,
+     "games_left": 3,
      "drop": {
       "player_id": "4433174",
       "name": "Dylan Cardwell",
@@ -4198,17 +6068,71 @@
       "injury": "ACTIVE",
       "games_left": 2
      },
-     "gain": 1.29,
+     "gain": 1.13,
      "delta": {
-      "pts": 3.41,
-      "reb": 0.29,
-      "ast": 1.92,
-      "stl": 0.93,
-      "blk": 0.74,
-      "tpm": 0.86,
-      "fg": 0.72,
-      "ft": 0.75
-     }
+      "pts": 2.25,
+      "reb": 2.13,
+      "ast": 1.62,
+      "stl": 0.55,
+      "blk": 0.46,
+      "tpm": 1.21,
+      "fg": 0.47,
+      "ft": -0.17
+     },
+     "center": false,
+     "waivers": false
+    },
+    {
+     "player_id": "4278073",
+     "name": "Shai Gilgeous-Alexander",
+     "short": "S. Gilgeous-Alexander",
+     "team": "OKC",
+     "gp": 6,
+     "min": 36.5,
+     "avg": {
+      "pts": 34.2,
+      "reb": 4.0,
+      "ast": 7.0,
+      "stl": 0.7,
+      "blk": 0.7,
+      "tpm": 2.8
+     },
+     "fg_pct": 0.4716981132075472,
+     "ft_pct": 0.826086956521739,
+     "z": {
+      "pts": 2.07,
+      "reb": -0.43,
+      "ast": 1.09,
+      "stl": -0.37,
+      "blk": 0.03,
+      "tpm": 0.62,
+      "fg": -0.0,
+      "ft": 0.23
+     },
+     "value": 0.37,
+     "games_left": 2,
+     "drop": {
+      "player_id": "4433174",
+      "name": "Dylan Cardwell",
+      "short": "D. Cardwell",
+      "team": "SAC",
+      "value": -0.63,
+      "injury": "ACTIVE",
+      "games_left": 2
+     },
+     "gain": 0.99,
+     "delta": {
+      "pts": 3.57,
+      "reb": -0.16,
+      "ast": 2.06,
+      "stl": 0.36,
+      "blk": -0.12,
+      "tpm": 1.62,
+      "fg": -0.12,
+      "ft": 0.78
+     },
+     "center": false,
+     "waivers": false
     }
    ],
    "profile": {
@@ -4235,7 +6159,10 @@
     }
    },
    "games_label": "SETT.",
-   "days": 14
+   "days": 14,
+   "centers": 6,
+   "max_centers": 4,
+   "positions_known": true
   },
   "SBB": {
    "picks": [
@@ -4287,7 +6214,9 @@
       "tpm": 1.28,
       "fg": 1.15,
       "ft": -0.04
-     }
+     },
+     "center": false,
+     "waivers": false
     },
     {
      "player_id": "3945274",
@@ -4337,37 +6266,91 @@
       "tpm": 2.15,
       "fg": -0.34,
       "ft": 1.06
-     }
+     },
+     "center": false,
+     "waivers": false
     },
     {
-     "player_id": "3112335",
-     "name": "Nikola Jokic",
-     "short": "N. Jokic",
-     "team": "DEN",
-     "gp": 7,
-     "min": 37.6,
+     "player_id": "3136195",
+     "name": "Karl-Anthony Towns",
+     "short": "K. Towns",
+     "team": "NY",
+     "gp": 5,
+     "min": 32.2,
      "avg": {
-      "pts": 24.0,
-      "reb": 12.0,
-      "ast": 8.9,
-      "stl": 1.3,
+      "pts": 22.2,
+      "reb": 11.4,
+      "ast": 5.4,
+      "stl": 1.0,
+      "blk": 1.6,
+      "tpm": 2.0
+     },
+     "fg_pct": 0.547945205479452,
+     "ft_pct": 0.6774193548387097,
+     "z": {
+      "pts": 0.68,
+      "reb": 1.66,
+      "ast": 0.52,
+      "stl": -0.07,
+      "blk": 1.01,
+      "tpm": 0.12,
+      "fg": 0.63,
+      "ft": -0.92
+     },
+     "value": 0.44,
+     "games_left": 3,
+     "drop": {
+      "player_id": "4702656",
+      "name": "Alijah Martin",
+      "short": "A. Martin",
+      "team": "TOR",
+      "value": -0.78,
+      "injury": "ACTIVE",
+      "games_left": 0
+     },
+     "gain": 1.1,
+     "delta": {
+      "pts": 2.08,
+      "reb": 2.99,
+      "ast": 1.46,
+      "stl": 0.6,
+      "blk": 1.32,
+      "tpm": 0.96,
+      "fg": 0.64,
+      "ft": -0.31
+     },
+     "center": false,
+     "waivers": false
+    },
+    {
+     "player_id": "1966",
+     "name": "LeBron James",
+     "short": "L. James",
+     "team": "PHI",
+     "gp": 5,
+     "min": 33.0,
+     "avg": {
+      "pts": 22.0,
+      "reb": 7.2,
+      "ast": 6.8,
+      "stl": 1.0,
       "blk": 0.4,
-      "tpm": 1.4
+      "tpm": 2.6
      },
-     "fg_pct": 0.5575221238938053,
-     "ft_pct": 0.8648648648648648,
+     "fg_pct": 0.6417910447761194,
+     "ft_pct": 0.7857142857142858,
      "z": {
-      "pts": 0.89,
-      "reb": 1.82,
-      "ast": 1.74,
-      "stl": 0.18,
-      "blk": -0.22,
-      "tpm": -0.23,
-      "fg": 0.79,
-      "ft": 0.41
+      "pts": 0.65,
+      "reb": 0.47,
+      "ast": 1.02,
+      "stl": -0.07,
+      "blk": -0.25,
+      "tpm": 0.48,
+      "fg": 1.3,
+      "ft": -0.05
      },
-     "value": 0.68,
-     "games_left": 4,
+     "value": 0.33,
+     "games_left": 3,
      "drop": {
       "player_id": "4702656",
       "name": "Alijah Martin",
@@ -4377,67 +6360,19 @@
       "injury": "ACTIVE",
       "games_left": 0
      },
-     "gain": 1.38,
+     "gain": 1.04,
      "delta": {
-      "pts": 2.33,
-      "reb": 2.85,
-      "ast": 2.84,
-      "stl": 0.98,
-      "blk": 0.58,
-      "tpm": 0.58,
-      "fg": 0.75,
-      "ft": 0.82
-     }
-    },
-    {
-     "player_id": "5041939",
-     "name": "Cooper Flagg",
-     "short": "C. Flagg",
-     "team": "DAL",
-     "gp": 6,
-     "min": 35.2,
-     "avg": {
-      "pts": 25.5,
-      "reb": 6.2,
-      "ast": 7.8,
-      "stl": 2.5,
-      "blk": 1.5,
-      "tpm": 1.8
+      "pts": 1.88,
+      "reb": 1.56,
+      "ast": 2.11,
+      "stl": 0.65,
+      "blk": 0.45,
+      "tpm": 1.02,
+      "fg": 0.92,
+      "ft": 0.24
      },
-     "fg_pct": 0.4385964912280702,
-     "ft_pct": 0.7924528301886792,
-     "z": {
-      "pts": 1.06,
-      "reb": 0.18,
-      "ast": 1.38,
-      "stl": 1.26,
-      "blk": 0.91,
-      "tpm": 0.02,
-      "fg": -0.36,
-      "ft": -0.09
-     },
-     "value": 0.52,
-     "games_left": 2,
-     "drop": {
-      "player_id": "4702656",
-      "name": "Alijah Martin",
-      "short": "A. Martin",
-      "team": "TOR",
-      "value": -0.78,
-      "injury": "ACTIVE",
-      "games_left": 0
-     },
-     "gain": 1.28,
-     "delta": {
-      "pts": 2.46,
-      "reb": 1.33,
-      "ast": 2.33,
-      "stl": 1.86,
-      "blk": 1.3,
-      "tpm": 0.79,
-      "fg": -0.18,
-      "ft": 0.53
-     }
+     "center": false,
+     "waivers": false
     }
    ],
    "profile": {
@@ -4464,7 +6399,10 @@
     }
    },
    "games_label": "SETT.",
-   "days": 14
+   "days": 14,
+   "centers": 5,
+   "max_centers": 4,
+   "positions_known": true
   },
   "TOT": {
    "picks": [
@@ -4516,7 +6454,9 @@
       "tpm": 1.53,
       "fg": 1.14,
       "ft": -0.06
-     }
+     },
+     "center": false,
+     "waivers": false
     },
     {
      "player_id": "3112335",
@@ -4566,7 +6506,9 @@
       "tpm": 0.84,
       "fg": 0.73,
       "ft": 0.8
-     }
+     },
+     "center": true,
+     "waivers": false
     },
     {
      "player_id": "3945274",
@@ -4616,7 +6558,9 @@
       "tpm": 2.4,
       "fg": -0.36,
       "ft": 1.04
-     }
+     },
+     "center": false,
+     "waivers": false
     },
     {
      "player_id": "3136195",
@@ -4666,7 +6610,9 @@
       "tpm": 1.21,
       "fg": 0.63,
       "ft": -0.33
-     }
+     },
+     "center": false,
+     "waivers": false
     }
    ],
    "profile": {
@@ -4693,7 +6639,10 @@
     }
    },
    "games_label": "SETT.",
-   "days": 14
+   "days": 14,
+   "centers": 3,
+   "max_centers": 4,
+   "positions_known": true
   }
  },
  "all": [

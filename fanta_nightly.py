@@ -47,6 +47,9 @@ ESPN_MATCHUPS = (ESPN_FANTASY_SEASON + "/segments/0/leagues/{league}"
 # Calendario NBA nelle "giornate" (scoring period) di ESPN Fantasy: serve per sapere
 # a quale settimana di matchup appartiene la notte.
 ESPN_PRO_SCHEDULE = ESPN_FANTASY_SEASON + "?view=proTeamSchedules_wl"
+# Free agent e waiver della lega, con posizione e infortuni (la lista "Giocatori" di ESPN).
+ESPN_FREE_AGENTS = ESPN_FANTASY_SEASON + "/segments/0/leagues/{league}?view=kona_player_info"
+CENTER_POSITION = 5                # defaultPositionId del centro (1 PG, 2 SG, 3 SF, 4 PF, 5 C)
 # id delle statistiche ESPN Fantasy basket -> nostre categorie
 ESPN_STAT_IDS = {"0": "pts", "6": "reb", "3": "ast", "2": "stl", "1": "blk", "17": "tpm",
                  "19": "fg", "20": "ft"}
@@ -81,8 +84,9 @@ DEFAULT_BASELINES = {
 
 # ---------------------------------------------------------------- utilità
 
-def http_json(url: str, cookies: dict | None = None, retries: int = 3) -> dict:
-    headers = {"User-Agent": USER_AGENT, "Accept": "application/json"}
+def http_json(url: str, cookies: dict | None = None, retries: int = 3,
+              headers: dict | None = None) -> dict:
+    headers = {"User-Agent": USER_AGENT, "Accept": "application/json", **(headers or {})}
     if cookies:
         headers["Cookie"] = "; ".join(f"{k}={v}" for k, v in cookies.items())
     last_err: Exception | None = None
@@ -223,12 +227,35 @@ def fetch_league(season: int) -> dict | None:
             rosters[team["id"]].append({
                 "pid": pid, "name": player.get("fullName", ""),
                 "slot": entry.get("lineupSlotId"),
+                "pos": player.get("defaultPositionId"),
                 "injury": player.get("injuryStatus") or entry.get("injuryStatus") or "ACTIVE"})
             if team["id"] == my_team_id:
                 mine.add(pid)
     my_name = next((t["name"] for t in team_info if t["id"] == my_team_id), None)
     return {"teams": team_info, "rostered": rostered, "mine": mine, "rosters": rosters,
             "my_team_id": my_team_id, "my_team": my_name}
+
+
+def fetch_free_agents(season: int, limit: int = 400) -> dict[str, dict] | None:
+    """Free agent e giocatori in waiver della lega: posizione, stato e infortunio."""
+    cred = espn_credentials()
+    if not cred:
+        return None
+    league, cookies = cred
+    flt = {"players": {"filterStatus": {"value": ["FREEAGENT", "WAIVERS"]}, "limit": limit,
+                       "sortPercOwned": {"sortPriority": 1, "sortAsc": False}}}
+    data = http_json(ESPN_FREE_AGENTS.format(season=season, league=league), cookies=cookies,
+                     headers={"x-fantasy-filter": json.dumps(flt)})
+    out = {}
+    for item in data.get("players", []):
+        player = item.get("player") or {}
+        pid = item.get("id") or player.get("id")
+        if pid is None:
+            continue
+        out[str(pid)] = {"pos": player.get("defaultPositionId"),
+                         "status": (item.get("status") or "FREEAGENT").upper(),
+                         "injury": player.get("injuryStatus") or "ACTIVE"}
+    return out
 
 
 def _week_bounds(night: date, sp_night: int | None = None,
@@ -679,28 +706,42 @@ def team_profiles(form: dict[str, dict], rosters: dict[int, list[dict]]) -> dict
 
 
 def market_for_team(tid: int, form: dict[str, dict], league: dict, profile: dict,
-                    games_left: tuple[dict[str, int], str] | None, n: int = 4) -> dict:
+                    games_left: tuple[dict[str, int], str] | None, n: int = 4,
+                    free_agents: dict[str, dict] | None = None, max_centers: int = 4) -> dict:
     """Free agent consigliati per una squadra: per ognuno il giocatore da tagliare che dà il
-    guadagno maggiore (impatto a partita pesato sui bisogni della squadra)."""
+    guadagno maggiore (impatto a partita pesato sui bisogni della squadra).
+
+    Limite di ruolo: al massimo `max_centers` centri in rosa (posizione principale ESPN).
+    Con la rosa già piena di centri, un free agent centro si può prendere solo al posto di un
+    altro centro. Con `free_agents` (lista ESPN) si escludono gli infortunati e si segnalano
+    i giocatori in waiver."""
     w = profile["weight"]
     left, left_label = games_left if games_left else ({}, "")
-    drops = [(p, form[p["pid"]]) for p in league["rosters"].get(tid, [])
-             if p["pid"] in form and p["slot"] != IR_SLOT]
+    roster = league["rosters"].get(tid, [])
+    centers = sum(1 for p in roster if p.get("pos") == CENTER_POSITION)
+    drops = [(p, form[p["pid"]]) for p in roster if p["pid"] in form and p["slot"] != IR_SLOT]
     picks = []
     for pid, f in form.items():
         rec = f["recent"]
         if pid in league["rostered"] or not rec or rec["gp"] < 2 or rec["min"] < 18:
             continue
+        info = (free_agents or {}).get(pid)
+        if free_agents is not None:
+            if info is None or info["injury"] in ("OUT", "INJURY_RESERVE", "SUSPENSION"):
+                continue
+        is_center = bool(info and info["pos"] == CENTER_POSITION)
         best = None
         for p, d in drops:
+            if is_center and centers - (p.get("pos") == CENTER_POSITION) + 1 > max_centers:
+                continue                     # sarebbe un centro di troppo
             gain = sum(w[c] * (f["z"][c] - d["z"][c]) for c in CATEGORIES) / len(CATEGORIES)
             if best is None or gain > best[0]:
                 best = (gain, p, d)
         if best and best[0] > 0:
-            picks.append((best, f))
+            picks.append((best, f, info))
     picks.sort(key=lambda x: x[0][0], reverse=True)
     out = []
-    for (gain, p, d), f in picks[:n]:
+    for (gain, p, d), f, info in picks[:n]:
         rec = f["recent"]
         delta = {c: round(f["z"][c] - d["z"][c], 2) for c in CATEGORIES}
         out.append({
@@ -717,9 +758,12 @@ def market_for_team(tid: int, form: dict[str, dict], league: dict, profile: dict
                      "games_left": left.get(d["team"])},
             "gain": round(gain, 2),
             "delta": delta,
+            "center": bool(info and info["pos"] == CENTER_POSITION),
+            "waivers": bool(info and info["status"] == "WAIVERS"),
         })
     return {"picks": out, "profile": profile, "games_label": left_label,
-            "days": FORM_DAYS}
+            "days": FORM_DAYS, "centers": centers, "max_centers": max_centers,
+            "positions_known": free_agents is not None}
 
 
 def team_totals(players: list[dict]) -> dict:
@@ -1029,11 +1073,23 @@ def cmd_run(args: argparse.Namespace) -> int:
         form = player_form(log, baselines, night)
         games_left = team_games_left(pro, log, sp_night, night, week_end)
         profiles = team_profiles(form, league["rosters"])
+        free_agents = None
+        try:
+            free_agents = fetch_free_agents(season)
+            print(f"Free agent ESPN: {len(free_agents)} (in waiver: "
+                  f"{sum(1 for v in free_agents.values() if v['status'] == 'WAIVERS')}, "
+                  f"centri: {sum(1 for v in free_agents.values() if v['pos'] == CENTER_POSITION)})")
+        except (RuntimeError, KeyError, TypeError, ValueError, AttributeError) as err:
+            print(f"Attenzione: lista free agent ESPN non disponibile ({err!r}): "
+                  "consigli senza limite dei centri", file=sys.stderr)
         for t in league_teams:
             if t["id"] in profiles:
-                market[t["id"]] = market_for_team(t["id"], form, league, profiles[t["id"]], games_left)
+                market[t["id"]] = market_for_team(
+                    t["id"], form, league, profiles[t["id"]], games_left,
+                    free_agents=free_agents, max_centers=cfg.get("max_centers", 4))
         mine_market = market.get(league["my_team_id"])
         if mine_market:
+            print(f"Centri in rosa: {mine_market['centers']}/{mine_market['max_centers']}")
             print("Mercato:", "; ".join(f"{m['short']} al posto di {m['drop']['short']} ({m['gain']:+.2f})"
                                         for m in mine_market["picks"]) or "nessun consiglio")
     if matchups:
