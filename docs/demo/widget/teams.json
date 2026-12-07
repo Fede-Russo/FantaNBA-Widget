@@ -14,7 +14,8 @@
     "top": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/DEMO-top.png",
     "flop": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/DEMO-flop.png",
     "squadre": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/DEMO-squadre.png",
-    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/DEMO-settimana.png"
+    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/DEMO-settimana.png",
+    "mercato": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/DEMO-mercato.png"
    },
    "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=DEMO"
   },
@@ -31,7 +32,8 @@
     "top": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/PIZZ-top.png",
     "flop": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/PIZZ-flop.png",
     "squadre": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/PIZZ-squadre.png",
-    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/PIZZ-settimana.png"
+    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/PIZZ-settimana.png",
+    "mercato": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/PIZZ-mercato.png"
    },
    "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=PIZZ"
   },
@@ -48,7 +50,8 @@
     "top": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/SBB-top.png",
     "flop": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/SBB-flop.png",
     "squadre": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/SBB-squadre.png",
-    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/SBB-settimana.png"
+    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/SBB-settimana.png",
+    "mercato": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/SBB-mercato.png"
    },
    "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=SBB"
   },
@@ -65,7 +68,8 @@
     "top": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/TOT-top.png",
     "flop": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/TOT-flop.png",
     "squadre": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/TOT-squadre.png",
-    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/TOT-settimana.png"
+    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/TOT-settimana.png",
+    "mercato": "https://fede-russo.github.io/FantaNBA-Widget/demo/widget/TOT-mercato.png"
    },
    "page": "https://fede-russo.github.io/FantaNBA-Widget/demo/?squadra=TOT"
   }

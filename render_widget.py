@@ -6,6 +6,7 @@ con un tocco senza che il widget cambi dimensione:
   flop       peggiori della notte
   squadre    matchup ufficiali ESPN della settimana, categoria per categoria
   settimana  migliori giocatori da inizio settimana (somma dei valori)
+  mercato    free agent consigliati per la squadra scelta e chi tagliare
 
 Richiede Pillow. Font: Doto e Space Mono (SIL Open Font License, cartella fonts/).
 """
@@ -27,7 +28,8 @@ THEMES = {
               "accent": (215, 25, 33)},
 }
 
-SECTIONS = [("top", "TOP"), ("flop", "FLOP"), ("squadre", "SQUADRE"), ("settimana", "SETTIMANA")]
+SECTIONS = [("top", "TOP"), ("flop", "FLOP"), ("squadre", "SQUADRE"), ("settimana", "SETTIMANA"),
+            ("mercato", "MERCATO")]
 
 W = 1080          # larghezza in pixel (piena larghezza di un telefono: resta nitida)
 H = 984           # altezza fissa, uguale per tutte le sezioni
@@ -64,6 +66,7 @@ def _fonts() -> dict:
             "teamval": _font("Doto-Black", 58),
             "row": _font("SpaceMono-Regular", 26), "name": _font("SpaceMono-Regular", 26),
             "key": _font("SpaceMono-Bold", 26), "tag": _font("SpaceMono-Bold", 22),
+            "avg": _font("SpaceMono-Regular", 24),
             "small": _font("SpaceMono-Regular", 21), "smallb": _font("SpaceMono-Bold", 21),
             "cell": _font("SpaceMono-Bold", 30)}
 
@@ -135,8 +138,11 @@ def _display_name(p: dict, dup_surnames, chars: int = NAME_CHARS) -> str:
 
 
 def _dups(players) -> frozenset:
-    names = [_surname(p) for p in players]
-    return frozenset(n for n in names if names.count(n) > 1)
+    """Cognomi di giocatori diversi che compaiono più di una volta."""
+    seen: dict[str, set] = {}
+    for p in players:
+        seen.setdefault(_surname(p), set()).add(p.get("player_id") or p["name"])
+    return frozenset(n for n, ids in seen.items() if len(ids) > 1)
 
 
 def _dd_mm(iso: str) -> str:
@@ -395,13 +401,103 @@ def _section_teams(d, th, f, c):
             y += sep
 
 
+# colonne del mercato: medie a partita con un decimale
+MCOLS = [("pts", "PTS", 56), ("reb", "REB", 68), ("ast", "AST", 68), ("stl", "STL", 58),
+         ("blk", "BLK", 58), ("tpm", "3PM", 58), ("fg", "FG%", 78), ("ft", "FT%", 78)]
+CAT_SHORT = {"pts": "PTS", "reb": "REB", "ast": "AST", "stl": "STL", "blk": "BLK",
+             "tpm": "3PM", "fg": "FG%", "ft": "FT%"}
+MARKET_BLOCK = 116
+
+
+def _section_market(d, th, f, c):
+    y = Y_COLS
+    _text(d, (X_TEAM, y), "NBA", f["small"], th["muted"])
+    x = X_STATS
+    for _, label, w in MCOLS:
+        _text(d, (x + w / 2, y), label, f["small"], th["muted"], "ms")
+        x += w
+    _text(d, (W - PAD, y), "GUAD.", f["small"], th["muted"], "rs")
+    _dotted(d, y + 16, th)
+    m = c.get("market")
+    if not m:
+        _empty(d, th, f, "COLLEGA LA LEGA ESPN" if not c["team_keys"] else "DATI NON DISPONIBILI")
+        return
+    picks = m["picks"]
+    if not picks:
+        _empty(d, th, f, "NESSUN FREE AGENT MIGLIORE DEI TUOI")
+    dups = _dups(picks + [p["drop"] for p in picks])
+    for i, p in enumerate(picks):
+        y = Y_ROWS + ROW_H + i * MARKET_BLOCK
+        _text(d, (PAD + 34, y), str(i + 1), f["row"], th["muted"], "rs")
+        _text(d, (X_NAME, y), _display_name(p, dups), f["name"], th["fg"])
+        _text(d, (X_TEAM, y), p["team"], f["tag"], th["muted"])
+        x = X_STATS
+        for k, _, w in MCOLS:
+            if k in ("fg", "ft"):
+                v = p[f"{k}_pct"]
+                val = f"{v * 100:.1f}" if v is not None else "–"
+            elif k == "pts":
+                val = f"{p['avg'][k]:.0f}"
+            else:
+                val = f"{p['avg'][k]:.1f}"
+            col = impact(p["z"][k], th) if val != "–" else th["dim"]
+            _text(d, (x + w / 2, y), val, f["avg"], col, "ms")
+            x += w
+        # guadagno a partita per la squadra scelta, pesato sulle sue priorità
+        _dotnum(d, W - PAD, y, f"{p['gain']:+.2f}", f["value"], impact(p["gain"] * 1.6, th))
+        # seconda riga: chi tagliare, cosa cambia, partite rimanenti
+        y2 = y + 42
+        x = X_NAME
+        _text(d, (x, y2), "AL POSTO DI", f["small"], th["muted"])
+        x += f["small"].getlength("AL POSTO DI ") + 2
+        drop = p["drop"]
+        dname = _display_name(drop, dups)
+        _text(d, (x, y2), dname, f["smallb"], th["fg"])
+        x += f["smallb"].getlength(dname) + 10
+        if drop.get("injury") in ("OUT", "INJURY_RESERVE", "SUSPENSION"):
+            _text(d, (x, y2), "INF", f["smallb"], th["accent"])
+            x += f["smallb"].getlength("INF") + 10
+        x = max(X_STATS + 10, x + 14)
+        pos = sorted((kv for kv in p["delta"].items() if kv[1] >= 0.2), key=lambda kv: -kv[1])[:3]
+        neg = sorted((kv for kv in p["delta"].items() if kv[1] <= -0.3), key=lambda kv: kv[1])[:2]
+        for k, v in pos + neg:
+            tag = ("+" if v > 0 else "-") + CAT_SHORT[k]
+            _text(d, (x, y2), tag, f["smallb"], th["fg"] if v > 0 else th["neg"])
+            x += f["smallb"].getlength(tag) + 16
+        if p.get("games_left") is not None:
+            _text(d, (W - PAD, y2), f"{p['games_left']}G {m.get('games_label', '')}".strip(),
+                  f["small"], th["muted"], "rs")
+        if i < len(picks) - 1:
+            _dotted(d, y2 + 30, th, PAD + 60)
+    # profilo della squadra: posizione nella lega per categoria (in rosso le priorità)
+    prof = m.get("profile") or {}
+    rank, n, weight = prof.get("rank") or {}, prof.get("n"), prof.get("weight") or {}
+    if not rank:
+        return
+    y = Y_ROWS + 4 * MARKET_BLOCK + 34
+    _dotted(d, y, th)
+    y += 48
+    _text(d, (PAD, y), "LA TUA ROSA NELLA LEGA", f["smallb"], th["fg"])
+    _text(d, (W - PAD, y), "IN ROSSO LE PRIORITÀ", f["small"], th["accent"], "rs")
+    top_w = sorted(weight, key=lambda k: -weight[k])[:3]
+    cw = (W - 2 * PAD) / 8
+    y += 50
+    for j, k in enumerate(("pts", "reb", "ast", "tpm", "stl", "blk", "fg", "ft")):
+        cx = PAD + cw * j + cw / 2
+        _text(d, (cx, y), CAT_SHORT[k], f["small"], th["accent"] if k in top_w else th["muted"], "ms")
+        _text(d, (cx, y + 40), f"{rank.get(k, '–')}°", f["cell"], rank_impact(rank.get(k), n, th), "ms")
+
+
 SECTION_DRAW = {"top": _section_top, "flop": _section_flop, "squadre": _section_teams,
-                "settimana": _section_week}
+                "settimana": _section_week, "mercato": _section_market}
 
 
 def _subtitle(section: str, c: dict) -> str:
     if section in ("top", "flop"):
         return f"{c['games']} PARTITE · AGG. {c['updated']}"
+    if section == "mercato":
+        days = (c.get("market") or {}).get("days", 14)
+        return f"FREE AGENT · FORMA ULTIMI {days} GIORNI"
     m, week = c.get("matchups"), c.get("week") or {}
     if section == "squadre":
         if not m:

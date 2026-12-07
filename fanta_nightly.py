@@ -207,6 +207,7 @@ def fetch_league(season: int) -> dict | None:
                            if swid_norm in [o.upper() for o in t.get("owners", [])]), None)
     rostered: dict[str, int] = {}     # id giocatore -> id squadra fantasy
     mine: set[str] = set()
+    rosters: dict[int, list[dict]] = {}   # id squadra -> giocatori (anche chi non gioca)
     team_info = []
     for team in teams:
         tname = team.get("name") or f"{team.get('location', '')} {team.get('nickname', '')}".strip()
@@ -214,13 +215,19 @@ def fetch_league(season: int) -> dict | None:
         team_info.append({"id": team["id"], "name": tname or f"Squadra {team['id']}",
                           "abbrev": team.get("abbrev") or tname[:4].upper(),
                           "roster_size": len(entries)})
+        rosters[team["id"]] = []
         for entry in entries:
-            pid = str(entry["playerPoolEntry"]["player"]["id"])
+            player = entry["playerPoolEntry"]["player"]
+            pid = str(player["id"])
             rostered[pid] = team["id"]
+            rosters[team["id"]].append({
+                "pid": pid, "name": player.get("fullName", ""),
+                "slot": entry.get("lineupSlotId"),
+                "injury": player.get("injuryStatus") or entry.get("injuryStatus") or "ACTIVE"})
             if team["id"] == my_team_id:
                 mine.add(pid)
     my_name = next((t["name"] for t in team_info if t["id"] == my_team_id), None)
-    return {"teams": team_info, "rostered": rostered, "mine": mine,
+    return {"teams": team_info, "rostered": rostered, "mine": mine, "rosters": rosters,
             "my_team_id": my_team_id, "my_team": my_name}
 
 
@@ -239,12 +246,14 @@ def _week_bounds(night: date, sp_night: int | None = None,
     return start, last + timedelta(days=6 - last.weekday())
 
 
-def _scoring_period_of(season: int, game_ids: set[str]) -> int | None:
+def fetch_pro_schedule(season: int) -> list[dict]:
+    """Squadre NBA con le loro partite divise per giornata ESPN Fantasy (scoring period)."""
+    return http_json(ESPN_PRO_SCHEDULE.format(season=season)).get("settings", {}).get("proTeams", [])
+
+
+def scoring_period_of(pro: list[dict] | None, game_ids: set[str]) -> int | None:
     """Giornata ESPN Fantasy che contiene le partite della notte."""
-    if not game_ids:
-        return None
-    pro = http_json(ESPN_PRO_SCHEDULE.format(season=season))
-    for team in pro.get("settings", {}).get("proTeams", []):
+    for team in pro or []:
         for sp, games in (team.get("proGamesByScoringPeriod") or {}).items():
             if any(str(g.get("id")) in game_ids for g in games):
                 return int(sp)
@@ -289,7 +298,7 @@ def _settle(home: dict, away: dict | None) -> None:
         away.update(wins=l, losses=w, ties=t)
 
 
-def fetch_matchups(season: int, night: date, game_ids: set[str]) -> dict | None:
+def fetch_matchups(season: int, night: date, sp_night: int | None) -> dict | None:
     """Matchup ufficiali ESPN della settimana che contiene la notte (categorie e punteggio)."""
     cred = espn_credentials()
     if not cred:
@@ -297,11 +306,6 @@ def fetch_matchups(season: int, night: date, game_ids: set[str]) -> dict | None:
     league, cookies = cred
     data = http_json(ESPN_MATCHUPS.format(season=season, league=league), cookies=cookies)
     schedule = data.get("schedule", [])
-    sp_night = None
-    try:
-        sp_night = _scoring_period_of(season, game_ids)
-    except RuntimeError as err:
-        print(f"Attenzione: calendario ESPN non disponibile ({err})", file=sys.stderr)
 
     def played_days(period) -> list[int]:
         """Giornate già conteggiate nel matchup (chiavi di pointsByScoringPeriod)."""
@@ -568,6 +572,156 @@ def estimate_matchups(week: list[dict], league_teams: list[dict], start: date, e
             "games": [{"home": s, "away": None} for s in sides]}
 
 
+# ---------------------------------------------------------------- mercato (free agent)
+
+IR_SLOT = 13                       # slot "IR" di ESPN Fantasy basket
+FORM_DAYS = 14                     # finestra della forma recente
+AVG_KEYS = ("min", "pts", "reb", "ast", "stl", "blk", "tpm", "fgm", "fga", "ftm", "fta")
+
+
+def player_form(log: list[dict], b: dict, night: date, days: int = FORM_DAYS) -> dict[str, dict]:
+    """Per ogni giocatore: medie a partita in stagione e negli ultimi `days` giorni, e un
+    impatto per categoria che mescola le due (60% forma recente, 40% stagione)."""
+    since, until = (night - timedelta(days=days - 1)).isoformat(), night.isoformat()
+    acc: dict[str, dict] = {}
+    for r in log:
+        if r["date"] > until:
+            continue
+        pid = str(r["player_id"])
+        a = acc.get(pid)
+        if a is None:
+            a = acc[pid] = {"player_id": pid, "name": r["name"], "short": r["short"],
+                            "team": r["team"], "last": "", "parts": {}}
+        if r["date"] >= a["last"]:
+            a.update(team=r["team"], last=r["date"])
+        z = z_scores(r, b)
+        for part in ("season", "recent") if r["date"] >= since else ("season",):
+            t = a["parts"].setdefault(part, {"gp": 0, **{k: 0 for k in AVG_KEYS},
+                                             "z": {c: 0.0 for c in CATEGORIES}})
+            t["gp"] += 1
+            for k in AVG_KEYS:
+                t[k] += r[k]
+            for c in CATEGORIES:
+                t["z"][c] += z[c]
+    out = {}
+    for pid, a in acc.items():
+        parts = a.pop("parts")
+        for t in parts.values():
+            for k in AVG_KEYS:
+                t[k] = t[k] / t["gp"]
+            t["z"] = {c: v / t["gp"] for c, v in t["z"].items()}
+        season, recent = parts["season"], parts.get("recent")
+        if recent and recent["gp"] >= 2:
+            z = {c: 0.6 * recent["z"][c] + 0.4 * season["z"][c] for c in CATEGORIES}
+        else:
+            z = dict(season["z"])
+        out[pid] = {**a, "season": season, "recent": recent, "z": z,
+                    "value": sum(z.values()) / len(z)}
+    return out
+
+
+def team_games_left(pro: list[dict] | None, log: list[dict], sp_night: int | None,
+                    night: date, week_end: date) -> tuple[dict[str, int], str] | None:
+    """Partite che restano a ogni squadra NBA nella settimana di matchup (o nella prossima,
+    se quella in corso è finita). Le squadre ESPN Fantasy si abbinano alle sigle dello
+    storico attraverso gli id delle partite."""
+    if not pro or not sp_night:
+        return None
+    teams_by_game: dict[str, set[str]] = {}
+    for r in log:
+        teams_by_game.setdefault(str(r["game_id"]), set()).add(r["team"])
+    days_left = (week_end - night).days
+    first, last, label = sp_night + 1, sp_night + days_left, "SETT."
+    if days_left <= 0:
+        first, last, label = sp_night + 1, sp_night + 7, "PROSS. 7 GG"
+    left: dict[str, int] = {}
+    for t in pro:
+        games = t.get("proGamesByScoringPeriod") or {}
+        votes: dict[str, int] = {}
+        for gl in games.values():
+            for g in gl:
+                for abbr in teams_by_game.get(str(g.get("id")), ()):
+                    votes[abbr] = votes.get(abbr, 0) + 1
+        if not votes:
+            continue
+        abbr = max(votes, key=votes.get)
+        left[abbr] = sum(len(gl) for sp, gl in games.items()
+                         if str(sp).isdigit() and first <= int(sp) <= last)
+    return left, label
+
+
+def _cat_weight(rank: int, n: int) -> float:
+    """Peso di una categoria nei consigli: conta di più dove sei indietro ma in corsa,
+    meno dove sei già primo o staccato in fondo."""
+    if n < 3:
+        return 1.0
+    if rank == 1:
+        return 0.6
+    if rank == n:
+        return 0.8
+    return 1.0 + 0.4 * (rank - 1) / (n - 1)
+
+
+def team_profiles(form: dict[str, dict], rosters: dict[int, list[dict]]) -> dict[int, dict]:
+    """Forza di ogni squadra per categoria (somma degli impatti a partita del roster attivo)
+    e posizione nella lega."""
+    strength = {}
+    for tid, roster in rosters.items():
+        strength[tid] = {c: sum(form[p["pid"]]["z"][c] for p in roster
+                                if p["pid"] in form and p["slot"] != IR_SLOT) for c in CATEGORIES}
+    n = len(strength)
+    out = {}
+    for tid, st in strength.items():
+        rank = {c: 1 + sum(1 for o in strength.values() if o[c] > st[c]) for c in CATEGORIES}
+        out[tid] = {"rank": rank, "n": n, "weight": {c: round(_cat_weight(rank[c], n), 2)
+                                                     for c in CATEGORIES}}
+    return out
+
+
+def market_for_team(tid: int, form: dict[str, dict], league: dict, profile: dict,
+                    games_left: tuple[dict[str, int], str] | None, n: int = 4) -> dict:
+    """Free agent consigliati per una squadra: per ognuno il giocatore da tagliare che dà il
+    guadagno maggiore (impatto a partita pesato sui bisogni della squadra)."""
+    w = profile["weight"]
+    left, left_label = games_left if games_left else ({}, "")
+    drops = [(p, form[p["pid"]]) for p in league["rosters"].get(tid, [])
+             if p["pid"] in form and p["slot"] != IR_SLOT]
+    picks = []
+    for pid, f in form.items():
+        rec = f["recent"]
+        if pid in league["rostered"] or not rec or rec["gp"] < 2 or rec["min"] < 18:
+            continue
+        best = None
+        for p, d in drops:
+            gain = sum(w[c] * (f["z"][c] - d["z"][c]) for c in CATEGORIES) / len(CATEGORIES)
+            if best is None or gain > best[0]:
+                best = (gain, p, d)
+        if best and best[0] > 0:
+            picks.append((best, f))
+    picks.sort(key=lambda x: x[0][0], reverse=True)
+    out = []
+    for (gain, p, d), f in picks[:n]:
+        rec = f["recent"]
+        delta = {c: round(f["z"][c] - d["z"][c], 2) for c in CATEGORIES}
+        out.append({
+            "player_id": f["player_id"], "name": f["name"], "short": f["short"], "team": f["team"],
+            "gp": rec["gp"], "min": round(rec["min"], 1),
+            "avg": {k: round(rec[k], 1) for k in ("pts", "reb", "ast", "stl", "blk", "tpm")},
+            "fg_pct": rec["fgm"] / rec["fga"] if rec["fga"] else None,
+            "ft_pct": rec["ftm"] / rec["fta"] if rec["fta"] else None,
+            "z": {c: round(v, 2) for c, v in rec["z"].items()},
+            "value": round(f["value"], 2),
+            "games_left": left.get(f["team"]),
+            "drop": {"player_id": d["player_id"], "name": d["name"], "short": d["short"],
+                     "team": d["team"], "value": round(d["value"], 2), "injury": p["injury"],
+                     "games_left": left.get(d["team"])},
+            "gain": round(gain, 2),
+            "delta": delta,
+        })
+    return {"picks": out, "profile": profile, "games_label": left_label,
+            "days": FORM_DAYS}
+
+
 def team_totals(players: list[dict]) -> dict:
     t = {k: sum(p[k] for p in players) for k in ("pts", "reb", "ast", "stl", "blk", "tpm",
                                                    "fgm", "fga", "ftm", "fta", "to")}
@@ -759,7 +913,8 @@ def image_context(t: dict | None, *, is_mine, players: list[dict], totals: dict 
             "team_played": len(players),
             "team_roster": t["roster_size"] if t else len(players),
             "team_value": totals["value"] if totals else None,
-            "totals": totals}
+            "totals": totals,
+            "market": (base.get("market_by_team") or {}).get(t["id"]) if t else None}
 
 
 def widget_row(p: dict, idx: int, mine: bool | None = None) -> str:
@@ -848,9 +1003,16 @@ def cmd_run(args: argparse.Namespace) -> int:
 
     # Settimana: matchup ufficiali ESPN e migliori giocatori da inizio settimana.
     matchups = None
+    pro = None
+    sp_night = None
     if league:
         try:
-            matchups = fetch_matchups(season, night, {str(g["id"]) for g in games})
+            pro = fetch_pro_schedule(season)
+            sp_night = scoring_period_of(pro, {str(g["id"]) for g in games})
+        except RuntimeError as err:
+            print(f"Attenzione: calendario ESPN non disponibile ({err})", file=sys.stderr)
+        try:
+            matchups = fetch_matchups(season, night, sp_night)
         except (RuntimeError, KeyError, TypeError, ValueError, AttributeError) as err:
             print(f"Attenzione: matchup ESPN non disponibili ({err!r})", file=sys.stderr)
     if matchups:
@@ -861,6 +1023,19 @@ def cmd_run(args: argparse.Namespace) -> int:
     week = week_players(log, week_start, night, baselines, league, my_names, my_ids)
     if not matchups and league_teams:
         matchups = estimate_matchups(week, league_teams, week_start, week_end)
+    # Mercato: free agent consigliati per ogni squadra della lega.
+    market: dict[int, dict] = {}
+    if league and league.get("rosters"):
+        form = player_form(log, baselines, night)
+        games_left = team_games_left(pro, log, sp_night, night, week_end)
+        profiles = team_profiles(form, league["rosters"])
+        for t in league_teams:
+            if t["id"] in profiles:
+                market[t["id"]] = market_for_team(t["id"], form, league, profiles[t["id"]], games_left)
+        mine_market = market.get(league["my_team_id"])
+        if mine_market:
+            print("Mercato:", "; ".join(f"{m['short']} al posto di {m['drop']['short']} ({m['gain']:+.2f})"
+                                        for m in mine_market["picks"]) or "nessun consiglio")
     if matchups:
         by_id = {t["id"]: t for t in league_teams}
         for m in matchups["games"]:
@@ -891,6 +1066,7 @@ def cmd_run(args: argparse.Namespace) -> int:
         "week": {"start": week_start.isoformat(), "end": night.isoformat(),
                  "week_end": week_end.isoformat(), "players": week[: cfg.get("week_n", 25)]},
         "matchups": matchups,
+        "market": {t["key"]: market[t["id"]] for t in league_teams if t["id"] in market},
         "all": players,
         "widget": {
             "title": f"Notte {night.strftime('%d/%m')} · {len(finals)} partite",
@@ -919,6 +1095,7 @@ def cmd_run(args: argparse.Namespace) -> int:
                 "flops": sorted((p for p in qualified if p["value"] < 0), key=lambda p: p["value"])[:12],
                 "team_keys": {t["id"]: t["key"] for t in league_teams} if league else None,
                 "matchups": matchups,
+                "market_by_team": market,
                 "week": {"start": week_start.isoformat(), "end": night.isoformat(),
                          "players": week[:12]}}
     if default_team:
@@ -949,7 +1126,7 @@ def cmd_run(args: argparse.Namespace) -> int:
                       "file": fname, "url": (base + fname) if base else None,
                       "image": (f"{base}widget/{t['key']}.png") if base else None,
                       "images": ({sec: f"{base}widget/{t['key']}-{sec}.png"
-                                  for sec in ("top", "flop", "squadre", "settimana")}
+                                  for sec in ("top", "flop", "squadre", "settimana", "mercato")}
                                  if base else None),
                       "page": (f"{base}?squadra={t['key']}") if base else None})
     (wdir / "teams.json").write_text(json.dumps({"site": base, "teams": index},

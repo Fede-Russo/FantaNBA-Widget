@@ -143,6 +143,7 @@ mostra la sezione attiva (`● TOP ○ FLOP ○ SQUADRE ○ SETTIMANA`):
 | `flop` | peggiori 12 della notte (almeno 20 minuti) |
 | `squadre` | matchup ufficiali ESPN della settimana: le 8 categorie di ogni squadra, in bianco quelle vinte, e il punteggio V-P(-N). Prima c'è il matchup della squadra scelta |
 | `settimana` | migliori 12 dall'inizio della settimana di matchup a ieri notte: totali, partite giocate (`3G`) e somma dei valori. Si aggiorna ogni mattina |
+| `mercato` | 4 free agent consigliati alla squadra scelta, in forma negli ultimi 14 giorni: medie a partita, **chi tagliare al loro posto**, in cosa cambia la squadra (`+BLK +REB -FT%`), partite rimaste nella settimana e guadagno a partita. In fondo la posizione della rosa nella lega per categoria, in rosso le priorità |
 
 Indirizzi: `widget/<SIGLA>-<sezione>.png` (tema chiaro: `widget/<SIGLA>-<sezione>-light.png`),
 per la tua squadra senza Global `widget-<sezione>.png`. `widget/<SIGLA>.png` resta uguale alla
@@ -156,7 +157,7 @@ compresa) e la posizione nella lega per categoria.
 
 ### Guida passo passo: il widget a sezioni sul telefono
 
-Il widget è fatto di quattro immagini sovrapposte, una per sezione, già scaricate. Il tocco
+Il widget è fatto di cinque immagini sovrapposte, una per sezione, già scaricate. Il tocco
 cambia solo quale si vede, quindi è veloce. Serve KWGT (gratuito, Play Store); il Pro non serve.
 
 **1. Metti un widget vuoto sulla home**
@@ -170,7 +171,7 @@ cambia solo quale si vede, quindi è veloce. Serve KWGT (gratuito, Play Store); 
    Voci, una per squadra: `AZZ`, `URBA`, `EET`, `FCRB`, `JAPO`, `LLT`, `CANI`, `TC`.
    Valore attuale: `AZZ` (la tua).
 2. Ancora **+** → tipo **Lista**, nome `sezione`.
-   Voci, in quest'ordine: `top`, `flop`, `squadre`, `settimana`. Valore attuale: `top`.
+   Voci, in quest'ordine: `top`, `flop`, `squadre`, `settimana`, `mercato`. Valore attuale: `top`.
 
 Tutto minuscolo per le sezioni, maiuscolo per le sigle, senza spazi: diventano parte
 dell'indirizzo delle immagini.
@@ -200,10 +201,10 @@ $"https://fede-russo.github.io/FantaNBA-Widget/widget/" + gv(squadra) + "-top.pn
 4. Sempre nell'immagine, aumenta la **Larghezza** finché l'immagine riempie il widget
    nell'anteprima in alto. Per il tema chiaro scrivi `-top-light.png` al posto di `-top.png`.
 
-**5. Le altre tre sezioni**
+**5. Le altre sezioni**
 1. Nella lista degli elementi seleziona il gruppo `top` (pressione lunga) → **copia** →
-   **incolla** dentro `sezioni`. Ripeti fino ad avere quattro gruppi.
-2. In ogni copia cambia `top` con `flop`, `squadre` e `settimana` in **due** punti:
+   **incolla** dentro `sezioni`. Ripeti fino ad avere cinque gruppi.
+2. In ogni copia cambia `top` con `flop`, `squadre`, `settimana` e `mercato` in **due** punti:
    la formula di Visibilità del gruppo e il Bitmap dell'immagine al suo interno.
    Rinomina i gruppi di conseguenza.
 
@@ -221,7 +222,7 @@ $"https://fede-russo.github.io/FantaNBA-Widget/widget/" + gv(squadra) + "-top.pn
 - **Cambiare squadra**: editor → **Globals** → `squadra` → scegli la sigla → dischetto.
 - **Aggiornamento**: i dati sono nuovi ogni mattina alle 8; KWGT riscarica le immagini a
   mezzanotte e alle 9 (il pezzo `?d=…` della formula). Dopo un'esecuzione manuale del workflow,
-  per vederla subito aggiungi `+ "x"` prima del `$` finale delle quattro formule.
+  per vederla subito aggiungi `+ "x"` prima del `$` finale delle formule Bitmap.
 
 **Se qualcosa non va**
 - **Nessuna immagine**: apri nel browser `https://fede-russo.github.io/FantaNBA-Widget/widget/AZZ-top.png`.
@@ -334,6 +335,22 @@ Le righe pronte (`.lines`) sono testo semplice: usa un font monospazio. Per i **
 
 Nelle righe pronte: `★` = giocatore della squadra scelta, `+` = free agent;
 `5s 1b 7t` = rubate, stoppate, triple; `13-25` = tiri dal campo.
+
+## Come funzionano i consigli di mercato
+
+1. **Forma**: per ogni giocatore l'impatto medio a partita per categoria, 60% ultimi 14 giorni
+   e 40% stagione. Sono candidati i free agent con almeno 2 partite negli ultimi 14 giorni e
+   almeno 18 minuti di media.
+2. **Bisogni della squadra**: somma degli impatti del roster (escluso lo slot IR) confrontata
+   con le altre squadre. Le categorie in cui la squadra è indietro ma in corsa pesano di più
+   (fino a 1.4), quella in cui è prima o ultima meno (0.6 / 0.8).
+3. **Scambio**: per ogni free agent si prova a metterlo al posto di ciascun giocatore della rosa;
+   si tiene lo scambio con il guadagno pesato più alto. I 4 free agent con il guadagno maggiore
+   finiscono nel widget.
+
+Limiti: non si tiene conto delle posizioni del lineup né dei giocatori in waiver; gli infortuni
+dei free agent si deducono da quanto hanno giocato di recente (quelli della tua rosa vengono da
+ESPN, `INF` accanto al nome).
 
 ## Uso da riga di comando
 
