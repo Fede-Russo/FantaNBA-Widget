@@ -49,9 +49,11 @@ Le baseline si ricalcolano ogni mattina, quindi si adattano alla stagione.
 3. **Settings → Actions → General → Workflow permissions**: "Read and write permissions".
 4. **Actions → Notte NBA → Run workflow** per la prima esecuzione manuale.
 
-Da lì il job gira da solo ogni mattina dalle 8:00 ora italiana (anche con l'ora legale). GitHub può ritardare
-le esecuzioni programmate anche di ore: per questo ce ne sono diverse tra le 8 e le 15, e la prima che
-parte calcola la notte (le altre vedono che è già fatta ed escono subito).
+Da lì il job gira da solo. GitHub fa partire le esecuzioni programmate con molte ore di ritardo
+(anche 15), quindi ce n'è una **ogni ora**: ognuna guarda su ESPN se le partite della notte americana
+sono tutte finite e se la notte è già stata calcolata. La prima che le trova finite calcola e pubblica,
+le altre escono in pochi secondi. Di solito i dati sono pronti tra le 7 e le 8 ora italiana.
+Il repository è pubblico, quindi le esecuzioni non costano nulla.
 
 ## Collegare la lega ESPN privata
 
@@ -221,7 +223,7 @@ $"https://fede-russo.github.io/FantaNBA-Widget/widget/" + gv(squadra) + "-top.pn
 - **Modificarlo**: siccome il tocco cambia sezione, l'editor si apre con la **pressione lunga**
   sul widget → **Modifica widget** (o Impostazioni widget / matita, dipende dal launcher).
 - **Cambiare squadra**: editor → **Globals** → `squadra` → scegli la sigla → dischetto.
-- **Aggiornamento**: i dati sono nuovi ogni mattina alle 8; KWGT riscarica le immagini a
+- **Aggiornamento**: i dati sono pronti di solito entro le 8; KWGT riscarica le immagini a
   mezzanotte e alle 9 (il pezzo `?d=…` della formula). Dopo un'esecuzione manuale del workflow,
   per vederla subito aggiungi `+ "x"` prima del `$` finale delle formule Bitmap.
 

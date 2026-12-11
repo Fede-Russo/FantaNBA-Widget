@@ -2,18 +2,11 @@ name: Notte NBA
 
 on:
   schedule:
-    # Obiettivo: dati pronti verso le 8:00 ora italiana.
-    # Le esecuzioni programmate di GitHub possono partire con ore di ritardo (soprattutto
-    # quelle allo scoccare dell'ora), quindi ce ne sono diverse a minuti "dispari": la prima
-    # che parte dopo le 8 italiane calcola la notte, le altre vedono che è già fatta ed escono
-    # in pochi secondi. Orari UTC: 06:13 = 8:13 con l'ora legale, 07:13 = 8:13 con l'ora solare.
-    - cron: "13 6 * * *"
-    - cron: "43 6 * * *"
-    - cron: "13 7 * * *"
-    - cron: "43 7 * * *"
-    - cron: "23 8 * * *"
-    - cron: "23 10 * * *"
-    - cron: "23 13 * * *"
+    # GitHub fa partire le esecuzioni programmate con molte ore di ritardo (anche 15),
+    # quindi ce n'è una ogni ora: la prima che parte quando le partite della notte sono
+    # tutte finite la calcola, le altre vedono che è già fatta ed escono in pochi secondi.
+    # Il repository è pubblico, quindi i minuti di Actions non costano nulla.
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       date:
@@ -46,15 +39,22 @@ jobs:
           EVENT: ${{ github.event_name }}
         run: |
           if [ "$EVENT" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
-          now=$(TZ=Europe/Rome date +%H%M)
           night=$(TZ=America/New_York date -d yesterday +%F)
-          if [ "$now" -lt 0800 ]; then
-            echo "In Italia sono le ${now:0:2}:${now:2}: prima delle 8 non calcolo."
-            echo "run=false" >> "$GITHUB_OUTPUT"; exit 0
-          fi
+          # Stato delle partite della notte su ESPN: finite, chiuse (finite o rinviate), totali.
+          state=$(curl -sf --retry 3 "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=${night//-/}" \
+            | python3 -c "import json,sys; e=[x['status']['type'] for x in json.load(sys.stdin).get('events',[])]; print(sum(t['completed'] for t in e), sum(t['state'] == 'post' for t in e), len(e))" \
+            || echo "? ? ?")
+          read -r finals closed total <<< "$state"
+          echo "Notte $night: partite finite $finals, chiuse $closed, totali $total."
           f="docs/nights/${night}.json"
-          if [ -f "$f" ] && python3 -c "import json,sys; d=json.load(open('$f')); sys.exit(0 if d['games_final'] == d['games_total'] else 1)"; then
-            echo "La notte $night è già calcolata (tutte le partite finite): niente da fare."
+          if [ "$total" = "0" ]; then
+            echo "Nessuna partita: niente da fare."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          elif [ "$closed" != "$total" ]; then
+            echo "Partite ancora in corso (o ESPN non risponde): aspetto la prossima esecuzione."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          elif [ -f "$f" ] && python3 -c "import json,sys; sys.exit(0 if json.load(open('$f'))['games_final'] >= $finals else 1)"; then
+            echo "La notte $night è già calcolata con tutte le partite finite: niente da fare."
             echo "run=false" >> "$GITHUB_OUTPUT"
           else
             echo "Calcolo la notte $night."
