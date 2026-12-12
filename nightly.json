@@ -1,0 +1,8671 @@
+{
+ "night": "2026-12-11",
+ "generated_at": "2026-12-12T06:36:05+00:00",
+ "games_final": 1,
+ "games_total": 1,
+ "categories": [
+  "PTS",
+  "REB",
+  "AST",
+  "STL",
+  "BLK",
+  "3PM",
+  "FG%",
+  "FT%"
+ ],
+ "baseline": {
+  "source": "season",
+  "players": 440
+ },
+ "league_connected": true,
+ "my_team_name": "Ce l'ho Duren",
+ "default_team_id": 4,
+ "league_teams": [
+  {
+   "id": 3,
+   "key": "URBA",
+   "name": "1man 1legend",
+   "abbrev": "URBA",
+   "roster_size": 14,
+   "players": [
+    {
+     "player_id": "5104157",
+     "name": "Victor Wembanyama",
+     "short": "V. Wembanyama",
+     "team": "SA",
+     "opp": "BOS",
+     "min": 39,
+     "pts": 30,
+     "reb": 14,
+     "ast": 1,
+     "stl": 1,
+     "blk": 0,
+     "tpm": 2,
+     "tpa": 9,
+     "fgm": 12,
+     "fga": 22,
+     "ftm": 4,
+     "fta": 6,
+     "to": 1,
+     "value": 0.29,
+     "z": {
+      "pts": 1.59,
+      "reb": 2.41,
+      "ast": -1.01,
+      "stl": -0.08,
+      "blk": -0.67,
+      "tpm": 0.12,
+      "fg": 0.94,
+      "ft": -0.98
+     },
+     "c": {
+      "pts": "#5BD995",
+      "reb": "#33DF7D",
+      "ast": "#E18483",
+      "stl": "#C8C0C8",
+      "blk": "#D9989A",
+      "tpm": "#B6CBCA",
+      "fg": "#80D3AA",
+      "ft": "#E08685"
+     },
+     "s": {
+      "pts": "30",
+      "reb": "14",
+      "ast": "1",
+      "stl": "1",
+      "blk": "0",
+      "tpm": "2",
+      "fg": "12/22",
+      "ft": "4/6"
+     },
+     "line": "30/14/1 1stl 2×3 · 12-22 FG, 4-6 FT",
+     "compact": "30/14/1 1s 2t 12-22",
+     "mine": false,
+     "fa": false,
+     "fteam": 3,
+     "qualified": true,
+     "rank": 1
+    },
+    {
+     "player_id": "4065648",
+     "name": "Jayson Tatum",
+     "short": "J. Tatum",
+     "team": "BOS",
+     "opp": "SA",
+     "min": 41,
+     "pts": 14,
+     "reb": 18,
+     "ast": 7,
+     "stl": 0,
+     "blk": 0,
+     "tpm": 0,
+     "tpa": 7,
+     "fgm": 5,
+     "fga": 21,
+     "ftm": 4,
+     "fta": 5,
+     "to": 1,
+     "value": -0.14,
+     "z": {
+      "pts": -0.27,
+      "reb": 3.54,
+      "ast": 1.09,
+      "stl": -0.97,
+      "blk": -0.67,
+      "tpm": -1.09,
+      "fg": -2.78,
+      "ft": -0.02
+     },
+     "c": {
+      "pts": "#CEB1B7",
+      "reb": "#2EE07A",
+      "ast": "#77D5A5",
+      "stl": "#E08786",
+      "blk": "#D9989A",
+      "tpm": "#E2807F",
+      "fg": "#FF3B30",
+      "ft": "#C5C7CF"
+     },
+     "s": {
+      "pts": "14",
+      "reb": "18",
+      "ast": "7",
+      "stl": "0",
+      "blk": "0",
+      "tpm": "0",
+      "fg": "5/21",
+      "ft": "4/5"
+     },
+     "line": "14/18/7 · 5-21 FG, 4-5 FT",
+     "compact": "14/18/7 5-21",
+     "mine": false,
+     "fa": false,
+     "fteam": 3,
+     "qualified": true,
+     "rank": 5
+    }
+   ],
+   "totals": {
+    "pts": 44,
+    "reb": 32,
+    "ast": 8,
+    "stl": 1,
+    "blk": 0,
+    "tpm": 2,
+    "fgm": 17,
+    "fga": 43,
+    "ftm": 8,
+    "fta": 11,
+    "to": 2,
+    "fg_pct": 0.395,
+    "ft_pct": 0.727,
+    "value": 0.15,
+    "z": {
+     "pts": 1.32,
+     "reb": 5.95,
+     "ast": 0.08,
+     "stl": -1.05,
+     "blk": -1.34,
+     "tpm": -0.97,
+     "fg": -1.84,
+     "ft": -1.0
+    },
+    "c": {
+     "pts": "#2EE07A",
+     "reb": "#2EE07A",
+     "ast": "#86D3AD",
+     "stl": "#2EE07A",
+     "blk": "#2EE07A",
+     "tpm": "#FF3B30",
+     "fg": "#86D3AD",
+     "ft": "#DC8E8F"
+    },
+    "rank": {
+     "pts": 1,
+     "reb": 1,
+     "ast": 2,
+     "stl": 1,
+     "blk": 1,
+     "tpm": 4,
+     "fg": 2,
+     "ft": 3
+    },
+    "rank_of": 4
+   }
+  },
+  {
+   "id": 4,
+   "key": "AZZ",
+   "name": "Ce l'ho Duren",
+   "abbrev": "AZZ",
+   "roster_size": 14,
+   "players": [],
+   "totals": null
+  },
+  {
+   "id": 10,
+   "key": "EET",
+   "name": "Edoardo's Excellent Team",
+   "abbrev": "EET",
+   "roster_size": 14,
+   "players": [
+    {
+     "player_id": "3078576",
+     "name": "Derrick White",
+     "short": "D. White",
+     "team": "BOS",
+     "opp": "SA",
+     "min": 36,
+     "pts": 19,
+     "reb": 4,
+     "ast": 2,
+     "stl": 1,
+     "blk": 0,
+     "tpm": 4,
+     "tpa": 8,
+     "fgm": 5,
+     "fga": 13,
+     "ftm": 5,
+     "fta": 5,
+     "to": 0,
+     "value": 0.05,
+     "z": {
+      "pts": 0.31,
+      "reb": -0.43,
+      "ast": -0.66,
+      "stl": -0.08,
+      "blk": -0.67,
+      "tpm": 1.34,
+      "fg": -0.64,
+      "ft": 1.19
+     },
+     "c": {
+      "pts": "#A8CDC1",
+      "reb": "#D2A6AB",
+      "ast": "#D8989A",
+      "stl": "#C8C0C8",
+      "blk": "#D9989A",
+      "tpm": "#69D79D",
+      "fg": "#D8999C",
+      "ft": "#71D6A1"
+     },
+     "s": {
+      "pts": "19",
+      "reb": "4",
+      "ast": "2",
+      "stl": "1",
+      "blk": "0",
+      "tpm": "4",
+      "fg": "5/13",
+      "ft": "5/5"
+     },
+     "line": "19/4/2 1stl 4×3 · 5-13 FG, 5-5 FT",
+     "compact": "19/4/2 1s 4t 5-13",
+     "mine": false,
+     "fa": false,
+     "fteam": 10,
+     "qualified": true,
+     "rank": 4
+    },
+    {
+     "player_id": "5037871",
+     "name": "Dylan Harper",
+     "short": "D. Harper",
+     "team": "SA",
+     "opp": "BOS",
+     "min": 32,
+     "pts": 11,
+     "reb": 4,
+     "ast": 7,
+     "stl": 0,
+     "blk": 0,
+     "tpm": 0,
+     "tpa": 3,
+     "fgm": 5,
+     "fga": 14,
+     "ftm": 1,
+     "fta": 1,
+     "to": 3,
+     "value": -0.42,
+     "z": {
+      "pts": -0.62,
+      "reb": -0.43,
+      "ast": 1.09,
+      "stl": -0.97,
+      "blk": -0.67,
+      "tpm": -1.09,
+      "fg": -0.91,
+      "ft": 0.24
+     },
+     "c": {
+      "pts": "#D79B9D",
+      "reb": "#D2A6AB",
+      "ast": "#77D5A5",
+      "stl": "#E08786",
+      "blk": "#D9989A",
+      "tpm": "#E2807F",
+      "fg": "#DE8A8A",
+      "ft": "#ADCDC5"
+     },
+     "s": {
+      "pts": "11",
+      "reb": "4",
+      "ast": "7",
+      "stl": "0",
+      "blk": "0",
+      "tpm": "0",
+      "fg": "5/14",
+      "ft": "1/1"
+     },
+     "line": "11/4/7 · 5-14 FG, 1-1 FT",
+     "compact": "11/4/7 5-14",
+     "mine": false,
+     "fa": false,
+     "fteam": 10,
+     "qualified": true,
+     "rank": 9
+    },
+    {
+     "player_id": "4066259",
+     "name": "De'Aaron Fox",
+     "short": "D. Fox",
+     "team": "SA",
+     "opp": "BOS",
+     "min": 20,
+     "pts": 3,
+     "reb": 5,
+     "ast": 5,
+     "stl": 0,
+     "blk": 0,
+     "tpm": 1,
+     "tpa": 2,
+     "fgm": 1,
+     "fga": 8,
+     "ftm": 0,
+     "fta": 0,
+     "to": 2,
+     "value": -0.62,
+     "z": {
+      "pts": -1.55,
+      "reb": -0.14,
+      "ast": 0.39,
+      "stl": -0.97,
+      "blk": -0.67,
+      "tpm": -0.48,
+      "fg": -1.58,
+      "ft": 0.0
+     },
+     "c": {
+      "pts": "#EC6864",
+      "reb": "#CABAC1",
+      "ast": "#A2CEBE",
+      "stl": "#E08786",
+      "blk": "#D9989A",
+      "tpm": "#D4A3A7",
+      "fg": "#ED6762",
+      "ft": "#C4C9D2"
+     },
+     "s": {
+      "pts": "3",
+      "reb": "5",
+      "ast": "5",
+      "stl": "0",
+      "blk": "0",
+      "tpm": "1",
+      "fg": "1/8",
+      "ft": "0/0"
+     },
+     "line": "3/5/5 1×3 · 1-8 FG, 0-0 FT",
+     "compact": "3/5/5 1t 1-8",
+     "mine": false,
+     "fa": false,
+     "fteam": 10,
+     "qualified": true,
+     "rank": 12
+    }
+   ],
+   "totals": {
+    "pts": 33,
+    "reb": 13,
+    "ast": 14,
+    "stl": 1,
+    "blk": 0,
+    "tpm": 5,
+    "fgm": 11,
+    "fga": 35,
+    "ftm": 6,
+    "fta": 6,
+    "to": 5,
+    "fg_pct": 0.314,
+    "ft_pct": 1.0,
+    "value": -0.99,
+    "z": {
+     "pts": -1.86,
+     "reb": -1.0,
+     "ast": 0.82,
+     "stl": -2.02,
+     "blk": -2.01,
+     "tpm": -0.23,
+     "fg": -3.13,
+     "ft": 1.43
+    },
+    "c": {
+     "pts": "#86D3AD",
+     "reb": "#86D3AD",
+     "ast": "#2EE07A",
+     "stl": "#2EE07A",
+     "blk": "#2EE07A",
+     "tpm": "#2EE07A",
+     "fg": "#FF3B30",
+     "ft": "#2EE07A"
+    },
+    "rank": {
+     "pts": 2,
+     "reb": 2,
+     "ast": 1,
+     "stl": 1,
+     "blk": 1,
+     "tpm": 1,
+     "fg": 4,
+     "ft": 1
+    },
+    "rank_of": 4
+   }
+  },
+  {
+   "id": 8,
+   "key": "FCRB",
+   "name": "FC Rutti di Bosco",
+   "abbrev": "FCRB",
+   "roster_size": 14,
+   "players": [],
+   "totals": null
+  },
+  {
+   "id": 9,
+   "key": "JAPO",
+   "name": "JaPonsacco gan Squad",
+   "abbrev": "JaPo",
+   "roster_size": 14,
+   "players": [],
+   "totals": null
+  },
+  {
+   "id": 7,
+   "key": "LLT",
+   "name": "Luka's Loud Team",
+   "abbrev": "LLT",
+   "roster_size": 13,
+   "players": [
+    {
+     "player_id": "4251",
+     "name": "Paul George",
+     "short": "P. George",
+     "team": "BOS",
+     "opp": "SA",
+     "min": 37,
+     "pts": 22,
+     "reb": 6,
+     "ast": 5,
+     "stl": 1,
+     "blk": 0,
+     "tpm": 4,
+     "tpa": 9,
+     "fgm": 8,
+     "fga": 17,
+     "ftm": 2,
+     "fta": 2,
+     "to": 1,
+     "value": 0.28,
+     "z": {
+      "pts": 0.66,
+      "reb": 0.14,
+      "ast": 0.39,
+      "stl": -0.08,
+      "blk": -0.67,
+      "tpm": 1.34,
+      "fg": -0.0,
+      "ft": 0.48
+     },
+     "c": {
+      "pts": "#90D1B4",
+      "reb": "#B5CBC9",
+      "ast": "#A2CEBE",
+      "stl": "#C8C0C8",
+      "blk": "#D9989A",
+      "tpm": "#69D79D",
+      "fg": "#C4C9D2",
+      "ft": "#9CCFBB"
+     },
+     "s": {
+      "pts": "22",
+      "reb": "6",
+      "ast": "5",
+      "stl": "1",
+      "blk": "0",
+      "tpm": "4",
+      "fg": "8/17",
+      "ft": "2/2"
+     },
+     "line": "22/6/5 1stl 4×3 · 8-17 FG, 2-2 FT",
+     "compact": "22/6/5 1s 4t 8-17",
+     "mine": false,
+     "fa": false,
+     "fteam": 7,
+     "qualified": true,
+     "rank": 2
+    }
+   ],
+   "totals": {
+    "pts": 22,
+    "reb": 6,
+    "ast": 5,
+    "stl": 1,
+    "blk": 0,
+    "tpm": 4,
+    "fgm": 8,
+    "fga": 17,
+    "ftm": 2,
+    "fta": 2,
+    "to": 1,
+    "fg_pct": 0.471,
+    "ft_pct": 1.0,
+    "value": 0.28,
+    "z": {
+     "pts": 0.66,
+     "reb": 0.14,
+     "ast": 0.39,
+     "stl": -0.08,
+     "blk": -0.67,
+     "tpm": 1.34,
+     "fg": 0.0,
+     "ft": 0.48
+    },
+    "c": {
+     "pts": "#DC8E8F",
+     "reb": "#DC8E8F",
+     "ast": "#DC8E8F",
+     "stl": "#2EE07A",
+     "blk": "#2EE07A",
+     "tpm": "#86D3AD",
+     "fg": "#2EE07A",
+     "ft": "#2EE07A"
+    },
+    "rank": {
+     "pts": 3,
+     "reb": 3,
+     "ast": 3,
+     "stl": 1,
+     "blk": 1,
+     "tpm": 2,
+     "fg": 1,
+     "ft": 1
+    },
+    "rank_of": 4
+   }
+  },
+  {
+   "id": 1,
+   "key": "CANI",
+   "name": "Team Cani",
+   "abbrev": "CANI",
+   "roster_size": 14,
+   "players": [],
+   "totals": null
+  },
+  {
+   "id": 6,
+   "key": "TC",
+   "name": "TeamCulo",
+   "abbrev": "TC",
+   "roster_size": 14,
+   "players": [
+    {
+     "player_id": "4845367",
+     "name": "Stephon Castle",
+     "short": "S. Castle",
+     "team": "SA",
+     "opp": "BOS",
+     "min": 36,
+     "pts": 15,
+     "reb": 5,
+     "ast": 5,
+     "stl": 0,
+     "blk": 0,
+     "tpm": 3,
+     "tpa": 10,
+     "fgm": 5,
+     "fga": 15,
+     "ftm": 2,
+     "fta": 4,
+     "to": 1,
+     "value": -0.43,
+     "z": {
+      "pts": -0.15,
+      "reb": -0.14,
+      "ast": 0.39,
+      "stl": -0.97,
+      "blk": -0.67,
+      "tpm": 0.73,
+      "fg": -1.17,
+      "ft": -1.46
+     },
+     "c": {
+      "pts": "#CABAC1",
+      "reb": "#CABAC1",
+      "ast": "#A2CEBE",
+      "stl": "#E08786",
+      "blk": "#D9989A",
+      "tpm": "#8CD2B1",
+      "fg": "#E47B7A",
+      "ft": "#EA6D69"
+     },
+     "s": {
+      "pts": "15",
+      "reb": "5",
+      "ast": "5",
+      "stl": "0",
+      "blk": "0",
+      "tpm": "3",
+      "fg": "5/15",
+      "ft": "2/4"
+     },
+     "line": "15/5/5 3×3 · 5-15 FG, 2-4 FT",
+     "compact": "15/5/5 3t 5-15",
+     "mine": false,
+     "fa": false,
+     "fteam": 6,
+     "qualified": true,
+     "rank": 10
+    }
+   ],
+   "totals": {
+    "pts": 15,
+    "reb": 5,
+    "ast": 5,
+    "stl": 0,
+    "blk": 0,
+    "tpm": 3,
+    "fgm": 5,
+    "fga": 15,
+    "ftm": 2,
+    "fta": 4,
+    "to": 1,
+    "fg_pct": 0.333,
+    "ft_pct": 0.5,
+    "value": -0.43,
+    "z": {
+     "pts": -0.15,
+     "reb": -0.14,
+     "ast": 0.39,
+     "stl": -0.97,
+     "blk": -0.67,
+     "tpm": 0.73,
+     "fg": -1.17,
+     "ft": -1.46
+    },
+    "c": {
+     "pts": "#FF3B30",
+     "reb": "#FF3B30",
+     "ast": "#DC8E8F",
+     "stl": "#FF3B30",
+     "blk": "#2EE07A",
+     "tpm": "#DC8E8F",
+     "fg": "#DC8E8F",
+     "ft": "#FF3B30"
+    },
+    "rank": {
+     "pts": 4,
+     "reb": 4,
+     "ast": 3,
+     "stl": 4,
+     "blk": 1,
+     "tpm": 3,
+     "fg": 3,
+     "ft": 4
+    },
+    "rank_of": 4
+   }
+  }
+ ],
+ "min_minutes": 20,
+ "games": [
+  {
+   "id": "401909456",
+   "away": "SA",
+   "home": "BOS",
+   "away_score": 84,
+   "home_score": 94,
+   "final": true,
+   "status": "Final"
+  }
+ ],
+ "top": [
+  {
+   "player_id": "5104157",
+   "name": "Victor Wembanyama",
+   "short": "V. Wembanyama",
+   "team": "SA",
+   "opp": "BOS",
+   "min": 39,
+   "pts": 30,
+   "reb": 14,
+   "ast": 1,
+   "stl": 1,
+   "blk": 0,
+   "tpm": 2,
+   "tpa": 9,
+   "fgm": 12,
+   "fga": 22,
+   "ftm": 4,
+   "fta": 6,
+   "to": 1,
+   "value": 0.29,
+   "z": {
+    "pts": 1.59,
+    "reb": 2.41,
+    "ast": -1.01,
+    "stl": -0.08,
+    "blk": -0.67,
+    "tpm": 0.12,
+    "fg": 0.94,
+    "ft": -0.98
+   },
+   "c": {
+    "pts": "#5BD995",
+    "reb": "#33DF7D",
+    "ast": "#E18483",
+    "stl": "#C8C0C8",
+    "blk": "#D9989A",
+    "tpm": "#B6CBCA",
+    "fg": "#80D3AA",
+    "ft": "#E08685"
+   },
+   "s": {
+    "pts": "30",
+    "reb": "14",
+    "ast": "1",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "12/22",
+    "ft": "4/6"
+   },
+   "line": "30/14/1 1stl 2×3 · 12-22 FG, 4-6 FT",
+   "compact": "30/14/1 1s 2t 12-22",
+   "mine": false,
+   "fa": false,
+   "fteam": 3,
+   "qualified": true,
+   "rank": 1
+  },
+  {
+   "player_id": "4251",
+   "name": "Paul George",
+   "short": "P. George",
+   "team": "BOS",
+   "opp": "SA",
+   "min": 37,
+   "pts": 22,
+   "reb": 6,
+   "ast": 5,
+   "stl": 1,
+   "blk": 0,
+   "tpm": 4,
+   "tpa": 9,
+   "fgm": 8,
+   "fga": 17,
+   "ftm": 2,
+   "fta": 2,
+   "to": 1,
+   "value": 0.28,
+   "z": {
+    "pts": 0.66,
+    "reb": 0.14,
+    "ast": 0.39,
+    "stl": -0.08,
+    "blk": -0.67,
+    "tpm": 1.34,
+    "fg": -0.0,
+    "ft": 0.48
+   },
+   "c": {
+    "pts": "#90D1B4",
+    "reb": "#B5CBC9",
+    "ast": "#A2CEBE",
+    "stl": "#C8C0C8",
+    "blk": "#D9989A",
+    "tpm": "#69D79D",
+    "fg": "#C4C9D2",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "22",
+    "reb": "6",
+    "ast": "5",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "4",
+    "fg": "8/17",
+    "ft": "2/2"
+   },
+   "line": "22/6/5 1stl 4×3 · 8-17 FG, 2-2 FT",
+   "compact": "22/6/5 1s 4t 8-17",
+   "mine": false,
+   "fa": false,
+   "fteam": 7,
+   "qualified": true,
+   "rank": 2
+  },
+  {
+   "player_id": "4593841",
+   "name": "Baylor Scheierman",
+   "short": "B. Scheierman",
+   "team": "BOS",
+   "opp": "SA",
+   "min": 28,
+   "pts": 14,
+   "reb": 10,
+   "ast": 2,
+   "stl": 1,
+   "blk": 1,
+   "tpm": 4,
+   "tpa": 7,
+   "fgm": 5,
+   "fga": 11,
+   "ftm": 0,
+   "fta": 0,
+   "to": 0,
+   "value": 0.24,
+   "z": {
+    "pts": -0.27,
+    "reb": 1.27,
+    "ast": -0.66,
+    "stl": -0.08,
+    "blk": 0.38,
+    "tpm": 1.34,
+    "fg": -0.1,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#CEB1B7",
+    "reb": "#6DD69F",
+    "ast": "#D8989A",
+    "stl": "#C8C0C8",
+    "blk": "#A3CEBE",
+    "tpm": "#69D79D",
+    "fg": "#C9BEC6",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "14",
+    "reb": "10",
+    "ast": "2",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "4",
+    "fg": "5/11",
+    "ft": "0/0"
+   },
+   "line": "14/10/2 1stl 1blk 4×3 · 5-11 FG, 0-0 FT",
+   "compact": "14/10/2 1s 1b 4t 5-11",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": true,
+   "rank": 3
+  },
+  {
+   "player_id": "3078576",
+   "name": "Derrick White",
+   "short": "D. White",
+   "team": "BOS",
+   "opp": "SA",
+   "min": 36,
+   "pts": 19,
+   "reb": 4,
+   "ast": 2,
+   "stl": 1,
+   "blk": 0,
+   "tpm": 4,
+   "tpa": 8,
+   "fgm": 5,
+   "fga": 13,
+   "ftm": 5,
+   "fta": 5,
+   "to": 0,
+   "value": 0.05,
+   "z": {
+    "pts": 0.31,
+    "reb": -0.43,
+    "ast": -0.66,
+    "stl": -0.08,
+    "blk": -0.67,
+    "tpm": 1.34,
+    "fg": -0.64,
+    "ft": 1.19
+   },
+   "c": {
+    "pts": "#A8CDC1",
+    "reb": "#D2A6AB",
+    "ast": "#D8989A",
+    "stl": "#C8C0C8",
+    "blk": "#D9989A",
+    "tpm": "#69D79D",
+    "fg": "#D8999C",
+    "ft": "#71D6A1"
+   },
+   "s": {
+    "pts": "19",
+    "reb": "4",
+    "ast": "2",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "4",
+    "fg": "5/13",
+    "ft": "5/5"
+   },
+   "line": "19/4/2 1stl 4×3 · 5-13 FG, 5-5 FT",
+   "compact": "19/4/2 1s 4t 5-13",
+   "mine": false,
+   "fa": false,
+   "fteam": 10,
+   "qualified": true,
+   "rank": 4
+  },
+  {
+   "player_id": "4065648",
+   "name": "Jayson Tatum",
+   "short": "J. Tatum",
+   "team": "BOS",
+   "opp": "SA",
+   "min": 41,
+   "pts": 14,
+   "reb": 18,
+   "ast": 7,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 0,
+   "tpa": 7,
+   "fgm": 5,
+   "fga": 21,
+   "ftm": 4,
+   "fta": 5,
+   "to": 1,
+   "value": -0.14,
+   "z": {
+    "pts": -0.27,
+    "reb": 3.54,
+    "ast": 1.09,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": -1.09,
+    "fg": -2.78,
+    "ft": -0.02
+   },
+   "c": {
+    "pts": "#CEB1B7",
+    "reb": "#2EE07A",
+    "ast": "#77D5A5",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#E2807F",
+    "fg": "#FF3B30",
+    "ft": "#C5C7CF"
+   },
+   "s": {
+    "pts": "14",
+    "reb": "18",
+    "ast": "7",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "5/21",
+    "ft": "4/5"
+   },
+   "line": "14/18/7 · 5-21 FG, 4-5 FT",
+   "compact": "14/18/7 5-21",
+   "mine": false,
+   "fa": false,
+   "fteam": 3,
+   "qualified": true,
+   "rank": 5
+  },
+  {
+   "player_id": "4395630",
+   "name": "Devin Vassell",
+   "short": "D. Vassell",
+   "team": "SA",
+   "opp": "BOS",
+   "min": 32,
+   "pts": 13,
+   "reb": 6,
+   "ast": 3,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 3,
+   "tpa": 6,
+   "fgm": 4,
+   "fga": 9,
+   "ftm": 2,
+   "fta": 3,
+   "to": 1,
+   "value": -0.26,
+   "z": {
+    "pts": -0.39,
+    "reb": 0.14,
+    "ast": -0.31,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": 0.73,
+    "fg": -0.13,
+    "ft": -0.49
+   },
+   "c": {
+    "pts": "#D1A9AE",
+    "reb": "#B5CBC9",
+    "ast": "#CFAEB4",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#8CD2B1",
+    "fg": "#CABBC2",
+    "ft": "#D4A2A6"
+   },
+   "s": {
+    "pts": "13",
+    "reb": "6",
+    "ast": "3",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "3",
+    "fg": "4/9",
+    "ft": "2/3"
+   },
+   "line": "13/6/3 3×3 · 4-9 FG, 2-3 FT",
+   "compact": "13/6/3 3t 4-9",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": true,
+   "rank": 6
+  },
+  {
+   "player_id": "5061568",
+   "name": "Carter Bryant",
+   "short": "C. Bryant",
+   "team": "SA",
+   "opp": "BOS",
+   "min": 22,
+   "pts": 7,
+   "reb": 3,
+   "ast": 0,
+   "stl": 0,
+   "blk": 2,
+   "tpm": 1,
+   "tpa": 2,
+   "fgm": 3,
+   "fga": 4,
+   "ftm": 0,
+   "fta": 0,
+   "to": 0,
+   "value": -0.32,
+   "z": {
+    "pts": -1.08,
+    "reb": -0.71,
+    "ast": -1.36,
+    "stl": -0.97,
+    "blk": 1.43,
+    "tpm": -0.48,
+    "fg": 0.64,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#E2807F",
+    "reb": "#DA9597",
+    "ast": "#E8726E",
+    "stl": "#E08786",
+    "blk": "#64D89A",
+    "tpm": "#D4A3A7",
+    "fg": "#92D1B5",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "7",
+    "reb": "3",
+    "ast": "0",
+    "stl": "0",
+    "blk": "2",
+    "tpm": "1",
+    "fg": "3/4",
+    "ft": "0/0"
+   },
+   "line": "7/3/0 2blk 1×3 · 3-4 FG, 0-0 FT",
+   "compact": "7/3/0 2b 1t 3-4",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": true,
+   "rank": 7
+  },
+  {
+   "player_id": "4592479",
+   "name": "Julian Champagnie",
+   "short": "J. Champagnie",
+   "team": "SA",
+   "opp": "BOS",
+   "min": 30,
+   "pts": 5,
+   "reb": 5,
+   "ast": 3,
+   "stl": 0,
+   "blk": 1,
+   "tpm": 1,
+   "tpa": 4,
+   "fgm": 2,
+   "fga": 5,
+   "ftm": 0,
+   "fta": 0,
+   "to": 1,
+   "value": -0.38,
+   "z": {
+    "pts": -1.32,
+    "reb": -0.14,
+    "ast": -0.31,
+    "stl": -0.97,
+    "blk": 0.38,
+    "tpm": -0.48,
+    "fg": -0.2,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#E77471",
+    "reb": "#CABAC1",
+    "ast": "#CFAEB4",
+    "stl": "#E08786",
+    "blk": "#A3CEBE",
+    "tpm": "#D4A3A7",
+    "fg": "#CCB6BC",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "5",
+    "reb": "5",
+    "ast": "3",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "1",
+    "fg": "2/5",
+    "ft": "0/0"
+   },
+   "line": "5/5/3 1blk 1×3 · 2-5 FG, 0-0 FT",
+   "compact": "5/5/3 1b 1t 2-5",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": true,
+   "rank": 8
+  },
+  {
+   "player_id": "5037871",
+   "name": "Dylan Harper",
+   "short": "D. Harper",
+   "team": "SA",
+   "opp": "BOS",
+   "min": 32,
+   "pts": 11,
+   "reb": 4,
+   "ast": 7,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 0,
+   "tpa": 3,
+   "fgm": 5,
+   "fga": 14,
+   "ftm": 1,
+   "fta": 1,
+   "to": 3,
+   "value": -0.42,
+   "z": {
+    "pts": -0.62,
+    "reb": -0.43,
+    "ast": 1.09,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": -1.09,
+    "fg": -0.91,
+    "ft": 0.24
+   },
+   "c": {
+    "pts": "#D79B9D",
+    "reb": "#D2A6AB",
+    "ast": "#77D5A5",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#E2807F",
+    "fg": "#DE8A8A",
+    "ft": "#ADCDC5"
+   },
+   "s": {
+    "pts": "11",
+    "reb": "4",
+    "ast": "7",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "5/14",
+    "ft": "1/1"
+   },
+   "line": "11/4/7 · 5-14 FG, 1-1 FT",
+   "compact": "11/4/7 5-14",
+   "mine": false,
+   "fa": false,
+   "fteam": 10,
+   "qualified": true,
+   "rank": 9
+  },
+  {
+   "player_id": "4845367",
+   "name": "Stephon Castle",
+   "short": "S. Castle",
+   "team": "SA",
+   "opp": "BOS",
+   "min": 36,
+   "pts": 15,
+   "reb": 5,
+   "ast": 5,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 3,
+   "tpa": 10,
+   "fgm": 5,
+   "fga": 15,
+   "ftm": 2,
+   "fta": 4,
+   "to": 1,
+   "value": -0.43,
+   "z": {
+    "pts": -0.15,
+    "reb": -0.14,
+    "ast": 0.39,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": 0.73,
+    "fg": -1.17,
+    "ft": -1.46
+   },
+   "c": {
+    "pts": "#CABAC1",
+    "reb": "#CABAC1",
+    "ast": "#A2CEBE",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#8CD2B1",
+    "fg": "#E47B7A",
+    "ft": "#EA6D69"
+   },
+   "s": {
+    "pts": "15",
+    "reb": "5",
+    "ast": "5",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "3",
+    "fg": "5/15",
+    "ft": "2/4"
+   },
+   "line": "15/5/5 3×3 · 5-15 FG, 2-4 FT",
+   "compact": "15/5/5 3t 5-15",
+   "mine": false,
+   "fa": false,
+   "fteam": 6,
+   "qualified": true,
+   "rank": 10
+  },
+  {
+   "player_id": "4351852",
+   "name": "Mitchell Robinson",
+   "short": "M. Robinson",
+   "team": "BOS",
+   "opp": "SA",
+   "min": 26,
+   "pts": 6,
+   "reb": 6,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 0,
+   "tpa": 0,
+   "fgm": 3,
+   "fga": 4,
+   "ftm": 0,
+   "fta": 0,
+   "to": 0,
+   "value": -0.56,
+   "z": {
+    "pts": -1.2,
+    "reb": 0.14,
+    "ast": -1.36,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": -1.09,
+    "fg": 0.64,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#B5CBC9",
+    "ast": "#E8726E",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#E2807F",
+    "fg": "#92D1B5",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "6",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "3/4",
+    "ft": "0/0"
+   },
+   "line": "6/6/0 · 3-4 FG, 0-0 FT",
+   "compact": "6/6/0 3-4",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": true,
+   "rank": 11
+  },
+  {
+   "player_id": "4066259",
+   "name": "De'Aaron Fox",
+   "short": "D. Fox",
+   "team": "SA",
+   "opp": "BOS",
+   "min": 20,
+   "pts": 3,
+   "reb": 5,
+   "ast": 5,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 1,
+   "tpa": 2,
+   "fgm": 1,
+   "fga": 8,
+   "ftm": 0,
+   "fta": 0,
+   "to": 2,
+   "value": -0.62,
+   "z": {
+    "pts": -1.55,
+    "reb": -0.14,
+    "ast": 0.39,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": -0.48,
+    "fg": -1.58,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#EC6864",
+    "reb": "#CABAC1",
+    "ast": "#A2CEBE",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#D4A3A7",
+    "fg": "#ED6762",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "3",
+    "reb": "5",
+    "ast": "5",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "1/8",
+    "ft": "0/0"
+   },
+   "line": "3/5/5 1×3 · 1-8 FG, 0-0 FT",
+   "compact": "3/5/5 1t 1-8",
+   "mine": false,
+   "fa": false,
+   "fteam": 10,
+   "qualified": true,
+   "rank": 12
+  },
+  {
+   "player_id": "4066354",
+   "name": "Payton Pritchard",
+   "short": "P. Pritchard",
+   "team": "BOS",
+   "opp": "SA",
+   "min": 27,
+   "pts": 7,
+   "reb": 1,
+   "ast": 2,
+   "stl": 1,
+   "blk": 1,
+   "tpm": 1,
+   "tpa": 7,
+   "fgm": 3,
+   "fga": 13,
+   "ftm": 0,
+   "fta": 0,
+   "to": 1,
+   "value": -0.62,
+   "z": {
+    "pts": -1.08,
+    "reb": -1.28,
+    "ast": -0.66,
+    "stl": -0.08,
+    "blk": 0.38,
+    "tpm": -0.48,
+    "fg": -1.78,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#E2807F",
+    "reb": "#E67673",
+    "ast": "#D8989A",
+    "stl": "#C8C0C8",
+    "blk": "#A3CEBE",
+    "tpm": "#D4A3A7",
+    "fg": "#F15D57",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "7",
+    "reb": "1",
+    "ast": "2",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "1",
+    "fg": "3/13",
+    "ft": "0/0"
+   },
+   "line": "7/1/2 1stl 1blk 1×3 · 3-13 FG, 0-0 FT",
+   "compact": "7/1/2 1s 1b 1t 3-13",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": true,
+   "rank": 13
+  },
+  {
+   "player_id": "4397424",
+   "name": "Neemias Queta",
+   "short": "N. Queta",
+   "team": "BOS",
+   "opp": "SA",
+   "min": 22,
+   "pts": 7,
+   "reb": 5,
+   "ast": 3,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 1,
+   "tpa": 1,
+   "fgm": 3,
+   "fga": 9,
+   "ftm": 0,
+   "fta": 2,
+   "to": 1,
+   "value": -0.79,
+   "z": {
+    "pts": -1.08,
+    "reb": -0.14,
+    "ast": -0.31,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": -0.48,
+    "fg": -0.7,
+    "ft": -1.94
+   },
+   "c": {
+    "pts": "#E2807F",
+    "reb": "#CABAC1",
+    "ast": "#CFAEB4",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#D4A3A7",
+    "fg": "#D99597",
+    "ft": "#F4554E"
+   },
+   "s": {
+    "pts": "7",
+    "reb": "5",
+    "ast": "3",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "3/9",
+    "ft": "0/2"
+   },
+   "line": "7/5/3 1×3 · 3-9 FG, 0-2 FT",
+   "compact": "7/5/3 1t 3-9",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": true,
+   "rank": 14
+  }
+ ],
+ "flops": [
+  {
+   "player_id": "4397424",
+   "name": "Neemias Queta",
+   "short": "N. Queta",
+   "team": "BOS",
+   "opp": "SA",
+   "min": 22,
+   "pts": 7,
+   "reb": 5,
+   "ast": 3,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 1,
+   "tpa": 1,
+   "fgm": 3,
+   "fga": 9,
+   "ftm": 0,
+   "fta": 2,
+   "to": 1,
+   "value": -0.79,
+   "z": {
+    "pts": -1.08,
+    "reb": -0.14,
+    "ast": -0.31,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": -0.48,
+    "fg": -0.7,
+    "ft": -1.94
+   },
+   "c": {
+    "pts": "#E2807F",
+    "reb": "#CABAC1",
+    "ast": "#CFAEB4",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#D4A3A7",
+    "fg": "#D99597",
+    "ft": "#F4554E"
+   },
+   "s": {
+    "pts": "7",
+    "reb": "5",
+    "ast": "3",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "3/9",
+    "ft": "0/2"
+   },
+   "line": "7/5/3 1×3 · 3-9 FG, 0-2 FT",
+   "compact": "7/5/3 1t 3-9",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": true,
+   "rank": 14
+  },
+  {
+   "player_id": "4066259",
+   "name": "De'Aaron Fox",
+   "short": "D. Fox",
+   "team": "SA",
+   "opp": "BOS",
+   "min": 20,
+   "pts": 3,
+   "reb": 5,
+   "ast": 5,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 1,
+   "tpa": 2,
+   "fgm": 1,
+   "fga": 8,
+   "ftm": 0,
+   "fta": 0,
+   "to": 2,
+   "value": -0.62,
+   "z": {
+    "pts": -1.55,
+    "reb": -0.14,
+    "ast": 0.39,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": -0.48,
+    "fg": -1.58,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#EC6864",
+    "reb": "#CABAC1",
+    "ast": "#A2CEBE",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#D4A3A7",
+    "fg": "#ED6762",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "3",
+    "reb": "5",
+    "ast": "5",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "1/8",
+    "ft": "0/0"
+   },
+   "line": "3/5/5 1×3 · 1-8 FG, 0-0 FT",
+   "compact": "3/5/5 1t 1-8",
+   "mine": false,
+   "fa": false,
+   "fteam": 10,
+   "qualified": true,
+   "rank": 12
+  },
+  {
+   "player_id": "4066354",
+   "name": "Payton Pritchard",
+   "short": "P. Pritchard",
+   "team": "BOS",
+   "opp": "SA",
+   "min": 27,
+   "pts": 7,
+   "reb": 1,
+   "ast": 2,
+   "stl": 1,
+   "blk": 1,
+   "tpm": 1,
+   "tpa": 7,
+   "fgm": 3,
+   "fga": 13,
+   "ftm": 0,
+   "fta": 0,
+   "to": 1,
+   "value": -0.62,
+   "z": {
+    "pts": -1.08,
+    "reb": -1.28,
+    "ast": -0.66,
+    "stl": -0.08,
+    "blk": 0.38,
+    "tpm": -0.48,
+    "fg": -1.78,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#E2807F",
+    "reb": "#E67673",
+    "ast": "#D8989A",
+    "stl": "#C8C0C8",
+    "blk": "#A3CEBE",
+    "tpm": "#D4A3A7",
+    "fg": "#F15D57",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "7",
+    "reb": "1",
+    "ast": "2",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "1",
+    "fg": "3/13",
+    "ft": "0/0"
+   },
+   "line": "7/1/2 1stl 1blk 1×3 · 3-13 FG, 0-0 FT",
+   "compact": "7/1/2 1s 1b 1t 3-13",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": true,
+   "rank": 13
+  },
+  {
+   "player_id": "4351852",
+   "name": "Mitchell Robinson",
+   "short": "M. Robinson",
+   "team": "BOS",
+   "opp": "SA",
+   "min": 26,
+   "pts": 6,
+   "reb": 6,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 0,
+   "tpa": 0,
+   "fgm": 3,
+   "fga": 4,
+   "ftm": 0,
+   "fta": 0,
+   "to": 0,
+   "value": -0.56,
+   "z": {
+    "pts": -1.2,
+    "reb": 0.14,
+    "ast": -1.36,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": -1.09,
+    "fg": 0.64,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#B5CBC9",
+    "ast": "#E8726E",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#E2807F",
+    "fg": "#92D1B5",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "6",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "3/4",
+    "ft": "0/0"
+   },
+   "line": "6/6/0 · 3-4 FG, 0-0 FT",
+   "compact": "6/6/0 3-4",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": true,
+   "rank": 11
+  },
+  {
+   "player_id": "4845367",
+   "name": "Stephon Castle",
+   "short": "S. Castle",
+   "team": "SA",
+   "opp": "BOS",
+   "min": 36,
+   "pts": 15,
+   "reb": 5,
+   "ast": 5,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 3,
+   "tpa": 10,
+   "fgm": 5,
+   "fga": 15,
+   "ftm": 2,
+   "fta": 4,
+   "to": 1,
+   "value": -0.43,
+   "z": {
+    "pts": -0.15,
+    "reb": -0.14,
+    "ast": 0.39,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": 0.73,
+    "fg": -1.17,
+    "ft": -1.46
+   },
+   "c": {
+    "pts": "#CABAC1",
+    "reb": "#CABAC1",
+    "ast": "#A2CEBE",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#8CD2B1",
+    "fg": "#E47B7A",
+    "ft": "#EA6D69"
+   },
+   "s": {
+    "pts": "15",
+    "reb": "5",
+    "ast": "5",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "3",
+    "fg": "5/15",
+    "ft": "2/4"
+   },
+   "line": "15/5/5 3×3 · 5-15 FG, 2-4 FT",
+   "compact": "15/5/5 3t 5-15",
+   "mine": false,
+   "fa": false,
+   "fteam": 6,
+   "qualified": true,
+   "rank": 10
+  }
+ ],
+ "my_team": {
+  "players": [],
+  "totals": null
+ },
+ "free_agents": {
+  "5041955": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5061575": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "3913176": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5144091": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4433255": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "5160992": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4900671": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4066354": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4433247": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4437244": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4712849": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2490149": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4433083": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3908845": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4397189": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4395630": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432194": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4591725": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3995": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4711272": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3978": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3134908": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4592479": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4278049": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "6440": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4576087": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4600663": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4397140": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3064290": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4593803": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "3133628": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4278585": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4431736": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4278067": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4397014": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3448": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3155526": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4397183": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4594327": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5107199": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3102531": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4278562": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "DAY_TO_DAY"
+  },
+  "6478": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4278078": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4395702": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "6430": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "5174983": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4066648": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4397424": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5175643": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4592492": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "6589": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "DAY_TO_DAY"
+  },
+  "3133603": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3135045": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2991139": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432165": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4277811": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4277956": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2991350": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4433192": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5082206": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4395626": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4702382": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4397077": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3134907": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "5093267": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4683678": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4601023": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4065732": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3138196": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4351851": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4431679": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5101761": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5107173": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4351852": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3064482": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3936099": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4066262": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5112087": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432847": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5105839": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4395723": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "2990984": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5061589": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4066436": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "DAY_TO_DAY"
+  },
+  "4431785": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4684272": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2530530": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4278129": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4870562": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5254165": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4278594": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2991070": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4592691": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5041951": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "DAY_TO_DAY"
+  },
+  "4432174": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4914336": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4397886": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "DAY_TO_DAY"
+  },
+  "4601025": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "DAY_TO_DAY"
+  },
+  "4683692": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4683634": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "5211175": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432241": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4701232": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "6585": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5149077": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4278355": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4277919": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4593125": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4066372": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432810": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4683688": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "5203685": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4594326": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3136776": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4278580": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432170": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4997526": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4396909": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3914044": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5279133": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "DAY_TO_DAY"
+  },
+  "5104155": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3032979": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4684793": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4066211": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3934673": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "5279130": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4397020": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4873153": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4065804": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3133626": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4683774": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2528210": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4433137": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5149115": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4898371": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4683766": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5023693": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4683747": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2581018": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4684806": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3468": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4896372": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4278402": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4576060": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3138160": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4065778": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4592829": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4997536": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "6580": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4845374": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4698719": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432582": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4277813": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4683689": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2779": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432823": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "5238230": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5106258": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2583632": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4997528": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2990992": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3213": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4066757": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5214640": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5081727": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5061568": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5105550": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4277869": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4431823": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4781746": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4348700": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4593841": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5241364": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2995706": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4712896": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3136196": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3913174": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "DAY_TO_DAY"
+  },
+  "4397040": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3912848": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "3064560": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4280151": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3150844": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "3907387": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4873090": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3904625": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5060701": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432907": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4702177": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5107157": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4683771": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4397475": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432822": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4702384": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5175647": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5164559": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "6578": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2596112": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "DAY_TO_DAY"
+  },
+  "4277848": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5281370": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5105637": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3133602": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4888725": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5105592": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4066421": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5106060": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2528426": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4431687": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2326307": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5113969": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4431893": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4065731": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4997538": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "5279129": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4578893": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4432171": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4576086": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4897943": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "6609": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3195": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3102529": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3037789": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4066218": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5217746": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5101845": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "5108024": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4684275": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4395650": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5106262": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2991235": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4433225": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4602025": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432446": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3135046": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4277951": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4683750": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4702352": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5105854": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2991043": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5258459": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3134903": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5242496": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3102533": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432181": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2990969": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5044385": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3907823": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4897262": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3934723": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4610139": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5142621": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4278077": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3146557": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5041953": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4397102": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5105809": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4431684": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4592427": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4398207": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4895758": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3155535": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432247": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4433174": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5289900": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5061585": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4277843": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "DAY_TO_DAY"
+  },
+  "2993874": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2580365": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4848625": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4595400": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432808": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5144126": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432107": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3899664": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5239561": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4711297": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3134916": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5157066": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5106058": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4278572": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4873201": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "3012": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3442": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5231919": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5211983": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4431752": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4706557": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432452": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5159925": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432819": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4433218": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "DAY_TO_DAY"
+  },
+  "6477": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4997537": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "5239590": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432811": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4433144": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4433076": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "3449": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4066650": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4431714": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4431675": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5099752": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4868423": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4712863": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4870564": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5157587": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5075626": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2990962": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "5159895": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "DAY_TO_DAY"
+  },
+  "5061603": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "DAY_TO_DAY"
+  },
+  "4066731": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4277922": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2578185": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3893023": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4278076": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3133635": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5107897": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4397251": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2580782": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5211176": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4701233": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "DAY_TO_DAY"
+  },
+  "4592714": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4398390": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3948153": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4433629": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4017850": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3137259": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4433569": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5060631": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4397227": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "5105837": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4065670": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4065663": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4702656": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432809": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4593016": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4017844": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4066993": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3893060": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4396818": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "5105462": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4917149": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3074213": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5107968": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5105806": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4065654": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4432173": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5105977": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5106270": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "2566769": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2527926": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2968436": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2528386": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2528355": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3136777": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4703396": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4683024": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4433188": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4277871": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5242502": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3892894": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4591259": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5105337": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3059409": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4687718": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5037873": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4397018": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5105553": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4431772": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5105571": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "2184": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4683934": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4376": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4432185": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5106268": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "3058254": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "3074752": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4565698": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4871141": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "OUT"
+  },
+  "4432827": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4592712": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4433133": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "DAY_TO_DAY"
+  },
+  "2489663": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "5174655": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2578239": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4431727": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4683736": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4683742": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "DAY_TO_DAY"
+  },
+  "4023": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2594818": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4683686": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2531362": {
+   "pos": 3,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2531367": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4397071": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4278507": {
+   "pos": 1,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4397233": {
+   "pos": 4,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "6427": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4397449": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "4278541": {
+   "pos": 2,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  },
+  "2488653": {
+   "pos": 5,
+   "status": "WAIVERS",
+   "injury": "ACTIVE"
+  }
+ },
+ "week": {
+  "start": "2026-12-07",
+  "end": "2026-12-11",
+  "week_end": "2026-12-13",
+  "players": [
+   {
+    "player_id": "3975",
+    "name": "Stephen Curry",
+    "short": "S. Curry",
+    "team": "GS",
+    "mine": false,
+    "fa": false,
+    "fteam": 7,
+    "gp": 2,
+    "min": 58,
+    "pts": 70,
+    "reb": 3,
+    "ast": 9,
+    "stl": 2,
+    "blk": 1,
+    "tpm": 15,
+    "tpa": 24,
+    "fgm": 21,
+    "fga": 36,
+    "ftm": 13,
+    "fta": 14,
+    "to": 7,
+    "value": 1.67,
+    "z": {
+     "pts": 2.17,
+     "reb": -1.14,
+     "ast": 0.21,
+     "stl": -0.08,
+     "blk": -0.15,
+     "tpm": 3.46,
+     "fg": 1.16,
+     "ft": 1.06
+    },
+    "c": {
+     "pts": "#3EDE83",
+     "reb": "#E37D7C",
+     "ast": "#AFCCC6",
+     "stl": "#C8C0C8",
+     "blk": "#CABAC1",
+     "tpm": "#2EE07A",
+     "fg": "#73D5A2",
+     "ft": "#78D5A6"
+    },
+    "s": {
+     "pts": "70",
+     "reb": "3",
+     "ast": "9",
+     "stl": "2",
+     "blk": "1",
+     "tpm": "15",
+     "fg": "21/36",
+     "ft": "13/14"
+    },
+    "compact": "70/3/9 2s 1b 15t 21-36",
+    "rank": 1
+   },
+   {
+    "player_id": "4433134",
+    "name": "Scottie Barnes",
+    "short": "S. Barnes",
+    "team": "TOR",
+    "mine": false,
+    "fa": false,
+    "fteam": 10,
+    "gp": 2,
+    "min": 77,
+    "pts": 81,
+    "reb": 13,
+    "ast": 18,
+    "stl": 3,
+    "blk": 3,
+    "tpm": 1,
+    "tpa": 5,
+    "fgm": 35,
+    "fga": 63,
+    "ftm": 10,
+    "fta": 15,
+    "to": 5,
+    "value": 1.42,
+    "z": {
+     "pts": 2.81,
+     "reb": 0.28,
+     "ast": 1.79,
+     "stl": 0.37,
+     "blk": 0.91,
+     "tpm": -0.79,
+     "fg": 1.52,
+     "ft": -1.23
+    },
+    "c": {
+     "pts": "#2EE07A",
+     "reb": "#AACDC3",
+     "ast": "#51DB8F",
+     "stl": "#A3CEBF",
+     "blk": "#81D3AB",
+     "tpm": "#DB9192",
+     "fg": "#5FD897",
+     "ft": "#E57876"
+    },
+    "s": {
+     "pts": "81",
+     "reb": "13",
+     "ast": "18",
+     "stl": "3",
+     "blk": "3",
+     "tpm": "1",
+     "fg": "35/63",
+     "ft": "10/15"
+    },
+    "compact": "81/13/18 3s 3b 1t 35-63",
+    "rank": 2
+   },
+   {
+    "player_id": "3136195",
+    "name": "Karl-Anthony Towns",
+    "short": "K. Towns",
+    "team": "NY",
+    "mine": false,
+    "fa": false,
+    "fteam": 1,
+    "gp": 1,
+    "min": 38,
+    "pts": 33,
+    "reb": 10,
+    "ast": 6,
+    "stl": 3,
+    "blk": 2,
+    "tpm": 3,
+    "tpa": 5,
+    "fgm": 8,
+    "fga": 16,
+    "ftm": 14,
+    "fta": 15,
+    "to": 2,
+    "value": 1.31,
+    "z": {
+     "pts": 1.94,
+     "reb": 1.27,
+     "ast": 0.74,
+     "stl": 1.7,
+     "blk": 1.43,
+     "tpm": 0.73,
+     "fg": 0.27,
+     "ft": 2.37
+    },
+    "c": {
+     "pts": "#4ADC8A",
+     "reb": "#6DD69F",
+     "ast": "#8BD2B1",
+     "stl": "#56DA91",
+     "blk": "#64D89A",
+     "tpm": "#8CD2B1",
+     "fg": "#ABCDC3",
+     "ft": "#34DF7E"
+    },
+    "s": {
+     "pts": "33",
+     "reb": "10",
+     "ast": "6",
+     "stl": "3",
+     "blk": "2",
+     "tpm": "3",
+     "fg": "8/16",
+     "ft": "14/15"
+    },
+    "compact": "33/10/6 3s 2b 3t 8-16",
+    "rank": 3
+   },
+   {
+    "player_id": "5107173",
+    "name": "Danny Wolf",
+    "short": "D. Wolf",
+    "team": "BKN",
+    "mine": false,
+    "fa": true,
+    "fteam": null,
+    "gp": 2,
+    "min": 59,
+    "pts": 43,
+    "reb": 22,
+    "ast": 9,
+    "stl": 1,
+    "blk": 1,
+    "tpm": 12,
+    "tpa": 18,
+    "fgm": 14,
+    "fga": 23,
+    "ftm": 3,
+    "fta": 4,
+    "to": 3,
+    "value": 1.26,
+    "z": {
+     "pts": 0.6,
+     "reb": 1.56,
+     "ast": 0.21,
+     "stl": -0.53,
+     "blk": -0.15,
+     "tpm": 2.55,
+     "fg": 0.91,
+     "ft": -0.12
+    },
+    "c": {
+     "pts": "#94D0B6",
+     "reb": "#5DD996",
+     "ast": "#AFCCC6",
+     "stl": "#D5A0A3",
+     "blk": "#CABAC1",
+     "tpm": "#2EE07A",
+     "fg": "#81D3AB",
+     "ft": "#C9BCC4"
+    },
+    "s": {
+     "pts": "43",
+     "reb": "22",
+     "ast": "9",
+     "stl": "1",
+     "blk": "1",
+     "tpm": "12",
+     "fg": "14/23",
+     "ft": "3/4"
+    },
+    "compact": "43/22/9 1s 1b 12t 14-23",
+    "rank": 4
+   },
+   {
+    "player_id": "4395628",
+    "name": "Zion Williamson",
+    "short": "Z. Williamson",
+    "team": "NO",
+    "mine": false,
+    "fa": false,
+    "fteam": 8,
+    "gp": 2,
+    "min": 71,
+    "pts": 60,
+    "reb": 14,
+    "ast": 9,
+    "stl": 5,
+    "blk": 2,
+    "tpm": 3,
+    "tpa": 7,
+    "fgm": 20,
+    "fga": 35,
+    "ftm": 17,
+    "fta": 21,
+    "to": 7,
+    "value": 1.2,
+    "z": {
+     "pts": 1.59,
+     "reb": 0.42,
+     "ast": 0.21,
+     "stl": 1.25,
+     "blk": 0.38,
+     "tpm": -0.18,
+     "fg": 1.0,
+     "ft": 0.08
+    },
+    "c": {
+     "pts": "#5CD995",
+     "reb": "#A0CFBD",
+     "ast": "#AFCCC6",
+     "stl": "#6ED69F",
+     "blk": "#A3CEBF",
+     "tpm": "#CBB8BE",
+     "fg": "#7CD4A8",
+     "ft": "#BACACC"
+    },
+    "s": {
+     "pts": "60",
+     "reb": "14",
+     "ast": "9",
+     "stl": "5",
+     "blk": "2",
+     "tpm": "3",
+     "fg": "20/35",
+     "ft": "17/21"
+    },
+    "compact": "60/14/9 5s 2b 3t 20-35",
+    "rank": 5
+   },
+   {
+    "player_id": "5104157",
+    "name": "Victor Wembanyama",
+    "short": "V. Wembanyama",
+    "team": "SA",
+    "mine": false,
+    "fa": false,
+    "fteam": 3,
+    "gp": 2,
+    "min": 74,
+    "pts": 65,
+    "reb": 28,
+    "ast": 2,
+    "stl": 1,
+    "blk": 3,
+    "tpm": 6,
+    "tpa": 18,
+    "fgm": 23,
+    "fga": 46,
+    "ftm": 13,
+    "fta": 17,
+    "to": 5,
+    "value": 1.1,
+    "z": {
+     "pts": 1.88,
+     "reb": 2.41,
+     "ast": -1.01,
+     "stl": -0.53,
+     "blk": 0.91,
+     "tpm": 0.73,
+     "fg": 0.38,
+     "ft": -0.39
+    },
+    "c": {
+     "pts": "#4DDB8C",
+     "reb": "#32DF7D",
+     "ast": "#E18484",
+     "stl": "#D5A0A3",
+     "blk": "#81D3AB",
+     "tpm": "#8CD2B1",
+     "fg": "#A3CEBF",
+     "ft": "#D1A9AD"
+    },
+    "s": {
+     "pts": "65",
+     "reb": "28",
+     "ast": "2",
+     "stl": "1",
+     "blk": "3",
+     "tpm": "6",
+     "fg": "23/46",
+     "ft": "13/17"
+    },
+    "compact": "65/28/2 1s 3b 6t 23-46",
+    "rank": 6
+   },
+   {
+    "player_id": "4278049",
+    "name": "Daniel Gafford",
+    "short": "D. Gafford",
+    "team": "DAL",
+    "mine": false,
+    "fa": true,
+    "fteam": null,
+    "gp": 1,
+    "min": 31,
+    "pts": 22,
+    "reb": 9,
+    "ast": 1,
+    "stl": 4,
+    "blk": 4,
+    "tpm": 2,
+    "tpa": 2,
+    "fgm": 9,
+    "fga": 11,
+    "ftm": 2,
+    "fta": 3,
+    "to": 2,
+    "value": 1.07,
+    "z": {
+     "pts": 0.66,
+     "reb": 0.99,
+     "ast": -1.01,
+     "stl": 2.59,
+     "blk": 3.54,
+     "tpm": 0.12,
+     "fg": 2.18,
+     "ft": -0.49
+    },
+    "c": {
+     "pts": "#90D1B4",
+     "reb": "#7DD4A8",
+     "ast": "#E18484",
+     "stl": "#2EE07A",
+     "blk": "#2EE07A",
+     "tpm": "#B7CBCA",
+     "fg": "#3EDE83",
+     "ft": "#D4A2A6"
+    },
+    "s": {
+     "pts": "22",
+     "reb": "9",
+     "ast": "1",
+     "stl": "4",
+     "blk": "4",
+     "tpm": "2",
+     "fg": "9/11",
+     "ft": "2/3"
+    },
+    "compact": "22/9/1 4s 4b 2t 9-11",
+    "rank": 7
+   },
+   {
+    "player_id": "3064514",
+    "name": "Julius Randle",
+    "short": "J. Randle",
+    "team": "BKN",
+    "mine": false,
+    "fa": false,
+    "fteam": 6,
+    "gp": 2,
+    "min": 73,
+    "pts": 56,
+    "reb": 14,
+    "ast": 8,
+    "stl": 6,
+    "blk": 0,
+    "tpm": 3,
+    "tpa": 13,
+    "fgm": 19,
+    "fga": 42,
+    "ftm": 15,
+    "fta": 15,
+    "to": 9,
+    "value": 1.06,
+    "z": {
+     "pts": 1.35,
+     "reb": 0.42,
+     "ast": 0.04,
+     "stl": 1.7,
+     "blk": -0.67,
+     "tpm": -0.18,
+     "fg": -0.22,
+     "ft": 1.78
+    },
+    "c": {
+     "pts": "#68D79C",
+     "reb": "#A0CFBD",
+     "ast": "#BFCACF",
+     "stl": "#56DA91",
+     "blk": "#D9979A",
+     "tpm": "#CBB8BE",
+     "fg": "#CCB5BB",
+     "ft": "#52DB8F"
+    },
+    "s": {
+     "pts": "56",
+     "reb": "14",
+     "ast": "8",
+     "stl": "6",
+     "blk": "0",
+     "tpm": "3",
+     "fg": "19/42",
+     "ft": "15/15"
+    },
+    "compact": "56/14/8 6s 3t 19-42",
+    "rank": 8
+   },
+   {
+    "player_id": "5174563",
+    "name": "Kyshawn George",
+    "short": "K. George",
+    "team": "WSH",
+    "mine": false,
+    "fa": false,
+    "fteam": 3,
+    "gp": 1,
+    "min": 36,
+    "pts": 17,
+    "reb": 8,
+    "ast": 2,
+    "stl": 3,
+    "blk": 6,
+    "tpm": 3,
+    "tpa": 7,
+    "fgm": 7,
+    "fga": 14,
+    "ftm": 0,
+    "fta": 1,
+    "to": 4,
+    "value": 0.93,
+    "z": {
+     "pts": 0.08,
+     "reb": 0.71,
+     "ast": -0.66,
+     "stl": 1.7,
+     "blk": 5.64,
+     "tpm": 0.73,
+     "fg": 0.23,
+     "ft": -0.97
+    },
+    "c": {
+     "pts": "#BACACC",
+     "reb": "#8DD1B2",
+     "ast": "#D8989A",
+     "stl": "#56DA91",
+     "blk": "#2EE07A",
+     "tpm": "#8CD2B1",
+     "fg": "#AECCC5",
+     "ft": "#E08686"
+    },
+    "s": {
+     "pts": "17",
+     "reb": "8",
+     "ast": "2",
+     "stl": "3",
+     "blk": "6",
+     "tpm": "3",
+     "fg": "7/14",
+     "ft": "0/1"
+    },
+    "compact": "17/8/2 3s 6b 3t 7-14",
+    "rank": 9
+   },
+   {
+    "player_id": "6583",
+    "name": "Anthony Davis",
+    "short": "A. Davis",
+    "team": "WSH",
+    "mine": false,
+    "fa": false,
+    "fteam": 10,
+    "gp": 1,
+    "min": 33,
+    "pts": 15,
+    "reb": 14,
+    "ast": 7,
+    "stl": 1,
+    "blk": 5,
+    "tpm": 0,
+    "tpa": 0,
+    "fgm": 7,
+    "fga": 14,
+    "ftm": 1,
+    "fta": 1,
+    "to": 4,
+    "value": 0.91,
+    "z": {
+     "pts": -0.15,
+     "reb": 2.41,
+     "ast": 1.09,
+     "stl": -0.08,
+     "blk": 4.59,
+     "tpm": -1.09,
+     "fg": 0.23,
+     "ft": 0.24
+    },
+    "c": {
+     "pts": "#CABAC1",
+     "reb": "#32DF7D",
+     "ast": "#77D5A5",
+     "stl": "#C8C0C8",
+     "blk": "#2EE07A",
+     "tpm": "#E2807F",
+     "fg": "#AECCC5",
+     "ft": "#ADCDC5"
+    },
+    "s": {
+     "pts": "15",
+     "reb": "14",
+     "ast": "7",
+     "stl": "1",
+     "blk": "5",
+     "tpm": "0",
+     "fg": "7/14",
+     "ft": "1/1"
+    },
+    "compact": "15/14/7 1s 5b 7-14",
+    "rank": 10
+   },
+   {
+    "player_id": "4433627",
+    "name": "Keyonte George",
+    "short": "K. George",
+    "team": "UTAH",
+    "mine": false,
+    "fa": false,
+    "fteam": 1,
+    "gp": 1,
+    "min": 36,
+    "pts": 26,
+    "reb": 4,
+    "ast": 13,
+    "stl": 2,
+    "blk": 0,
+    "tpm": 4,
+    "tpa": 8,
+    "fgm": 10,
+    "fga": 16,
+    "ftm": 2,
+    "fta": 2,
+    "to": 5,
+    "value": 0.91,
+    "z": {
+     "pts": 1.13,
+     "reb": -0.43,
+     "ast": 3.2,
+     "stl": 0.81,
+     "blk": -0.67,
+     "tpm": 1.34,
+     "fg": 1.41,
+     "ft": 0.48
+    },
+    "c": {
+     "pts": "#75D5A3",
+     "reb": "#D2A6AA",
+     "ast": "#2EE07A",
+     "stl": "#87D2AE",
+     "blk": "#D9979A",
+     "tpm": "#69D79D",
+     "fg": "#65D89A",
+     "ft": "#9CCFBA"
+    },
+    "s": {
+     "pts": "26",
+     "reb": "4",
+     "ast": "13",
+     "stl": "2",
+     "blk": "0",
+     "tpm": "4",
+     "fg": "10/16",
+     "ft": "2/2"
+    },
+    "compact": "26/4/13 2s 4t 10-16",
+    "rank": 11
+   },
+   {
+    "player_id": "3202",
+    "name": "Kevin Durant",
+    "short": "K. Durant",
+    "team": "HOU",
+    "mine": false,
+    "fa": false,
+    "fteam": 1,
+    "gp": 1,
+    "min": 34,
+    "pts": 33,
+    "reb": 3,
+    "ast": 8,
+    "stl": 1,
+    "blk": 1,
+    "tpm": 5,
+    "tpa": 10,
+    "fgm": 11,
+    "fga": 20,
+    "ftm": 6,
+    "fta": 6,
+    "to": 1,
+    "value": 0.91,
+    "z": {
+     "pts": 1.94,
+     "reb": -0.71,
+     "ast": 1.45,
+     "stl": -0.08,
+     "blk": 0.38,
+     "tpm": 1.94,
+     "fg": 0.9,
+     "ft": 1.43
+    },
+    "c": {
+     "pts": "#4ADC8A",
+     "reb": "#DA9597",
+     "ast": "#63D899",
+     "stl": "#C8C0C8",
+     "blk": "#A3CEBF",
+     "tpm": "#4ADC8A",
+     "fg": "#82D3AB",
+     "ft": "#64D89A"
+    },
+    "s": {
+     "pts": "33",
+     "reb": "3",
+     "ast": "8",
+     "stl": "1",
+     "blk": "1",
+     "tpm": "5",
+     "fg": "11/20",
+     "ft": "6/6"
+    },
+    "compact": "33/3/8 1s 1b 5t 11-20",
+    "rank": 12
+   },
+   {
+    "player_id": "4277905",
+    "name": "Trae Young",
+    "short": "T. Young",
+    "team": "WSH",
+    "mine": true,
+    "fa": false,
+    "fteam": 4,
+    "gp": 1,
+    "min": 33,
+    "pts": 26,
+    "reb": 5,
+    "ast": 12,
+    "stl": 0,
+    "blk": 2,
+    "tpm": 5,
+    "tpa": 11,
+    "fgm": 8,
+    "fga": 15,
+    "ftm": 5,
+    "fta": 6,
+    "to": 0,
+    "value": 0.88,
+    "z": {
+     "pts": 1.13,
+     "reb": -0.14,
+     "ast": 2.85,
+     "stl": -0.97,
+     "blk": 1.43,
+     "tpm": 1.94,
+     "fg": 0.54,
+     "ft": 0.22
+    },
+    "c": {
+     "pts": "#75D5A3",
+     "reb": "#CABBC2",
+     "ast": "#2EE07A",
+     "stl": "#E08686",
+     "blk": "#64D89A",
+     "tpm": "#4ADC8A",
+     "fg": "#98D0B8",
+     "ft": "#AFCCC5"
+    },
+    "s": {
+     "pts": "26",
+     "reb": "5",
+     "ast": "12",
+     "stl": "0",
+     "blk": "2",
+     "tpm": "5",
+     "fg": "8/15",
+     "ft": "5/6"
+    },
+    "compact": "26/5/12 2b 5t 8-15",
+    "rank": 13
+   },
+   {
+    "player_id": "4065648",
+    "name": "Jayson Tatum",
+    "short": "J. Tatum",
+    "team": "BOS",
+    "mine": false,
+    "fa": false,
+    "fteam": 3,
+    "gp": 2,
+    "min": 78,
+    "pts": 47,
+    "reb": 28,
+    "ast": 10,
+    "stl": 2,
+    "blk": 0,
+    "tpm": 7,
+    "tpa": 18,
+    "fgm": 15,
+    "fga": 38,
+    "ftm": 10,
+    "fta": 12,
+    "to": 5,
+    "value": 0.84,
+    "z": {
+     "pts": 0.83,
+     "reb": 2.41,
+     "ast": 0.39,
+     "stl": -0.08,
+     "blk": -0.67,
+     "tpm": 1.03,
+     "fg": -0.82,
+     "ft": 0.22
+    },
+    "c": {
+     "pts": "#86D3AE",
+     "reb": "#32DF7D",
+     "ast": "#A2CEBE",
+     "stl": "#C8C0C8",
+     "blk": "#D9979A",
+     "tpm": "#7AD4A7",
+     "fg": "#DC8F90",
+     "ft": "#AFCCC5"
+    },
+    "s": {
+     "pts": "47",
+     "reb": "28",
+     "ast": "10",
+     "stl": "2",
+     "blk": "0",
+     "tpm": "7",
+     "fg": "15/38",
+     "ft": "10/12"
+    },
+    "compact": "47/28/10 2s 7t 15-38",
+    "rank": 14
+   },
+   {
+    "player_id": "4278104",
+    "name": "Michael Porter Jr.",
+    "short": "M. Porter Jr.",
+    "team": "BKN",
+    "mine": true,
+    "fa": false,
+    "fteam": 4,
+    "gp": 2,
+    "min": 74,
+    "pts": 42,
+    "reb": 19,
+    "ast": 3,
+    "stl": 3,
+    "blk": 1,
+    "tpm": 8,
+    "tpa": 16,
+    "fgm": 17,
+    "fga": 30,
+    "ftm": 0,
+    "fta": 0,
+    "to": 3,
+    "value": 0.8,
+    "z": {
+     "pts": 0.55,
+     "reb": 1.13,
+     "ast": -0.83,
+     "stl": 0.37,
+     "blk": -0.15,
+     "tpm": 1.33,
+     "fg": 0.82,
+     "ft": 0.0
+    },
+    "c": {
+     "pts": "#97D0B8",
+     "reb": "#75D5A3",
+     "ast": "#DC8E8F",
+     "stl": "#A3CEBF",
+     "blk": "#CABAC1",
+     "tpm": "#69D79D",
+     "fg": "#87D2AE",
+     "ft": "#C4C9D2"
+    },
+    "s": {
+     "pts": "42",
+     "reb": "19",
+     "ast": "3",
+     "stl": "3",
+     "blk": "1",
+     "tpm": "8",
+     "fg": "17/30",
+     "ft": "0/0"
+    },
+    "compact": "42/19/3 3s 1b 8t 17-30",
+    "rank": 15
+   },
+   {
+    "player_id": "4396993",
+    "name": "Tyrese Haliburton",
+    "short": "T. Haliburton",
+    "team": "IND",
+    "mine": true,
+    "fa": false,
+    "fteam": 4,
+    "gp": 2,
+    "min": 47,
+    "pts": 47,
+    "reb": 5,
+    "ast": 12,
+    "stl": 1,
+    "blk": 2,
+    "tpm": 8,
+    "tpa": 16,
+    "fgm": 16,
+    "fga": 32,
+    "ftm": 7,
+    "fta": 7,
+    "to": 4,
+    "value": 0.76,
+    "z": {
+     "pts": 0.83,
+     "reb": -0.85,
+     "ast": 0.74,
+     "stl": -0.53,
+     "blk": 0.38,
+     "tpm": 1.33,
+     "fg": 0.27,
+     "ft": 0.83
+    },
+    "c": {
+     "pts": "#86D3AE",
+     "reb": "#DD8D8E",
+     "ast": "#8BD2B1",
+     "stl": "#D5A0A3",
+     "blk": "#A3CEBF",
+     "tpm": "#69D79D",
+     "fg": "#ABCDC3",
+     "ft": "#86D3AE"
+    },
+    "s": {
+     "pts": "47",
+     "reb": "5",
+     "ast": "12",
+     "stl": "1",
+     "blk": "2",
+     "tpm": "8",
+     "fg": "16/32",
+     "ft": "7/7"
+    },
+    "compact": "47/5/12 1s 2b 8t 16-32",
+    "rank": 16
+   },
+   {
+    "player_id": "5041939",
+    "name": "Cooper Flagg",
+    "short": "C. Flagg",
+    "team": "DAL",
+    "mine": false,
+    "fa": false,
+    "fteam": 1,
+    "gp": 1,
+    "min": 37,
+    "pts": 25,
+    "reb": 8,
+    "ast": 10,
+    "stl": 3,
+    "blk": 0,
+    "tpm": 0,
+    "tpa": 3,
+    "fgm": 8,
+    "fga": 15,
+    "ftm": 9,
+    "fta": 10,
+    "to": 5,
+    "value": 0.69,
+    "z": {
+     "pts": 1.01,
+     "reb": 0.71,
+     "ast": 2.15,
+     "stl": 1.7,
+     "blk": -0.67,
+     "tpm": -1.09,
+     "fg": 0.54,
+     "ft": 1.18
+    },
+    "c": {
+     "pts": "#7BD4A7",
+     "reb": "#8DD1B2",
+     "ast": "#3FDD84",
+     "stl": "#56DA91",
+     "blk": "#D9979A",
+     "tpm": "#E2807F",
+     "fg": "#98D0B8",
+     "ft": "#72D6A2"
+    },
+    "s": {
+     "pts": "25",
+     "reb": "8",
+     "ast": "10",
+     "stl": "3",
+     "blk": "0",
+     "tpm": "0",
+     "fg": "8/15",
+     "ft": "9/10"
+    },
+    "compact": "25/8/10 3s 8-15",
+    "rank": 17
+   },
+   {
+    "player_id": "4066261",
+    "name": "Bam Adebayo",
+    "short": "B. Adebayo",
+    "team": "MIA",
+    "mine": false,
+    "fa": false,
+    "fteam": 10,
+    "gp": 2,
+    "min": 57,
+    "pts": 40,
+    "reb": 12,
+    "ast": 7,
+    "stl": 3,
+    "blk": 2,
+    "tpm": 4,
+    "tpa": 4,
+    "fgm": 13,
+    "fga": 22,
+    "ftm": 10,
+    "fta": 11,
+    "to": 2,
+    "value": 0.69,
+    "z": {
+     "pts": 0.43,
+     "reb": 0.14,
+     "ast": -0.14,
+     "stl": 0.37,
+     "blk": 0.38,
+     "tpm": 0.12,
+     "fg": 0.75,
+     "ft": 0.7
+    },
+    "c": {
+     "pts": "#9FCFBC",
+     "reb": "#B5CBC9",
+     "ast": "#CABBC2",
+     "stl": "#A3CEBF",
+     "blk": "#A3CEBF",
+     "tpm": "#B7CBCA",
+     "fg": "#8BD2B0",
+     "ft": "#8ED1B2"
+    },
+    "s": {
+     "pts": "40",
+     "reb": "12",
+     "ast": "7",
+     "stl": "3",
+     "blk": "2",
+     "tpm": "4",
+     "fg": "13/22",
+     "ft": "10/11"
+    },
+    "compact": "40/12/7 3s 2b 4t 13-22",
+    "rank": 18
+   },
+   {
+    "player_id": "4431680",
+    "name": "Onyeka Okongwu",
+    "short": "O. Okongwu",
+    "team": "ATL",
+    "mine": false,
+    "fa": false,
+    "fteam": 1,
+    "gp": 1,
+    "min": 37,
+    "pts": 19,
+    "reb": 14,
+    "ast": 8,
+    "stl": 0,
+    "blk": 0,
+    "tpm": 5,
+    "tpa": 12,
+    "fgm": 7,
+    "fga": 15,
+    "ftm": 0,
+    "fta": 0,
+    "to": 4,
+    "value": 0.55,
+    "z": {
+     "pts": 0.31,
+     "reb": 2.41,
+     "ast": 1.45,
+     "stl": -0.97,
+     "blk": -0.67,
+     "tpm": 1.94,
+     "fg": -0.03,
+     "ft": 0.0
+    },
+    "c": {
+     "pts": "#A8CDC1",
+     "reb": "#32DF7D",
+     "ast": "#63D899",
+     "stl": "#E08686",
+     "blk": "#D9979A",
+     "tpm": "#4ADC8A",
+     "fg": "#C6C5CD",
+     "ft": "#C4C9D2"
+    },
+    "s": {
+     "pts": "19",
+     "reb": "14",
+     "ast": "8",
+     "stl": "0",
+     "blk": "0",
+     "tpm": "5",
+     "fg": "7/15",
+     "ft": "0/0"
+    },
+    "compact": "19/14/8 5t 7-15",
+    "rank": 19
+   },
+   {
+    "player_id": "3155526",
+    "name": "Dillon Brooks",
+    "short": "D. Brooks",
+    "team": "PHX",
+    "mine": false,
+    "fa": true,
+    "fteam": null,
+    "gp": 1,
+    "min": 36,
+    "pts": 33,
+    "reb": 3,
+    "ast": 2,
+    "stl": 0,
+    "blk": 0,
+    "tpm": 5,
+    "tpa": 6,
+    "fgm": 11,
+    "fga": 17,
+    "ftm": 6,
+    "fta": 6,
+    "to": 3,
+    "value": 0.5,
+    "z": {
+     "pts": 1.94,
+     "reb": -0.71,
+     "ast": -0.66,
+     "stl": -0.97,
+     "blk": -0.67,
+     "tpm": 1.94,
+     "fg": 1.71,
+     "ft": 1.43
+    },
+    "c": {
+     "pts": "#4ADC8A",
+     "reb": "#DA9597",
+     "ast": "#D8989A",
+     "stl": "#E08686",
+     "blk": "#D9979A",
+     "tpm": "#4ADC8A",
+     "fg": "#55DA91",
+     "ft": "#64D89A"
+    },
+    "s": {
+     "pts": "33",
+     "reb": "3",
+     "ast": "2",
+     "stl": "0",
+     "blk": "0",
+     "tpm": "5",
+     "fg": "11/17",
+     "ft": "6/6"
+    },
+    "compact": "33/3/2 5t 11-17",
+    "rank": 20
+   },
+   {
+    "player_id": "4066457",
+    "name": "Austin Reaves",
+    "short": "A. Reaves",
+    "team": "LAL",
+    "mine": false,
+    "fa": false,
+    "fteam": 6,
+    "gp": 1,
+    "min": 35,
+    "pts": 34,
+    "reb": 3,
+    "ast": 7,
+    "stl": 4,
+    "blk": 0,
+    "tpm": 0,
+    "tpa": 5,
+    "fgm": 14,
+    "fga": 26,
+    "ftm": 6,
+    "fta": 8,
+    "to": 5,
+    "value": 0.47,
+    "z": {
+     "pts": 2.06,
+     "reb": -0.71,
+     "ast": 1.09,
+     "stl": 2.59,
+     "blk": -0.67,
+     "tpm": -1.09,
+     "fg": 1.0,
+     "ft": -0.51
+    },
+    "c": {
+     "pts": "#44DD87",
+     "reb": "#DA9597",
+     "ast": "#77D5A5",
+     "stl": "#2EE07A",
+     "blk": "#D9979A",
+     "tpm": "#E2807F",
+     "fg": "#7CD4A8",
+     "ft": "#D5A1A5"
+    },
+    "s": {
+     "pts": "34",
+     "reb": "3",
+     "ast": "7",
+     "stl": "4",
+     "blk": "0",
+     "tpm": "0",
+     "fg": "14/26",
+     "ft": "6/8"
+    },
+    "compact": "34/3/7 4s 14-26",
+    "rank": 21
+   },
+   {
+    "player_id": "4395725",
+    "name": "Tyler Herro",
+    "short": "T. Herro",
+    "team": "MIL",
+    "mine": false,
+    "fa": false,
+    "fteam": 8,
+    "gp": 1,
+    "min": 38,
+    "pts": 25,
+    "reb": 5,
+    "ast": 7,
+    "stl": 0,
+    "blk": 0,
+    "tpm": 5,
+    "tpa": 8,
+    "fgm": 8,
+    "fga": 16,
+    "ftm": 4,
+    "fta": 4,
+    "to": 5,
+    "value": 0.44,
+    "z": {
+     "pts": 1.01,
+     "reb": -0.14,
+     "ast": 1.09,
+     "stl": -0.97,
+     "blk": -0.67,
+     "tpm": 1.94,
+     "fg": 0.27,
+     "ft": 0.95
+    },
+    "c": {
+     "pts": "#7BD4A7",
+     "reb": "#CABBC2",
+     "ast": "#77D5A5",
+     "stl": "#E08686",
+     "blk": "#D9979A",
+     "tpm": "#4ADC8A",
+     "fg": "#ABCDC3",
+     "ft": "#7FD4A9"
+    },
+    "s": {
+     "pts": "25",
+     "reb": "5",
+     "ast": "7",
+     "stl": "0",
+     "blk": "0",
+     "tpm": "5",
+     "fg": "8/16",
+     "ft": "4/4"
+    },
+    "compact": "25/5/7 5t 8-16",
+    "rank": 22
+   },
+   {
+    "player_id": "5142620",
+    "name": "Darius Acuff Jr.",
+    "short": "D. Acuff Jr.",
+    "team": "SAC",
+    "mine": true,
+    "fa": false,
+    "fteam": 4,
+    "gp": 1,
+    "min": 41,
+    "pts": 29,
+    "reb": 8,
+    "ast": 7,
+    "stl": 1,
+    "blk": 0,
+    "tpm": 4,
+    "tpa": 10,
+    "fgm": 9,
+    "fga": 27,
+    "ftm": 7,
+    "fta": 7,
+    "to": 4,
+    "value": 0.43,
+    "z": {
+     "pts": 1.48,
+     "reb": 0.71,
+     "ast": 1.09,
+     "stl": -0.08,
+     "blk": -0.67,
+     "tpm": 1.34,
+     "fg": -2.11,
+     "ft": 1.67
+    },
+    "c": {
+     "pts": "#61D898",
+     "reb": "#8DD1B2",
+     "ast": "#77D5A5",
+     "stl": "#C8C0C8",
+     "blk": "#D9979A",
+     "tpm": "#69D79D",
+     "fg": "#F84D45",
+     "ft": "#57DA92"
+    },
+    "s": {
+     "pts": "29",
+     "reb": "8",
+     "ast": "7",
+     "stl": "1",
+     "blk": "0",
+     "tpm": "4",
+     "fg": "9/27",
+     "ft": "7/7"
+    },
+    "compact": "29/8/7 1s 4t 9-27",
+    "rank": 23
+   },
+   {
+    "player_id": "4395630",
+    "name": "Devin Vassell",
+    "short": "D. Vassell",
+    "team": "SA",
+    "mine": false,
+    "fa": true,
+    "fteam": null,
+    "gp": 2,
+    "min": 67,
+    "pts": 29,
+    "reb": 9,
+    "ast": 8,
+    "stl": 3,
+    "blk": 3,
+    "tpm": 6,
+    "tpa": 14,
+    "fgm": 10,
+    "fga": 20,
+    "ftm": 3,
+    "fta": 4,
+    "to": 4,
+    "value": 0.4,
+    "z": {
+     "pts": -0.21,
+     "reb": -0.28,
+     "ast": 0.04,
+     "stl": 0.36,
+     "blk": 0.91,
+     "tpm": 0.73,
+     "fg": 0.17,
+     "ft": -0.12
+    },
+    "c": {
+     "pts": "#CCB5BC",
+     "reb": "#CEB0B6",
+     "ast": "#BFCACF",
+     "stl": "#A4CEBF",
+     "blk": "#81D3AB",
+     "tpm": "#8CD2B1",
+     "fg": "#B3CCC8",
+     "ft": "#C9BCC4"
+    },
+    "s": {
+     "pts": "29",
+     "reb": "9",
+     "ast": "8",
+     "stl": "3",
+     "blk": "3",
+     "tpm": "6",
+     "fg": "10/20",
+     "ft": "3/4"
+    },
+    "compact": "29/9/8 3s 3b 6t 10-20",
+    "rank": 24
+   },
+   {
+    "player_id": "3908845",
+    "name": "John Collins",
+    "short": "J. Collins",
+    "team": "DET",
+    "mine": false,
+    "fa": true,
+    "fteam": null,
+    "gp": 1,
+    "min": 24,
+    "pts": 18,
+    "reb": 4,
+    "ast": 1,
+    "stl": 3,
+    "blk": 0,
+    "tpm": 4,
+    "tpa": 6,
+    "fgm": 6,
+    "fga": 8,
+    "ftm": 2,
+    "fta": 2,
+    "to": 2,
+    "value": 0.36,
+    "z": {
+     "pts": 0.2,
+     "reb": -0.43,
+     "ast": -1.01,
+     "stl": 1.7,
+     "blk": -0.67,
+     "tpm": 1.34,
+     "fg": 1.27,
+     "ft": 0.48
+    },
+    "c": {
+     "pts": "#B0CCC6",
+     "reb": "#D2A6AA",
+     "ast": "#E18484",
+     "stl": "#56DA91",
+     "blk": "#D9979A",
+     "tpm": "#69D79D",
+     "fg": "#6DD69F",
+     "ft": "#9CCFBA"
+    },
+    "s": {
+     "pts": "18",
+     "reb": "4",
+     "ast": "1",
+     "stl": "3",
+     "blk": "0",
+     "tpm": "4",
+     "fg": "6/8",
+     "ft": "2/2"
+    },
+    "compact": "18/4/1 3s 4t 6-8",
+    "rank": 25
+   }
+  ]
+ },
+ "matchups": {
+  "source": "espn",
+  "period": 8,
+  "start": "2026-12-07",
+  "end": "2026-12-13",
+  "games": [
+   {
+    "home": {
+     "team_id": 8,
+     "wins": 4,
+     "losses": 3,
+     "ties": 1,
+     "stats": {
+      "pts": 217.0,
+      "blk": 6.0,
+      "tpm": 21.0,
+      "stl": 11.0,
+      "ast": 40.0,
+      "fg": 0.52348993,
+      "ft": 0.81632653,
+      "reb": 77.0
+     },
+     "results": {
+      "pts": "WIN",
+      "blk": "TIE",
+      "tpm": "LOSS",
+      "stl": "LOSS",
+      "ast": "LOSS",
+      "fg": "WIN",
+      "ft": "WIN",
+      "reb": "WIN"
+     },
+     "key": "FCRB",
+     "name": "FC Rutti di Bosco"
+    },
+    "away": {
+     "team_id": 7,
+     "wins": 3,
+     "losses": 4,
+     "ties": 1,
+     "stats": {
+      "pts": 189.0,
+      "blk": 6.0,
+      "tpm": 28.0,
+      "stl": 16.0,
+      "ast": 44.0,
+      "fg": 0.47101449,
+      "ft": 0.67391304,
+      "reb": 44.0
+     },
+     "results": {
+      "pts": "LOSS",
+      "blk": "TIE",
+      "tpm": "WIN",
+      "stl": "WIN",
+      "ast": "WIN",
+      "fg": "LOSS",
+      "ft": "LOSS",
+      "reb": "LOSS"
+     },
+     "key": "LLT",
+     "name": "Luka's Loud Team"
+    }
+   },
+   {
+    "home": {
+     "team_id": 1,
+     "wins": 4,
+     "losses": 4,
+     "ties": 0,
+     "stats": {
+      "pts": 276.0,
+      "blk": 9.0,
+      "tpm": 34.0,
+      "stl": 16.0,
+      "ast": 84.0,
+      "fg": 0.51086957,
+      "ft": 0.83076923,
+      "reb": 85.0
+     },
+     "results": {
+      "pts": "LOSS",
+      "blk": "LOSS",
+      "tpm": "LOSS",
+      "stl": "WIN",
+      "ast": "WIN",
+      "fg": "WIN",
+      "ft": "WIN",
+      "reb": "LOSS"
+     },
+     "key": "CANI",
+     "name": "Team Cani"
+    },
+    "away": {
+     "team_id": 3,
+     "wins": 4,
+     "losses": 4,
+     "ties": 0,
+     "stats": {
+      "pts": 286.0,
+      "blk": 16.0,
+      "tpm": 43.0,
+      "stl": 15.0,
+      "ast": 54.0,
+      "fg": 0.44545455,
+      "ft": 0.7704918,
+      "reb": 96.0
+     },
+     "results": {
+      "pts": "WIN",
+      "blk": "WIN",
+      "tpm": "WIN",
+      "stl": "LOSS",
+      "ast": "LOSS",
+      "fg": "LOSS",
+      "ft": "LOSS",
+      "reb": "WIN"
+     },
+     "key": "URBA",
+     "name": "1man 1legend"
+    }
+   },
+   {
+    "home": {
+     "team_id": 4,
+     "wins": 4,
+     "losses": 4,
+     "ties": 0,
+     "stats": {
+      "pts": 251.0,
+      "blk": 11.0,
+      "tpm": 38.0,
+      "stl": 12.0,
+      "ast": 50.0,
+      "fg": 0.4321608,
+      "ft": 0.89130435,
+      "reb": 92.0
+     },
+     "results": {
+      "pts": "WIN",
+      "blk": "LOSS",
+      "tpm": "WIN",
+      "stl": "LOSS",
+      "ast": "LOSS",
+      "fg": "LOSS",
+      "ft": "WIN",
+      "reb": "WIN"
+     },
+     "key": "AZZ",
+     "name": "Ce l'ho Duren"
+    },
+    "away": {
+     "team_id": 10,
+     "wins": 4,
+     "losses": 4,
+     "ties": 0,
+     "stats": {
+      "pts": 234.0,
+      "blk": 14.0,
+      "tpm": 13.0,
+      "stl": 14.0,
+      "ast": 66.0,
+      "fg": 0.48044693,
+      "ft": 0.81666667,
+      "reb": 79.0
+     },
+     "results": {
+      "pts": "LOSS",
+      "blk": "WIN",
+      "tpm": "LOSS",
+      "stl": "WIN",
+      "ast": "WIN",
+      "fg": "WIN",
+      "ft": "LOSS",
+      "reb": "LOSS"
+     },
+     "key": "EET",
+     "name": "Edoardo's Excellent Team"
+    }
+   },
+   {
+    "home": {
+     "team_id": 6,
+     "wins": 6,
+     "losses": 2,
+     "ties": 0,
+     "stats": {
+      "pts": 316.0,
+      "blk": 7.0,
+      "tpm": 28.0,
+      "stl": 27.0,
+      "ast": 81.0,
+      "fg": 0.44176707,
+      "ft": 0.85,
+      "reb": 98.0
+     },
+     "results": {
+      "pts": "WIN",
+      "blk": "WIN",
+      "tpm": "WIN",
+      "stl": "WIN",
+      "ast": "WIN",
+      "fg": "LOSS",
+      "ft": "LOSS",
+      "reb": "WIN"
+     },
+     "key": "TC",
+     "name": "TeamCulo"
+    },
+    "away": {
+     "team_id": 9,
+     "wins": 2,
+     "losses": 6,
+     "ties": 0,
+     "stats": {
+      "pts": 201.0,
+      "blk": 4.0,
+      "tpm": 12.0,
+      "stl": 10.0,
+      "ast": 68.0,
+      "fg": 0.45121951,
+      "ft": 0.85416667,
+      "reb": 73.0
+     },
+     "results": {
+      "pts": "LOSS",
+      "blk": "LOSS",
+      "tpm": "LOSS",
+      "stl": "LOSS",
+      "ast": "LOSS",
+      "fg": "WIN",
+      "ft": "WIN",
+      "reb": "LOSS"
+     },
+     "key": "JAPO",
+     "name": "JaPonsacco gan Squad"
+    }
+   }
+  ]
+ },
+ "market": {
+  "URBA": {
+   "picks": [
+    {
+     "player_id": "3913176",
+     "name": "Brandon Ingram",
+     "short": "B. Ingram",
+     "team": "LAC",
+     "gp": 4,
+     "min": 34.0,
+     "avg": {
+      "pts": 19.8,
+      "reb": 5.2,
+      "ast": 6.2,
+      "stl": 1.2,
+      "blk": 1.2,
+      "tpm": 2.0
+     },
+     "fg_pct": 0.45,
+     "ft_pct": 0.8947368421052632,
+     "z": {
+      "pts": 0.4,
+      "reb": -0.07,
+      "ast": 0.83,
+      "stl": 0.15,
+      "blk": 0.65,
+      "tpm": 0.12,
+      "fg": -0.18,
+      "ft": 0.53
+     },
+     "value": 0.2,
+     "games_left": null,
+     "drop": {
+      "player_id": "4433287",
+      "name": "Brandon Miller",
+      "short": "B. Miller",
+      "team": "CHA",
+      "value": -0.3,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.43,
+     "delta": {
+      "pts": 0.38,
+      "reb": 0.49,
+      "ast": 0.93,
+      "stl": 0.42,
+      "blk": 0.56,
+      "tpm": -0.25,
+      "fg": 1.03,
+      "ft": 0.44
+     },
+     "center": false,
+     "waivers": true
+    },
+    {
+     "player_id": "4395702",
+     "name": "Isaiah Joe",
+     "short": "I. Joe",
+     "team": "DET",
+     "gp": 5,
+     "min": 32.6,
+     "avg": {
+      "pts": 17.8,
+      "reb": 3.2,
+      "ast": 4.6,
+      "stl": 2.6,
+      "blk": 0.4,
+      "tpm": 3.8
+     },
+     "fg_pct": 0.4603174603174603,
+     "ft_pct": 0.923076923076923,
+     "z": {
+      "pts": 0.17,
+      "reb": -0.65,
+      "ast": 0.25,
+      "stl": 1.35,
+      "blk": -0.25,
+      "tpm": 1.21,
+      "fg": -0.07,
+      "ft": 0.38
+     },
+     "value": 0.14,
+     "games_left": null,
+     "drop": {
+      "player_id": "4433287",
+      "name": "Brandon Miller",
+      "short": "B. Miller",
+      "team": "CHA",
+      "value": -0.3,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.39,
+     "delta": {
+      "pts": 0.08,
+      "reb": -0.21,
+      "ast": 0.23,
+      "stl": 1.28,
+      "blk": -0.18,
+      "tpm": 0.79,
+      "fg": 1.29,
+      "ft": 0.25
+     },
+     "center": false,
+     "waivers": true
+    },
+    {
+     "player_id": "4395630",
+     "name": "Devin Vassell",
+     "short": "D. Vassell",
+     "team": "SA",
+     "gp": 6,
+     "min": 31.7,
+     "avg": {
+      "pts": 13.0,
+      "reb": 3.3,
+      "ast": 4.2,
+      "stl": 1.8,
+      "blk": 1.2,
+      "tpm": 2.7
+     },
+     "fg_pct": 0.47368421052631576,
+     "ft_pct": 0.8888888888888888,
+     "z": {
+      "pts": -0.39,
+      "reb": -0.62,
+      "ast": 0.1,
+      "stl": 0.66,
+      "blk": 0.56,
+      "tpm": 0.53,
+      "fg": 0.02,
+      "ft": 0.16
+     },
+     "value": 0.03,
+     "games_left": null,
+     "drop": {
+      "player_id": "4433287",
+      "name": "Brandon Miller",
+      "short": "B. Miller",
+      "team": "CHA",
+      "value": -0.3,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.2,
+     "delta": {
+      "pts": -0.39,
+      "reb": -0.01,
+      "ast": 0.21,
+      "stl": 0.91,
+      "blk": 0.46,
+      "tpm": 0.1,
+      "fg": 1.27,
+      "ft": 0.14
+     },
+     "center": false,
+     "waivers": true
+    },
+    {
+     "player_id": "4432194",
+     "name": "Day'Ron Sharpe",
+     "short": "D. Sharpe",
+     "team": "BKN",
+     "gp": 5,
+     "min": 29.4,
+     "avg": {
+      "pts": 9.6,
+      "reb": 8.6,
+      "ast": 4.2,
+      "stl": 2.0,
+      "blk": 1.2,
+      "tpm": 0.2
+     },
+     "fg_pct": 0.6,
+     "ft_pct": 0.8333333333333334,
+     "z": {
+      "pts": -0.78,
+      "reb": 0.88,
+      "ast": 0.11,
+      "stl": 0.81,
+      "blk": 0.59,
+      "tpm": -0.97,
+      "fg": 0.52,
+      "ft": 0.04
+     },
+     "value": 0.08,
+     "games_left": null,
+     "drop": {
+      "player_id": "4433287",
+      "name": "Brandon Miller",
+      "short": "B. Miller",
+      "team": "CHA",
+      "value": -0.3,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.19,
+     "delta": {
+      "pts": -0.76,
+      "reb": 1.31,
+      "ast": 0.34,
+      "stl": 0.84,
+      "blk": 0.74,
+      "tpm": -1.17,
+      "fg": 1.83,
+      "ft": -0.06
+     },
+     "center": true,
+     "waivers": true
+    }
+   ],
+   "profile": {
+    "rank": {
+     "pts": 2,
+     "reb": 5,
+     "ast": 5,
+     "stl": 7,
+     "blk": 2,
+     "tpm": 4,
+     "fg": 7,
+     "ft": 3
+    },
+    "n": 8,
+    "weight": {
+     "pts": 1.3,
+     "reb": 1.4,
+     "ast": 1.2,
+     "stl": 1.28,
+     "blk": 0.42,
+     "tpm": 1.19,
+     "fg": 0.2,
+     "ft": 1.0
+    },
+    "p_cat": {
+     "pts": 0.79,
+     "reb": 0.62,
+     "ast": 0.43,
+     "stl": 0.41,
+     "blk": 0.85,
+     "tpm": 0.68,
+     "fg": 0.27,
+     "ft": 0.6
+    },
+    "p_win": 0.69,
+    "status": {
+     "pts": "bilico",
+     "reb": "bilico",
+     "ast": "bilico",
+     "stl": "bilico",
+     "blk": "sicura",
+     "tpm": "bilico",
+     "fg": "punt",
+     "ft": "bilico"
+    }
+   },
+   "games_label": "",
+   "days": 14,
+   "centers": 1,
+   "max_centers": 4,
+   "positions_known": true
+  },
+  "AZZ": {
+   "picks": [
+    {
+     "player_id": "3913176",
+     "name": "Brandon Ingram",
+     "short": "B. Ingram",
+     "team": "LAC",
+     "gp": 4,
+     "min": 34.0,
+     "avg": {
+      "pts": 19.8,
+      "reb": 5.2,
+      "ast": 6.2,
+      "stl": 1.2,
+      "blk": 1.2,
+      "tpm": 2.0
+     },
+     "fg_pct": 0.45,
+     "ft_pct": 0.8947368421052632,
+     "z": {
+      "pts": 0.4,
+      "reb": -0.07,
+      "ast": 0.83,
+      "stl": 0.15,
+      "blk": 0.65,
+      "tpm": 0.12,
+      "fg": -0.18,
+      "ft": 0.53
+     },
+     "value": 0.2,
+     "games_left": null,
+     "drop": {
+      "player_id": "4397002",
+      "name": "Ayo Dosunmu",
+      "short": "A. Dosunmu",
+      "team": "MIN",
+      "value": -0.1,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.32,
+     "delta": {
+      "pts": 0.26,
+      "reb": 0.39,
+      "ast": 1.0,
+      "stl": -0.04,
+      "blk": 0.69,
+      "tpm": 0.04,
+      "fg": -0.34,
+      "ft": 0.42
+     },
+     "center": false,
+     "waivers": true
+    },
+    {
+     "player_id": "4397189",
+     "name": "Jalen Smith",
+     "short": "J. Smith",
+     "team": "CHI",
+     "gp": 5,
+     "min": 25.8,
+     "avg": {
+      "pts": 12.8,
+      "reb": 7.4,
+      "ast": 2.6,
+      "stl": 0.2,
+      "blk": 0.8,
+      "tpm": 2.6
+     },
+     "fg_pct": 0.4489795918367347,
+     "ft_pct": 0.7,
+     "z": {
+      "pts": -0.41,
+      "reb": 0.54,
+      "ast": -0.45,
+      "stl": -0.79,
+      "blk": 0.17,
+      "tpm": 0.49,
+      "fg": -0.12,
+      "ft": -0.25
+     },
+     "value": -0.06,
+     "games_left": null,
+     "drop": {
+      "player_id": "4397002",
+      "name": "Ayo Dosunmu",
+      "short": "A. Dosunmu",
+      "team": "MIN",
+      "value": -0.1,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.15,
+     "delta": {
+      "pts": -0.44,
+      "reb": 0.99,
+      "ast": -0.17,
+      "stl": -0.79,
+      "blk": 0.5,
+      "tpm": 0.45,
+      "fg": 0.06,
+      "ft": -0.24
+     },
+     "center": false,
+     "waivers": true
+    },
+    {
+     "player_id": "4395702",
+     "name": "Isaiah Joe",
+     "short": "I. Joe",
+     "team": "DET",
+     "gp": 5,
+     "min": 32.6,
+     "avg": {
+      "pts": 17.8,
+      "reb": 3.2,
+      "ast": 4.6,
+      "stl": 2.6,
+      "blk": 0.4,
+      "tpm": 3.8
+     },
+     "fg_pct": 0.4603174603174603,
+     "ft_pct": 0.923076923076923,
+     "z": {
+      "pts": 0.17,
+      "reb": -0.65,
+      "ast": 0.25,
+      "stl": 1.35,
+      "blk": -0.25,
+      "tpm": 1.21,
+      "fg": -0.07,
+      "ft": 0.38
+     },
+     "value": 0.14,
+     "games_left": null,
+     "drop": {
+      "player_id": "4397002",
+      "name": "Ayo Dosunmu",
+      "short": "A. Dosunmu",
+      "team": "MIN",
+      "value": -0.1,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.15,
+     "delta": {
+      "pts": -0.04,
+      "reb": -0.3,
+      "ast": 0.29,
+      "stl": 0.82,
+      "blk": -0.05,
+      "tpm": 1.08,
+      "fg": -0.08,
+      "ft": 0.22
+     },
+     "center": false,
+     "waivers": true
+    },
+    {
+     "player_id": "3155526",
+     "name": "Dillon Brooks",
+     "short": "D. Brooks",
+     "team": "PHX",
+     "gp": 5,
+     "min": 31.6,
+     "avg": {
+      "pts": 24.6,
+      "reb": 2.8,
+      "ast": 1.0,
+      "stl": 0.2,
+      "blk": 0.0,
+      "tpm": 3.0
+     },
+     "fg_pct": 0.6049382716049383,
+     "ft_pct": 0.9090909090909091,
+     "z": {
+      "pts": 0.96,
+      "reb": -0.77,
+      "ast": -1.01,
+      "stl": -0.79,
+      "blk": -0.67,
+      "tpm": 0.73,
+      "fg": 1.24,
+      "ft": 0.28
+     },
+     "value": -0.1,
+     "games_left": null,
+     "drop": {
+      "player_id": "4397002",
+      "name": "Ayo Dosunmu",
+      "short": "A. Dosunmu",
+      "team": "MIN",
+      "value": -0.1,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.13,
+     "delta": {
+      "pts": 0.54,
+      "reb": -0.24,
+      "ast": -0.5,
+      "stl": -0.82,
+      "blk": -0.37,
+      "tpm": 0.57,
+      "fg": 0.82,
+      "ft": 0.04
+     },
+     "center": false,
+     "waivers": true
+    }
+   ],
+   "profile": {
+    "rank": {
+     "pts": 4,
+     "reb": 4,
+     "ast": 7,
+     "stl": 8,
+     "blk": 3,
+     "tpm": 2,
+     "fg": 4,
+     "ft": 4
+    },
+    "n": 8,
+    "weight": {
+     "pts": 1.42,
+     "reb": 1.36,
+     "ast": 1.07,
+     "stl": 0.15,
+     "blk": 0.87,
+     "tpm": 1.05,
+     "fg": 1.18,
+     "ft": 0.91
+    },
+    "p_cat": {
+     "pts": 0.57,
+     "reb": 0.65,
+     "ast": 0.32,
+     "stl": 0.16,
+     "blk": 0.68,
+     "tpm": 0.76,
+     "fg": 0.55,
+     "ft": 0.54
+    },
+    "p_win": 0.57,
+    "status": {
+     "pts": "bilico",
+     "reb": "bilico",
+     "ast": "bilico",
+     "stl": "punt",
+     "blk": "bilico",
+     "tpm": "bilico",
+     "fg": "bilico",
+     "ft": "bilico"
+    }
+   },
+   "games_label": "",
+   "days": 14,
+   "centers": 4,
+   "max_centers": 4,
+   "positions_known": true
+  },
+  "EET": {
+   "picks": [
+    {
+     "player_id": "4432194",
+     "name": "Day'Ron Sharpe",
+     "short": "D. Sharpe",
+     "team": "BKN",
+     "gp": 5,
+     "min": 29.4,
+     "avg": {
+      "pts": 9.6,
+      "reb": 8.6,
+      "ast": 4.2,
+      "stl": 2.0,
+      "blk": 1.2,
+      "tpm": 0.2
+     },
+     "fg_pct": 0.6,
+     "ft_pct": 0.8333333333333334,
+     "z": {
+      "pts": -0.78,
+      "reb": 0.88,
+      "ast": 0.11,
+      "stl": 0.81,
+      "blk": 0.59,
+      "tpm": -0.97,
+      "fg": 0.52,
+      "ft": 0.04
+     },
+     "value": 0.08,
+     "games_left": null,
+     "drop": {
+      "player_id": "3907498",
+      "name": "Matisse Thybulle",
+      "short": "M. Thybulle",
+      "team": "LAL",
+      "value": -0.3,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.51,
+     "delta": {
+      "pts": 0.31,
+      "reb": 1.54,
+      "ast": 1.1,
+      "stl": -0.26,
+      "blk": 0.65,
+      "tpm": -0.59,
+      "fg": 0.45,
+      "ft": -0.14
+     },
+     "center": true,
+     "waivers": true
+    },
+    {
+     "player_id": "3913176",
+     "name": "Brandon Ingram",
+     "short": "B. Ingram",
+     "team": "LAC",
+     "gp": 4,
+     "min": 34.0,
+     "avg": {
+      "pts": 19.8,
+      "reb": 5.2,
+      "ast": 6.2,
+      "stl": 1.2,
+      "blk": 1.2,
+      "tpm": 2.0
+     },
+     "fg_pct": 0.45,
+     "ft_pct": 0.8947368421052632,
+     "z": {
+      "pts": 0.4,
+      "reb": -0.07,
+      "ast": 0.83,
+      "stl": 0.15,
+      "blk": 0.65,
+      "tpm": 0.12,
+      "fg": -0.18,
+      "ft": 0.53
+     },
+     "value": 0.2,
+     "games_left": null,
+     "drop": {
+      "player_id": "3907498",
+      "name": "Matisse Thybulle",
+      "short": "M. Thybulle",
+      "team": "LAL",
+      "value": -0.3,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.5,
+     "delta": {
+      "pts": 1.45,
+      "reb": 0.71,
+      "ast": 1.68,
+      "stl": -0.69,
+      "blk": 0.47,
+      "tpm": 0.34,
+      "fg": -0.34,
+      "ft": 0.37
+     },
+     "center": false,
+     "waivers": true
+    },
+    {
+     "player_id": "4278049",
+     "name": "Daniel Gafford",
+     "short": "D. Gafford",
+     "team": "DAL",
+     "gp": 4,
+     "min": 28.8,
+     "avg": {
+      "pts": 15.2,
+      "reb": 7.2,
+      "ast": 2.2,
+      "stl": 2.2,
+      "blk": 1.5,
+      "tpm": 1.2
+     },
+     "fg_pct": 0.6666666666666666,
+     "ft_pct": 0.5714285714285714,
+     "z": {
+      "pts": -0.12,
+      "reb": 0.49,
+      "ast": -0.57,
+      "stl": 1.04,
+      "blk": 0.91,
+      "tpm": -0.33,
+      "fg": 1.0,
+      "ft": -0.98
+     },
+     "value": 0.06,
+     "games_left": null,
+     "drop": {
+      "player_id": "3907498",
+      "name": "Matisse Thybulle",
+      "short": "M. Thybulle",
+      "team": "LAL",
+      "value": -0.3,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.42,
+     "delta": {
+      "pts": 0.75,
+      "reb": 1.1,
+      "ast": 0.41,
+      "stl": -0.2,
+      "blk": 1.0,
+      "tpm": -0.21,
+      "fg": 0.9,
+      "ft": -0.91
+     },
+     "center": true,
+     "waivers": true
+    },
+    {
+     "player_id": "4395702",
+     "name": "Isaiah Joe",
+     "short": "I. Joe",
+     "team": "DET",
+     "gp": 5,
+     "min": 32.6,
+     "avg": {
+      "pts": 17.8,
+      "reb": 3.2,
+      "ast": 4.6,
+      "stl": 2.6,
+      "blk": 0.4,
+      "tpm": 3.8
+     },
+     "fg_pct": 0.4603174603174603,
+     "ft_pct": 0.923076923076923,
+     "z": {
+      "pts": 0.17,
+      "reb": -0.65,
+      "ast": 0.25,
+      "stl": 1.35,
+      "blk": -0.25,
+      "tpm": 1.21,
+      "fg": -0.07,
+      "ft": 0.38
+     },
+     "value": 0.14,
+     "games_left": null,
+     "drop": {
+      "player_id": "3907498",
+      "name": "Matisse Thybulle",
+      "short": "M. Thybulle",
+      "team": "LAL",
+      "value": -0.3,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.38,
+     "delta": {
+      "pts": 1.15,
+      "reb": 0.02,
+      "ast": 0.98,
+      "stl": 0.17,
+      "blk": -0.27,
+      "tpm": 1.37,
+      "fg": -0.08,
+      "ft": 0.17
+     },
+     "center": false,
+     "waivers": true
+    }
+   ],
+   "profile": {
+    "rank": {
+     "pts": 5,
+     "reb": 3,
+     "ast": 4,
+     "stl": 3,
+     "blk": 1,
+     "tpm": 8,
+     "fg": 3,
+     "ft": 6
+    },
+    "n": 8,
+    "weight": {
+     "pts": 1.38,
+     "reb": 1.36,
+     "ast": 1.19,
+     "stl": 1.5,
+     "blk": 0.31,
+     "tpm": 0.05,
+     "fg": 1.3,
+     "ft": 0.92
+    },
+    "p_cat": {
+     "pts": 0.52,
+     "reb": 0.7,
+     "ast": 0.51,
+     "stl": 0.61,
+     "blk": 0.91,
+     "tpm": 0.03,
+     "fg": 0.6,
+     "ft": 0.41
+    },
+    "p_win": 0.59,
+    "status": {
+     "pts": "bilico",
+     "reb": "bilico",
+     "ast": "bilico",
+     "stl": "bilico",
+     "blk": "sicura",
+     "tpm": "punt",
+     "fg": "bilico",
+     "ft": "bilico"
+    }
+   },
+   "games_label": "",
+   "days": 14,
+   "centers": 3,
+   "max_centers": 4,
+   "positions_known": true
+  },
+  "FCRB": {
+   "picks": [
+    {
+     "player_id": "4395702",
+     "name": "Isaiah Joe",
+     "short": "I. Joe",
+     "team": "DET",
+     "gp": 5,
+     "min": 32.6,
+     "avg": {
+      "pts": 17.8,
+      "reb": 3.2,
+      "ast": 4.6,
+      "stl": 2.6,
+      "blk": 0.4,
+      "tpm": 3.8
+     },
+     "fg_pct": 0.4603174603174603,
+     "ft_pct": 0.923076923076923,
+     "z": {
+      "pts": 0.17,
+      "reb": -0.65,
+      "ast": 0.25,
+      "stl": 1.35,
+      "blk": -0.25,
+      "tpm": 1.21,
+      "fg": -0.07,
+      "ft": 0.38
+     },
+     "value": 0.14,
+     "games_left": null,
+     "drop": {
+      "player_id": "3032976",
+      "name": "Rudy Gobert",
+      "short": "R. Gobert",
+      "team": "MIN",
+      "value": -0.46,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.91,
+     "delta": {
+      "pts": 0.69,
+      "reb": -2.17,
+      "ast": 0.65,
+      "stl": 1.58,
+      "blk": -0.68,
+      "tpm": 2.11,
+      "fg": -0.29,
+      "ft": 2.87
+     },
+     "center": false,
+     "waivers": true
+    },
+    {
+     "player_id": "4395630",
+     "name": "Devin Vassell",
+     "short": "D. Vassell",
+     "team": "SA",
+     "gp": 6,
+     "min": 31.7,
+     "avg": {
+      "pts": 13.0,
+      "reb": 3.3,
+      "ast": 4.2,
+      "stl": 1.8,
+      "blk": 1.2,
+      "tpm": 2.7
+     },
+     "fg_pct": 0.47368421052631576,
+     "ft_pct": 0.8888888888888888,
+     "z": {
+      "pts": -0.39,
+      "reb": -0.62,
+      "ast": 0.1,
+      "stl": 0.66,
+      "blk": 0.56,
+      "tpm": 0.53,
+      "fg": 0.02,
+      "ft": 0.16
+     },
+     "value": 0.03,
+     "games_left": null,
+     "drop": {
+      "player_id": "3032976",
+      "name": "Rudy Gobert",
+      "short": "R. Gobert",
+      "team": "MIN",
+      "value": -0.46,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.66,
+     "delta": {
+      "pts": 0.22,
+      "reb": -1.98,
+      "ast": 0.63,
+      "stl": 1.22,
+      "blk": -0.05,
+      "tpm": 1.42,
+      "fg": -0.32,
+      "ft": 2.76
+     },
+     "center": false,
+     "waivers": true
+    },
+    {
+     "player_id": "4592492",
+     "name": "Bones Hyland",
+     "short": "B. Hyland",
+     "team": "MIN",
+     "gp": 5,
+     "min": 24.8,
+     "avg": {
+      "pts": 20.2,
+      "reb": 3.8,
+      "ast": 4.0,
+      "stl": 1.0,
+      "blk": 0.2,
+      "tpm": 4.6
+     },
+     "fg_pct": 0.47826086956521735,
+     "ft_pct": 0.7499999999999999,
+     "z": {
+      "pts": 0.45,
+      "reb": -0.48,
+      "ast": 0.04,
+      "stl": -0.08,
+      "blk": -0.46,
+      "tpm": 1.7,
+      "fg": 0.06,
+      "ft": -0.2
+     },
+     "value": -0.02,
+     "games_left": null,
+     "drop": {
+      "player_id": "3032976",
+      "name": "Rudy Gobert",
+      "short": "R. Gobert",
+      "team": "MIN",
+      "value": -0.46,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.66,
+     "delta": {
+      "pts": 0.73,
+      "reb": -2.12,
+      "ast": 0.61,
+      "stl": 0.47,
+      "blk": -0.77,
+      "tpm": 2.26,
+      "fg": -0.17,
+      "ft": 2.46
+     },
+     "center": false,
+     "waivers": true
+    },
+    {
+     "player_id": "4278049",
+     "name": "Daniel Gafford",
+     "short": "D. Gafford",
+     "team": "DAL",
+     "gp": 4,
+     "min": 28.8,
+     "avg": {
+      "pts": 15.2,
+      "reb": 7.2,
+      "ast": 2.2,
+      "stl": 2.2,
+      "blk": 1.5,
+      "tpm": 1.2
+     },
+     "fg_pct": 0.6666666666666666,
+     "ft_pct": 0.5714285714285714,
+     "z": {
+      "pts": -0.12,
+      "reb": 0.49,
+      "ast": -0.57,
+      "stl": 1.04,
+      "blk": 0.91,
+      "tpm": -0.33,
+      "fg": 1.0,
+      "ft": -0.98
+     },
+     "value": 0.06,
+     "games_left": null,
+     "drop": {
+      "player_id": "3032976",
+      "name": "Rudy Gobert",
+      "short": "R. Gobert",
+      "team": "MIN",
+      "value": -0.46,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.62,
+     "delta": {
+      "pts": 0.29,
+      "reb": -1.09,
+      "ast": 0.08,
+      "stl": 1.21,
+      "blk": 0.59,
+      "tpm": 0.53,
+      "fg": 0.7,
+      "ft": 1.78
+     },
+     "center": true,
+     "waivers": true
+    }
+   ],
+   "profile": {
+    "rank": {
+     "pts": 8,
+     "reb": 6,
+     "ast": 3,
+     "stl": 5,
+     "blk": 6,
+     "tpm": 5,
+     "fg": 2,
+     "ft": 7
+    },
+    "n": 8,
+    "weight": {
+     "pts": 0.34,
+     "reb": 0.33,
+     "ast": 1.37,
+     "stl": 2.05,
+     "blk": 0.31,
+     "tpm": 1.74,
+     "fg": 1.66,
+     "ft": 0.21
+    },
+    "p_cat": {
+     "pts": 0.15,
+     "reb": 0.24,
+     "ast": 0.56,
+     "stl": 0.46,
+     "blk": 0.24,
+     "tpm": 0.37,
+     "fg": 0.63,
+     "ft": 0.17
+    },
+    "p_win": 0.16,
+    "status": {
+     "pts": "punt",
+     "reb": "punt",
+     "ast": "bilico",
+     "stl": "bilico",
+     "blk": "punt",
+     "tpm": "bilico",
+     "fg": "bilico",
+     "ft": "punt"
+    }
+   },
+   "games_label": "",
+   "days": 14,
+   "centers": 3,
+   "max_centers": 4,
+   "positions_known": true
+  },
+  "JAPO": {
+   "picks": [
+    {
+     "player_id": "4395702",
+     "name": "Isaiah Joe",
+     "short": "I. Joe",
+     "team": "DET",
+     "gp": 5,
+     "min": 32.6,
+     "avg": {
+      "pts": 17.8,
+      "reb": 3.2,
+      "ast": 4.6,
+      "stl": 2.6,
+      "blk": 0.4,
+      "tpm": 3.8
+     },
+     "fg_pct": 0.4603174603174603,
+     "ft_pct": 0.923076923076923,
+     "z": {
+      "pts": 0.17,
+      "reb": -0.65,
+      "ast": 0.25,
+      "stl": 1.35,
+      "blk": -0.25,
+      "tpm": 1.21,
+      "fg": -0.07,
+      "ft": 0.38
+     },
+     "value": 0.14,
+     "games_left": null,
+     "drop": {
+      "player_id": "4066320",
+      "name": "Desmond Bane",
+      "short": "D. Bane",
+      "team": "ORL",
+      "value": -0.0,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.45,
+     "delta": {
+      "pts": -0.27,
+      "reb": -0.14,
+      "ast": 0.33,
+      "stl": 1.24,
+      "blk": -0.08,
+      "tpm": -0.35,
+      "fg": 0.47,
+      "ft": -0.05
+     },
+     "center": false,
+     "waivers": true
+    },
+    {
+     "player_id": "4432194",
+     "name": "Day'Ron Sharpe",
+     "short": "D. Sharpe",
+     "team": "BKN",
+     "gp": 5,
+     "min": 29.4,
+     "avg": {
+      "pts": 9.6,
+      "reb": 8.6,
+      "ast": 4.2,
+      "stl": 2.0,
+      "blk": 1.2,
+      "tpm": 0.2
+     },
+     "fg_pct": 0.6,
+     "ft_pct": 0.8333333333333334,
+     "z": {
+      "pts": -0.78,
+      "reb": 0.88,
+      "ast": 0.11,
+      "stl": 0.81,
+      "blk": 0.59,
+      "tpm": -0.97,
+      "fg": 0.52,
+      "ft": 0.04
+     },
+     "value": 0.08,
+     "games_left": null,
+     "drop": {
+      "player_id": "4277847",
+      "name": "Wendell Carter Jr.",
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "value": -0.1,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.33,
+     "delta": {
+      "pts": -0.42,
+      "reb": -0.16,
+      "ast": 0.81,
+      "stl": 0.63,
+      "blk": 0.27,
+      "tpm": -0.29,
+      "fg": -0.16,
+      "ft": 0.76
+     },
+     "center": true,
+     "waivers": true
+    },
+    {
+     "player_id": "4395630",
+     "name": "Devin Vassell",
+     "short": "D. Vassell",
+     "team": "SA",
+     "gp": 6,
+     "min": 31.7,
+     "avg": {
+      "pts": 13.0,
+      "reb": 3.3,
+      "ast": 4.2,
+      "stl": 1.8,
+      "blk": 1.2,
+      "tpm": 2.7
+     },
+     "fg_pct": 0.47368421052631576,
+     "ft_pct": 0.8888888888888888,
+     "z": {
+      "pts": -0.39,
+      "reb": -0.62,
+      "ast": 0.1,
+      "stl": 0.66,
+      "blk": 0.56,
+      "tpm": 0.53,
+      "fg": 0.02,
+      "ft": 0.16
+     },
+     "value": 0.03,
+     "games_left": null,
+     "drop": {
+      "player_id": "4066320",
+      "name": "Desmond Bane",
+      "short": "D. Bane",
+      "team": "ORL",
+      "value": -0.0,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.3,
+     "delta": {
+      "pts": -0.74,
+      "reb": 0.05,
+      "ast": 0.31,
+      "stl": 0.88,
+      "blk": 0.55,
+      "tpm": -1.03,
+      "fg": 0.44,
+      "ft": -0.16
+     },
+     "center": false,
+     "waivers": true
+    },
+    {
+     "player_id": "4278049",
+     "name": "Daniel Gafford",
+     "short": "D. Gafford",
+     "team": "DAL",
+     "gp": 4,
+     "min": 28.8,
+     "avg": {
+      "pts": 15.2,
+      "reb": 7.2,
+      "ast": 2.2,
+      "stl": 2.2,
+      "blk": 1.5,
+      "tpm": 1.2
+     },
+     "fg_pct": 0.6666666666666666,
+     "ft_pct": 0.5714285714285714,
+     "z": {
+      "pts": -0.12,
+      "reb": 0.49,
+      "ast": -0.57,
+      "stl": 1.04,
+      "blk": 0.91,
+      "tpm": -0.33,
+      "fg": 1.0,
+      "ft": -0.98
+     },
+     "value": 0.06,
+     "games_left": null,
+     "drop": {
+      "player_id": "4277847",
+      "name": "Wendell Carter Jr.",
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "value": -0.1,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.28,
+     "delta": {
+      "pts": 0.02,
+      "reb": -0.6,
+      "ast": 0.13,
+      "stl": 0.68,
+      "blk": 0.63,
+      "tpm": 0.09,
+      "fg": 0.3,
+      "ft": -0.01
+     },
+     "center": true,
+     "waivers": true
+    }
+   ],
+   "profile": {
+    "rank": {
+     "pts": 7,
+     "reb": 7,
+     "ast": 2,
+     "stl": 6,
+     "blk": 7,
+     "tpm": 7,
+     "fg": 6,
+     "ft": 5
+    },
+    "n": 8,
+    "weight": {
+     "pts": 0.38,
+     "reb": 0.29,
+     "ast": 0.61,
+     "stl": 2.22,
+     "blk": 0.3,
+     "tpm": 0.33,
+     "fg": 2.15,
+     "ft": 1.71
+    },
+    "p_cat": {
+     "pts": 0.17,
+     "reb": 0.18,
+     "ast": 0.88,
+     "stl": 0.44,
+     "blk": 0.2,
+     "tpm": 0.26,
+     "fg": 0.43,
+     "ft": 0.47
+    },
+    "p_win": 0.21,
+    "status": {
+     "pts": "punt",
+     "reb": "punt",
+     "ast": "sicura",
+     "stl": "bilico",
+     "blk": "punt",
+     "tpm": "punt",
+     "fg": "bilico",
+     "ft": "bilico"
+    }
+   },
+   "games_label": "",
+   "days": 14,
+   "centers": 4,
+   "max_centers": 4,
+   "positions_known": true
+  },
+  "LLT": {
+   "picks": [
+    {
+     "player_id": "4278049",
+     "name": "Daniel Gafford",
+     "short": "D. Gafford",
+     "team": "DAL",
+     "gp": 4,
+     "min": 28.8,
+     "avg": {
+      "pts": 15.2,
+      "reb": 7.2,
+      "ast": 2.2,
+      "stl": 2.2,
+      "blk": 1.5,
+      "tpm": 1.2
+     },
+     "fg_pct": 0.6666666666666666,
+     "ft_pct": 0.5714285714285714,
+     "z": {
+      "pts": -0.12,
+      "reb": 0.49,
+      "ast": -0.57,
+      "stl": 1.04,
+      "blk": 0.91,
+      "tpm": -0.33,
+      "fg": 1.0,
+      "ft": -0.98
+     },
+     "value": 0.06,
+     "games_left": null,
+     "drop": {
+      "player_id": "4395712",
+      "name": "Andrew Nembhard",
+      "short": "A. Nembhard",
+      "team": "IND",
+      "value": -0.28,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.7,
+     "delta": {
+      "pts": 0.43,
+      "reb": 1.29,
+      "ast": -1.77,
+      "stl": 0.52,
+      "blk": 1.29,
+      "tpm": -0.22,
+      "fg": 1.74,
+      "ft": -0.6
+     },
+     "center": true,
+     "waivers": true
+    },
+    {
+     "player_id": "4395702",
+     "name": "Isaiah Joe",
+     "short": "I. Joe",
+     "team": "DET",
+     "gp": 5,
+     "min": 32.6,
+     "avg": {
+      "pts": 17.8,
+      "reb": 3.2,
+      "ast": 4.6,
+      "stl": 2.6,
+      "blk": 0.4,
+      "tpm": 3.8
+     },
+     "fg_pct": 0.4603174603174603,
+     "ft_pct": 0.923076923076923,
+     "z": {
+      "pts": 0.17,
+      "reb": -0.65,
+      "ast": 0.25,
+      "stl": 1.35,
+      "blk": -0.25,
+      "tpm": 1.21,
+      "fg": -0.07,
+      "ft": 0.38
+     },
+     "value": 0.14,
+     "games_left": null,
+     "drop": {
+      "player_id": "4395712",
+      "name": "Andrew Nembhard",
+      "short": "A. Nembhard",
+      "team": "IND",
+      "value": -0.28,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.66,
+     "delta": {
+      "pts": 0.84,
+      "reb": 0.21,
+      "ast": -1.2,
+      "stl": 0.9,
+      "blk": 0.01,
+      "tpm": 1.36,
+      "fg": 0.75,
+      "ft": 0.49
+     },
+     "center": false,
+     "waivers": true
+    },
+    {
+     "player_id": "3913176",
+     "name": "Brandon Ingram",
+     "short": "B. Ingram",
+     "team": "LAC",
+     "gp": 4,
+     "min": 34.0,
+     "avg": {
+      "pts": 19.8,
+      "reb": 5.2,
+      "ast": 6.2,
+      "stl": 1.2,
+      "blk": 1.2,
+      "tpm": 2.0
+     },
+     "fg_pct": 0.45,
+     "ft_pct": 0.8947368421052632,
+     "z": {
+      "pts": 0.4,
+      "reb": -0.07,
+      "ast": 0.83,
+      "stl": 0.15,
+      "blk": 0.65,
+      "tpm": 0.12,
+      "fg": -0.18,
+      "ft": 0.53
+     },
+     "value": 0.2,
+     "games_left": null,
+     "drop": {
+      "player_id": "4395712",
+      "name": "Andrew Nembhard",
+      "short": "A. Nembhard",
+      "team": "IND",
+      "value": -0.28,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.61,
+     "delta": {
+      "pts": 1.13,
+      "reb": 0.91,
+      "ast": -0.5,
+      "stl": 0.04,
+      "blk": 0.75,
+      "tpm": 0.32,
+      "fg": 0.49,
+      "ft": 0.68
+     },
+     "center": false,
+     "waivers": true
+    },
+    {
+     "player_id": "5041955",
+     "name": "Darryn Peterson",
+     "short": "D. Peterson",
+     "team": "UTAH",
+     "gp": 5,
+     "min": 34.8,
+     "avg": {
+      "pts": 17.4,
+      "reb": 3.2,
+      "ast": 4.0,
+      "stl": 1.8,
+      "blk": 1.8,
+      "tpm": 1.4
+     },
+     "fg_pct": 0.47457627118644063,
+     "ft_pct": 0.7499999999999999,
+     "z": {
+      "pts": 0.13,
+      "reb": -0.65,
+      "ast": 0.04,
+      "stl": 0.64,
+      "blk": 1.22,
+      "tpm": -0.24,
+      "fg": 0.03,
+      "ft": -0.41
+     },
+     "value": 0.04,
+     "games_left": null,
+     "drop": {
+      "player_id": "4395712",
+      "name": "Andrew Nembhard",
+      "short": "A. Nembhard",
+      "team": "IND",
+      "value": -0.28,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.57,
+     "delta": {
+      "pts": 0.88,
+      "reb": 0.42,
+      "ast": -1.14,
+      "stl": 0.37,
+      "blk": 1.17,
+      "tpm": 0.17,
+      "fg": 0.7,
+      "ft": -0.05
+     },
+     "center": false,
+     "waivers": true
+    }
+   ],
+   "profile": {
+    "rank": {
+     "pts": 3,
+     "reb": 1,
+     "ast": 8,
+     "stl": 4,
+     "blk": 4,
+     "tpm": 3,
+     "fg": 1,
+     "ft": 8
+    },
+    "n": 8,
+    "weight": {
+     "pts": 1.59,
+     "reb": 1.52,
+     "ast": 0.1,
+     "stl": 1.57,
+     "blk": 1.22,
+     "tpm": 1.36,
+     "fg": 0.59,
+     "ft": 0.05
+    },
+    "p_cat": {
+     "pts": 0.74,
+     "reb": 0.77,
+     "ast": 0.04,
+     "stl": 0.55,
+     "blk": 0.51,
+     "tpm": 0.74,
+     "fg": 0.86,
+     "ft": 0.05
+    },
+    "p_win": 0.59,
+    "status": {
+     "pts": "bilico",
+     "reb": "bilico",
+     "ast": "punt",
+     "stl": "bilico",
+     "blk": "bilico",
+     "tpm": "bilico",
+     "fg": "sicura",
+     "ft": "punt"
+    }
+   },
+   "games_label": "",
+   "days": 14,
+   "centers": 2,
+   "max_centers": 4,
+   "positions_known": true
+  },
+  "CANI": {
+   "picks": [
+    {
+     "player_id": "4395702",
+     "name": "Isaiah Joe",
+     "short": "I. Joe",
+     "team": "DET",
+     "gp": 5,
+     "min": 32.6,
+     "avg": {
+      "pts": 17.8,
+      "reb": 3.2,
+      "ast": 4.6,
+      "stl": 2.6,
+      "blk": 0.4,
+      "tpm": 3.8
+     },
+     "fg_pct": 0.4603174603174603,
+     "ft_pct": 0.923076923076923,
+     "z": {
+      "pts": 0.17,
+      "reb": -0.65,
+      "ast": 0.25,
+      "stl": 1.35,
+      "blk": -0.25,
+      "tpm": 1.21,
+      "fg": -0.07,
+      "ft": 0.38
+     },
+     "value": 0.14,
+     "games_left": null,
+     "drop": {
+      "player_id": "4432848",
+      "name": "Jaime Jaquez Jr.",
+      "short": "J. Jaquez Jr.",
+      "team": "MIL",
+      "value": -0.27,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.55,
+     "delta": {
+      "pts": 0.26,
+      "reb": -0.8,
+      "ast": 0.14,
+      "stl": 1.52,
+      "blk": 0.31,
+      "tpm": 1.36,
+      "fg": -0.2,
+      "ft": 0.68
+     },
+     "center": false,
+     "waivers": true
+    },
+    {
+     "player_id": "3913176",
+     "name": "Brandon Ingram",
+     "short": "B. Ingram",
+     "team": "LAC",
+     "gp": 4,
+     "min": 34.0,
+     "avg": {
+      "pts": 19.8,
+      "reb": 5.2,
+      "ast": 6.2,
+      "stl": 1.2,
+      "blk": 1.2,
+      "tpm": 2.0
+     },
+     "fg_pct": 0.45,
+     "ft_pct": 0.8947368421052632,
+     "z": {
+      "pts": 0.4,
+      "reb": -0.07,
+      "ast": 0.83,
+      "stl": 0.15,
+      "blk": 0.65,
+      "tpm": 0.12,
+      "fg": -0.18,
+      "ft": 0.53
+     },
+     "value": 0.2,
+     "games_left": null,
+     "drop": {
+      "player_id": "4432848",
+      "name": "Jaime Jaquez Jr.",
+      "short": "J. Jaquez Jr.",
+      "team": "MIL",
+      "value": -0.27,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.48,
+     "delta": {
+      "pts": 0.56,
+      "reb": -0.1,
+      "ast": 0.84,
+      "stl": 0.66,
+      "blk": 1.05,
+      "tpm": 0.32,
+      "fg": -0.46,
+      "ft": 0.88
+     },
+     "center": false,
+     "waivers": true
+    },
+    {
+     "player_id": "5041955",
+     "name": "Darryn Peterson",
+     "short": "D. Peterson",
+     "team": "UTAH",
+     "gp": 5,
+     "min": 34.8,
+     "avg": {
+      "pts": 17.4,
+      "reb": 3.2,
+      "ast": 4.0,
+      "stl": 1.8,
+      "blk": 1.8,
+      "tpm": 1.4
+     },
+     "fg_pct": 0.47457627118644063,
+     "ft_pct": 0.7499999999999999,
+     "z": {
+      "pts": 0.13,
+      "reb": -0.65,
+      "ast": 0.04,
+      "stl": 0.64,
+      "blk": 1.22,
+      "tpm": -0.24,
+      "fg": 0.03,
+      "ft": -0.41
+     },
+     "value": 0.04,
+     "games_left": null,
+     "drop": {
+      "player_id": "4432848",
+      "name": "Jaime Jaquez Jr.",
+      "short": "J. Jaquez Jr.",
+      "team": "MIL",
+      "value": -0.27,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.43,
+     "delta": {
+      "pts": 0.31,
+      "reb": -0.59,
+      "ast": 0.2,
+      "stl": 0.99,
+      "blk": 1.47,
+      "tpm": 0.17,
+      "fg": -0.25,
+      "ft": 0.15
+     },
+     "center": false,
+     "waivers": true
+    },
+    {
+     "player_id": "4278049",
+     "name": "Daniel Gafford",
+     "short": "D. Gafford",
+     "team": "DAL",
+     "gp": 4,
+     "min": 28.8,
+     "avg": {
+      "pts": 15.2,
+      "reb": 7.2,
+      "ast": 2.2,
+      "stl": 2.2,
+      "blk": 1.5,
+      "tpm": 1.2
+     },
+     "fg_pct": 0.6666666666666666,
+     "ft_pct": 0.5714285714285714,
+     "z": {
+      "pts": -0.12,
+      "reb": 0.49,
+      "ast": -0.57,
+      "stl": 1.04,
+      "blk": 0.91,
+      "tpm": -0.33,
+      "fg": 1.0,
+      "ft": -0.98
+     },
+     "value": 0.06,
+     "games_left": null,
+     "drop": {
+      "player_id": "4432848",
+      "name": "Jaime Jaquez Jr.",
+      "short": "J. Jaquez Jr.",
+      "team": "MIL",
+      "value": -0.27,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.41,
+     "delta": {
+      "pts": -0.14,
+      "reb": 0.28,
+      "ast": -0.43,
+      "stl": 1.15,
+      "blk": 1.59,
+      "tpm": -0.23,
+      "fg": 0.79,
+      "ft": -0.4
+     },
+     "center": true,
+     "waivers": true
+    }
+   ],
+   "profile": {
+    "rank": {
+     "pts": 1,
+     "reb": 8,
+     "ast": 6,
+     "stl": 2,
+     "blk": 5,
+     "tpm": 1,
+     "fg": 5,
+     "ft": 1
+    },
+    "n": 8,
+    "weight": {
+     "pts": 1.34,
+     "reb": 0.08,
+     "ast": 1.31,
+     "stl": 1.43,
+     "blk": 1.02,
+     "tpm": 1.11,
+     "fg": 1.38,
+     "ft": 0.31
+    },
+    "p_cat": {
+     "pts": 0.8,
+     "reb": 0.11,
+     "ast": 0.35,
+     "stl": 0.63,
+     "blk": 0.48,
+     "tpm": 0.81,
+     "fg": 0.55,
+     "ft": 0.93
+    },
+    "p_win": 0.7,
+    "status": {
+     "pts": "bilico",
+     "reb": "punt",
+     "ast": "bilico",
+     "stl": "bilico",
+     "blk": "bilico",
+     "tpm": "bilico",
+     "fg": "bilico",
+     "ft": "sicura"
+    }
+   },
+   "games_label": "",
+   "days": 14,
+   "centers": 3,
+   "max_centers": 4,
+   "positions_known": true
+  },
+  "TC": {
+   "picks": [
+    {
+     "player_id": "4395702",
+     "name": "Isaiah Joe",
+     "short": "I. Joe",
+     "team": "DET",
+     "gp": 5,
+     "min": 32.6,
+     "avg": {
+      "pts": 17.8,
+      "reb": 3.2,
+      "ast": 4.6,
+      "stl": 2.6,
+      "blk": 0.4,
+      "tpm": 3.8
+     },
+     "fg_pct": 0.4603174603174603,
+     "ft_pct": 0.923076923076923,
+     "z": {
+      "pts": 0.17,
+      "reb": -0.65,
+      "ast": 0.25,
+      "stl": 1.35,
+      "blk": -0.25,
+      "tpm": 1.21,
+      "fg": -0.07,
+      "ft": 0.38
+     },
+     "value": 0.14,
+     "games_left": null,
+     "drop": {
+      "player_id": "4683778",
+      "name": "Jared McCain",
+      "short": "J. McCain",
+      "team": "OKC",
+      "value": -0.25,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.5,
+     "delta": {
+      "pts": 0.12,
+      "reb": 0.06,
+      "ast": 0.82,
+      "stl": 1.21,
+      "blk": 0.12,
+      "tpm": 0.77,
+      "fg": -0.02,
+      "ft": 0.03
+     },
+     "center": false,
+     "waivers": true
+    },
+    {
+     "player_id": "4432194",
+     "name": "Day'Ron Sharpe",
+     "short": "D. Sharpe",
+     "team": "BKN",
+     "gp": 5,
+     "min": 29.4,
+     "avg": {
+      "pts": 9.6,
+      "reb": 8.6,
+      "ast": 4.2,
+      "stl": 2.0,
+      "blk": 1.2,
+      "tpm": 0.2
+     },
+     "fg_pct": 0.6,
+     "ft_pct": 0.8333333333333334,
+     "z": {
+      "pts": -0.78,
+      "reb": 0.88,
+      "ast": 0.11,
+      "stl": 0.81,
+      "blk": 0.59,
+      "tpm": -0.97,
+      "fg": 0.52,
+      "ft": 0.04
+     },
+     "value": 0.08,
+     "games_left": null,
+     "drop": {
+      "player_id": "4683778",
+      "name": "Jared McCain",
+      "short": "J. McCain",
+      "team": "OKC",
+      "value": -0.25,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.41,
+     "delta": {
+      "pts": -0.73,
+      "reb": 1.58,
+      "ast": 0.94,
+      "stl": 0.78,
+      "blk": 1.04,
+      "tpm": -1.19,
+      "fg": 0.51,
+      "ft": -0.28
+     },
+     "center": true,
+     "waivers": true
+    },
+    {
+     "player_id": "3913176",
+     "name": "Brandon Ingram",
+     "short": "B. Ingram",
+     "team": "LAC",
+     "gp": 4,
+     "min": 34.0,
+     "avg": {
+      "pts": 19.8,
+      "reb": 5.2,
+      "ast": 6.2,
+      "stl": 1.2,
+      "blk": 1.2,
+      "tpm": 2.0
+     },
+     "fg_pct": 0.45,
+     "ft_pct": 0.8947368421052632,
+     "z": {
+      "pts": 0.4,
+      "reb": -0.07,
+      "ast": 0.83,
+      "stl": 0.15,
+      "blk": 0.65,
+      "tpm": 0.12,
+      "fg": -0.18,
+      "ft": 0.53
+     },
+     "value": 0.2,
+     "games_left": null,
+     "drop": {
+      "player_id": "4683778",
+      "name": "Jared McCain",
+      "short": "J. McCain",
+      "team": "OKC",
+      "value": -0.25,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.39,
+     "delta": {
+      "pts": 0.41,
+      "reb": 0.75,
+      "ast": 1.52,
+      "stl": 0.35,
+      "blk": 0.86,
+      "tpm": -0.26,
+      "fg": -0.28,
+      "ft": 0.22
+     },
+     "center": false,
+     "waivers": true
+    },
+    {
+     "player_id": "4278078",
+     "name": "P.J. Washington",
+     "short": "P.J. Washington",
+     "team": "DAL",
+     "gp": 4,
+     "min": 33.0,
+     "avg": {
+      "pts": 15.8,
+      "reb": 7.0,
+      "ast": 1.0,
+      "stl": 1.0,
+      "blk": 0.2,
+      "tpm": 3.0
+     },
+     "fg_pct": 0.5116279069767442,
+     "ft_pct": 0.875,
+     "z": {
+      "pts": -0.07,
+      "reb": 0.42,
+      "ast": -1.01,
+      "stl": -0.08,
+      "blk": -0.41,
+      "tpm": 0.73,
+      "fg": 0.25,
+      "ft": 0.17
+     },
+     "value": -0.05,
+     "games_left": null,
+     "drop": {
+      "player_id": "4683778",
+      "name": "Jared McCain",
+      "short": "J. McCain",
+      "team": "OKC",
+      "value": -0.25,
+      "injury": "ACTIVE",
+      "games_left": null
+     },
+     "gain": 0.38,
+     "delta": {
+      "pts": -0.07,
+      "reb": 1.19,
+      "ast": -0.14,
+      "stl": 0.06,
+      "blk": 0.29,
+      "tpm": 0.31,
+      "fg": 0.15,
+      "ft": -0.22
+     },
+     "center": false,
+     "waivers": true
+    }
+   ],
+   "profile": {
+    "rank": {
+     "pts": 6,
+     "reb": 2,
+     "ast": 1,
+     "stl": 1,
+     "blk": 8,
+     "tpm": 6,
+     "fg": 8,
+     "ft": 2
+    },
+    "n": 8,
+    "weight": {
+     "pts": 0.36,
+     "reb": 2.26,
+     "ast": 0.43,
+     "stl": 1.84,
+     "blk": 0.17,
+     "tpm": 1.53,
+     "fg": 0.24,
+     "ft": 1.17
+    },
+    "p_cat": {
+     "pts": 0.26,
+     "reb": 0.72,
+     "ast": 0.92,
+     "stl": 0.73,
+     "blk": 0.12,
+     "tpm": 0.34,
+     "fg": 0.12,
+     "ft": 0.82
+    },
+    "p_win": 0.49,
+    "status": {
+     "pts": "punt",
+     "reb": "bilico",
+     "ast": "sicura",
+     "stl": "bilico",
+     "blk": "punt",
+     "tpm": "bilico",
+     "fg": "punt",
+     "ft": "bilico"
+    }
+   },
+   "games_label": "",
+   "days": 14,
+   "centers": 2,
+   "max_centers": 4,
+   "positions_known": true
+  }
+ },
+ "all": [
+  {
+   "player_id": "5104157",
+   "name": "Victor Wembanyama",
+   "short": "V. Wembanyama",
+   "team": "SA",
+   "opp": "BOS",
+   "min": 39,
+   "pts": 30,
+   "reb": 14,
+   "ast": 1,
+   "stl": 1,
+   "blk": 0,
+   "tpm": 2,
+   "tpa": 9,
+   "fgm": 12,
+   "fga": 22,
+   "ftm": 4,
+   "fta": 6,
+   "to": 1,
+   "value": 0.29,
+   "z": {
+    "pts": 1.59,
+    "reb": 2.41,
+    "ast": -1.01,
+    "stl": -0.08,
+    "blk": -0.67,
+    "tpm": 0.12,
+    "fg": 0.94,
+    "ft": -0.98
+   },
+   "c": {
+    "pts": "#5BD995",
+    "reb": "#33DF7D",
+    "ast": "#E18483",
+    "stl": "#C8C0C8",
+    "blk": "#D9989A",
+    "tpm": "#B6CBCA",
+    "fg": "#80D3AA",
+    "ft": "#E08685"
+   },
+   "s": {
+    "pts": "30",
+    "reb": "14",
+    "ast": "1",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "2",
+    "fg": "12/22",
+    "ft": "4/6"
+   },
+   "line": "30/14/1 1stl 2×3 · 12-22 FG, 4-6 FT",
+   "compact": "30/14/1 1s 2t 12-22",
+   "mine": false,
+   "fa": false,
+   "fteam": 3,
+   "qualified": true,
+   "rank": 1
+  },
+  {
+   "player_id": "4251",
+   "name": "Paul George",
+   "short": "P. George",
+   "team": "BOS",
+   "opp": "SA",
+   "min": 37,
+   "pts": 22,
+   "reb": 6,
+   "ast": 5,
+   "stl": 1,
+   "blk": 0,
+   "tpm": 4,
+   "tpa": 9,
+   "fgm": 8,
+   "fga": 17,
+   "ftm": 2,
+   "fta": 2,
+   "to": 1,
+   "value": 0.28,
+   "z": {
+    "pts": 0.66,
+    "reb": 0.14,
+    "ast": 0.39,
+    "stl": -0.08,
+    "blk": -0.67,
+    "tpm": 1.34,
+    "fg": -0.0,
+    "ft": 0.48
+   },
+   "c": {
+    "pts": "#90D1B4",
+    "reb": "#B5CBC9",
+    "ast": "#A2CEBE",
+    "stl": "#C8C0C8",
+    "blk": "#D9989A",
+    "tpm": "#69D79D",
+    "fg": "#C4C9D2",
+    "ft": "#9CCFBB"
+   },
+   "s": {
+    "pts": "22",
+    "reb": "6",
+    "ast": "5",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "4",
+    "fg": "8/17",
+    "ft": "2/2"
+   },
+   "line": "22/6/5 1stl 4×3 · 8-17 FG, 2-2 FT",
+   "compact": "22/6/5 1s 4t 8-17",
+   "mine": false,
+   "fa": false,
+   "fteam": 7,
+   "qualified": true,
+   "rank": 2
+  },
+  {
+   "player_id": "4593841",
+   "name": "Baylor Scheierman",
+   "short": "B. Scheierman",
+   "team": "BOS",
+   "opp": "SA",
+   "min": 28,
+   "pts": 14,
+   "reb": 10,
+   "ast": 2,
+   "stl": 1,
+   "blk": 1,
+   "tpm": 4,
+   "tpa": 7,
+   "fgm": 5,
+   "fga": 11,
+   "ftm": 0,
+   "fta": 0,
+   "to": 0,
+   "value": 0.24,
+   "z": {
+    "pts": -0.27,
+    "reb": 1.27,
+    "ast": -0.66,
+    "stl": -0.08,
+    "blk": 0.38,
+    "tpm": 1.34,
+    "fg": -0.1,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#CEB1B7",
+    "reb": "#6DD69F",
+    "ast": "#D8989A",
+    "stl": "#C8C0C8",
+    "blk": "#A3CEBE",
+    "tpm": "#69D79D",
+    "fg": "#C9BEC6",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "14",
+    "reb": "10",
+    "ast": "2",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "4",
+    "fg": "5/11",
+    "ft": "0/0"
+   },
+   "line": "14/10/2 1stl 1blk 4×3 · 5-11 FG, 0-0 FT",
+   "compact": "14/10/2 1s 1b 4t 5-11",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": true,
+   "rank": 3
+  },
+  {
+   "player_id": "3078576",
+   "name": "Derrick White",
+   "short": "D. White",
+   "team": "BOS",
+   "opp": "SA",
+   "min": 36,
+   "pts": 19,
+   "reb": 4,
+   "ast": 2,
+   "stl": 1,
+   "blk": 0,
+   "tpm": 4,
+   "tpa": 8,
+   "fgm": 5,
+   "fga": 13,
+   "ftm": 5,
+   "fta": 5,
+   "to": 0,
+   "value": 0.05,
+   "z": {
+    "pts": 0.31,
+    "reb": -0.43,
+    "ast": -0.66,
+    "stl": -0.08,
+    "blk": -0.67,
+    "tpm": 1.34,
+    "fg": -0.64,
+    "ft": 1.19
+   },
+   "c": {
+    "pts": "#A8CDC1",
+    "reb": "#D2A6AB",
+    "ast": "#D8989A",
+    "stl": "#C8C0C8",
+    "blk": "#D9989A",
+    "tpm": "#69D79D",
+    "fg": "#D8999C",
+    "ft": "#71D6A1"
+   },
+   "s": {
+    "pts": "19",
+    "reb": "4",
+    "ast": "2",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "4",
+    "fg": "5/13",
+    "ft": "5/5"
+   },
+   "line": "19/4/2 1stl 4×3 · 5-13 FG, 5-5 FT",
+   "compact": "19/4/2 1s 4t 5-13",
+   "mine": false,
+   "fa": false,
+   "fteam": 10,
+   "qualified": true,
+   "rank": 4
+  },
+  {
+   "player_id": "4065648",
+   "name": "Jayson Tatum",
+   "short": "J. Tatum",
+   "team": "BOS",
+   "opp": "SA",
+   "min": 41,
+   "pts": 14,
+   "reb": 18,
+   "ast": 7,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 0,
+   "tpa": 7,
+   "fgm": 5,
+   "fga": 21,
+   "ftm": 4,
+   "fta": 5,
+   "to": 1,
+   "value": -0.14,
+   "z": {
+    "pts": -0.27,
+    "reb": 3.54,
+    "ast": 1.09,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": -1.09,
+    "fg": -2.78,
+    "ft": -0.02
+   },
+   "c": {
+    "pts": "#CEB1B7",
+    "reb": "#2EE07A",
+    "ast": "#77D5A5",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#E2807F",
+    "fg": "#FF3B30",
+    "ft": "#C5C7CF"
+   },
+   "s": {
+    "pts": "14",
+    "reb": "18",
+    "ast": "7",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "5/21",
+    "ft": "4/5"
+   },
+   "line": "14/18/7 · 5-21 FG, 4-5 FT",
+   "compact": "14/18/7 5-21",
+   "mine": false,
+   "fa": false,
+   "fteam": 3,
+   "qualified": true,
+   "rank": 5
+  },
+  {
+   "player_id": "4395630",
+   "name": "Devin Vassell",
+   "short": "D. Vassell",
+   "team": "SA",
+   "opp": "BOS",
+   "min": 32,
+   "pts": 13,
+   "reb": 6,
+   "ast": 3,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 3,
+   "tpa": 6,
+   "fgm": 4,
+   "fga": 9,
+   "ftm": 2,
+   "fta": 3,
+   "to": 1,
+   "value": -0.26,
+   "z": {
+    "pts": -0.39,
+    "reb": 0.14,
+    "ast": -0.31,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": 0.73,
+    "fg": -0.13,
+    "ft": -0.49
+   },
+   "c": {
+    "pts": "#D1A9AE",
+    "reb": "#B5CBC9",
+    "ast": "#CFAEB4",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#8CD2B1",
+    "fg": "#CABBC2",
+    "ft": "#D4A2A6"
+   },
+   "s": {
+    "pts": "13",
+    "reb": "6",
+    "ast": "3",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "3",
+    "fg": "4/9",
+    "ft": "2/3"
+   },
+   "line": "13/6/3 3×3 · 4-9 FG, 2-3 FT",
+   "compact": "13/6/3 3t 4-9",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": true,
+   "rank": 6
+  },
+  {
+   "player_id": "5061568",
+   "name": "Carter Bryant",
+   "short": "C. Bryant",
+   "team": "SA",
+   "opp": "BOS",
+   "min": 22,
+   "pts": 7,
+   "reb": 3,
+   "ast": 0,
+   "stl": 0,
+   "blk": 2,
+   "tpm": 1,
+   "tpa": 2,
+   "fgm": 3,
+   "fga": 4,
+   "ftm": 0,
+   "fta": 0,
+   "to": 0,
+   "value": -0.32,
+   "z": {
+    "pts": -1.08,
+    "reb": -0.71,
+    "ast": -1.36,
+    "stl": -0.97,
+    "blk": 1.43,
+    "tpm": -0.48,
+    "fg": 0.64,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#E2807F",
+    "reb": "#DA9597",
+    "ast": "#E8726E",
+    "stl": "#E08786",
+    "blk": "#64D89A",
+    "tpm": "#D4A3A7",
+    "fg": "#92D1B5",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "7",
+    "reb": "3",
+    "ast": "0",
+    "stl": "0",
+    "blk": "2",
+    "tpm": "1",
+    "fg": "3/4",
+    "ft": "0/0"
+   },
+   "line": "7/3/0 2blk 1×3 · 3-4 FG, 0-0 FT",
+   "compact": "7/3/0 2b 1t 3-4",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": true,
+   "rank": 7
+  },
+  {
+   "player_id": "4592479",
+   "name": "Julian Champagnie",
+   "short": "J. Champagnie",
+   "team": "SA",
+   "opp": "BOS",
+   "min": 30,
+   "pts": 5,
+   "reb": 5,
+   "ast": 3,
+   "stl": 0,
+   "blk": 1,
+   "tpm": 1,
+   "tpa": 4,
+   "fgm": 2,
+   "fga": 5,
+   "ftm": 0,
+   "fta": 0,
+   "to": 1,
+   "value": -0.38,
+   "z": {
+    "pts": -1.32,
+    "reb": -0.14,
+    "ast": -0.31,
+    "stl": -0.97,
+    "blk": 0.38,
+    "tpm": -0.48,
+    "fg": -0.2,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#E77471",
+    "reb": "#CABAC1",
+    "ast": "#CFAEB4",
+    "stl": "#E08786",
+    "blk": "#A3CEBE",
+    "tpm": "#D4A3A7",
+    "fg": "#CCB6BC",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "5",
+    "reb": "5",
+    "ast": "3",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "1",
+    "fg": "2/5",
+    "ft": "0/0"
+   },
+   "line": "5/5/3 1blk 1×3 · 2-5 FG, 0-0 FT",
+   "compact": "5/5/3 1b 1t 2-5",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": true,
+   "rank": 8
+  },
+  {
+   "player_id": "5037871",
+   "name": "Dylan Harper",
+   "short": "D. Harper",
+   "team": "SA",
+   "opp": "BOS",
+   "min": 32,
+   "pts": 11,
+   "reb": 4,
+   "ast": 7,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 0,
+   "tpa": 3,
+   "fgm": 5,
+   "fga": 14,
+   "ftm": 1,
+   "fta": 1,
+   "to": 3,
+   "value": -0.42,
+   "z": {
+    "pts": -0.62,
+    "reb": -0.43,
+    "ast": 1.09,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": -1.09,
+    "fg": -0.91,
+    "ft": 0.24
+   },
+   "c": {
+    "pts": "#D79B9D",
+    "reb": "#D2A6AB",
+    "ast": "#77D5A5",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#E2807F",
+    "fg": "#DE8A8A",
+    "ft": "#ADCDC5"
+   },
+   "s": {
+    "pts": "11",
+    "reb": "4",
+    "ast": "7",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "5/14",
+    "ft": "1/1"
+   },
+   "line": "11/4/7 · 5-14 FG, 1-1 FT",
+   "compact": "11/4/7 5-14",
+   "mine": false,
+   "fa": false,
+   "fteam": 10,
+   "qualified": true,
+   "rank": 9
+  },
+  {
+   "player_id": "4845367",
+   "name": "Stephon Castle",
+   "short": "S. Castle",
+   "team": "SA",
+   "opp": "BOS",
+   "min": 36,
+   "pts": 15,
+   "reb": 5,
+   "ast": 5,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 3,
+   "tpa": 10,
+   "fgm": 5,
+   "fga": 15,
+   "ftm": 2,
+   "fta": 4,
+   "to": 1,
+   "value": -0.43,
+   "z": {
+    "pts": -0.15,
+    "reb": -0.14,
+    "ast": 0.39,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": 0.73,
+    "fg": -1.17,
+    "ft": -1.46
+   },
+   "c": {
+    "pts": "#CABAC1",
+    "reb": "#CABAC1",
+    "ast": "#A2CEBE",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#8CD2B1",
+    "fg": "#E47B7A",
+    "ft": "#EA6D69"
+   },
+   "s": {
+    "pts": "15",
+    "reb": "5",
+    "ast": "5",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "3",
+    "fg": "5/15",
+    "ft": "2/4"
+   },
+   "line": "15/5/5 3×3 · 5-15 FG, 2-4 FT",
+   "compact": "15/5/5 3t 5-15",
+   "mine": false,
+   "fa": false,
+   "fteam": 6,
+   "qualified": true,
+   "rank": 10
+  },
+  {
+   "player_id": "4351852",
+   "name": "Mitchell Robinson",
+   "short": "M. Robinson",
+   "team": "BOS",
+   "opp": "SA",
+   "min": 26,
+   "pts": 6,
+   "reb": 6,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 0,
+   "tpa": 0,
+   "fgm": 3,
+   "fga": 4,
+   "ftm": 0,
+   "fta": 0,
+   "to": 0,
+   "value": -0.56,
+   "z": {
+    "pts": -1.2,
+    "reb": 0.14,
+    "ast": -1.36,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": -1.09,
+    "fg": 0.64,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#E57A78",
+    "reb": "#B5CBC9",
+    "ast": "#E8726E",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#E2807F",
+    "fg": "#92D1B5",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "6",
+    "reb": "6",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "3/4",
+    "ft": "0/0"
+   },
+   "line": "6/6/0 · 3-4 FG, 0-0 FT",
+   "compact": "6/6/0 3-4",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": true,
+   "rank": 11
+  },
+  {
+   "player_id": "4066259",
+   "name": "De'Aaron Fox",
+   "short": "D. Fox",
+   "team": "SA",
+   "opp": "BOS",
+   "min": 20,
+   "pts": 3,
+   "reb": 5,
+   "ast": 5,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 1,
+   "tpa": 2,
+   "fgm": 1,
+   "fga": 8,
+   "ftm": 0,
+   "fta": 0,
+   "to": 2,
+   "value": -0.62,
+   "z": {
+    "pts": -1.55,
+    "reb": -0.14,
+    "ast": 0.39,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": -0.48,
+    "fg": -1.58,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#EC6864",
+    "reb": "#CABAC1",
+    "ast": "#A2CEBE",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#D4A3A7",
+    "fg": "#ED6762",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "3",
+    "reb": "5",
+    "ast": "5",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "1/8",
+    "ft": "0/0"
+   },
+   "line": "3/5/5 1×3 · 1-8 FG, 0-0 FT",
+   "compact": "3/5/5 1t 1-8",
+   "mine": false,
+   "fa": false,
+   "fteam": 10,
+   "qualified": true,
+   "rank": 12
+  },
+  {
+   "player_id": "4066354",
+   "name": "Payton Pritchard",
+   "short": "P. Pritchard",
+   "team": "BOS",
+   "opp": "SA",
+   "min": 27,
+   "pts": 7,
+   "reb": 1,
+   "ast": 2,
+   "stl": 1,
+   "blk": 1,
+   "tpm": 1,
+   "tpa": 7,
+   "fgm": 3,
+   "fga": 13,
+   "ftm": 0,
+   "fta": 0,
+   "to": 1,
+   "value": -0.62,
+   "z": {
+    "pts": -1.08,
+    "reb": -1.28,
+    "ast": -0.66,
+    "stl": -0.08,
+    "blk": 0.38,
+    "tpm": -0.48,
+    "fg": -1.78,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#E2807F",
+    "reb": "#E67673",
+    "ast": "#D8989A",
+    "stl": "#C8C0C8",
+    "blk": "#A3CEBE",
+    "tpm": "#D4A3A7",
+    "fg": "#F15D57",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "7",
+    "reb": "1",
+    "ast": "2",
+    "stl": "1",
+    "blk": "1",
+    "tpm": "1",
+    "fg": "3/13",
+    "ft": "0/0"
+   },
+   "line": "7/1/2 1stl 1blk 1×3 · 3-13 FG, 0-0 FT",
+   "compact": "7/1/2 1s 1b 1t 3-13",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": true,
+   "rank": 13
+  },
+  {
+   "player_id": "4683689",
+   "name": "Jordan Walsh",
+   "short": "J. Walsh",
+   "team": "BOS",
+   "opp": "SA",
+   "min": 9,
+   "pts": 3,
+   "reb": 0,
+   "ast": 1,
+   "stl": 0,
+   "blk": 1,
+   "tpm": 1,
+   "tpa": 4,
+   "fgm": 1,
+   "fga": 4,
+   "ftm": 0,
+   "fta": 0,
+   "to": 0,
+   "value": -0.71,
+   "z": {
+    "pts": -1.55,
+    "reb": -1.56,
+    "ast": -1.01,
+    "stl": -0.97,
+    "blk": 0.38,
+    "tpm": -0.48,
+    "fg": -0.5,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#EC6864",
+    "reb": "#EC6863",
+    "ast": "#E18483",
+    "stl": "#E08786",
+    "blk": "#A3CEBE",
+    "tpm": "#D4A3A7",
+    "fg": "#D4A2A5",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "3",
+    "reb": "0",
+    "ast": "1",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "1",
+    "fg": "1/4",
+    "ft": "0/0"
+   },
+   "line": "3/0/1 1blk 1×3 · 1-4 FG, 0-0 FT",
+   "compact": "3/0/1 1b 1t 1-4",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": false,
+   "rank": null
+  },
+  {
+   "player_id": "4397424",
+   "name": "Neemias Queta",
+   "short": "N. Queta",
+   "team": "BOS",
+   "opp": "SA",
+   "min": 22,
+   "pts": 7,
+   "reb": 5,
+   "ast": 3,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 1,
+   "tpa": 1,
+   "fgm": 3,
+   "fga": 9,
+   "ftm": 0,
+   "fta": 2,
+   "to": 1,
+   "value": -0.79,
+   "z": {
+    "pts": -1.08,
+    "reb": -0.14,
+    "ast": -0.31,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": -0.48,
+    "fg": -0.7,
+    "ft": -1.94
+   },
+   "c": {
+    "pts": "#E2807F",
+    "reb": "#CABAC1",
+    "ast": "#CFAEB4",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#D4A3A7",
+    "fg": "#D99597",
+    "ft": "#F4554E"
+   },
+   "s": {
+    "pts": "7",
+    "reb": "5",
+    "ast": "3",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "1",
+    "fg": "3/9",
+    "ft": "0/2"
+   },
+   "line": "7/5/3 1×3 · 3-9 FG, 0-2 FT",
+   "compact": "7/5/3 1t 3-9",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": true,
+   "rank": 14
+  },
+  {
+   "player_id": "3134916",
+   "name": "Jordan McLaughlin",
+   "short": "J. McLaughlin",
+   "team": "SA",
+   "opp": "BOS",
+   "min": 6,
+   "pts": 0,
+   "reb": 1,
+   "ast": 0,
+   "stl": 0,
+   "blk": 1,
+   "tpm": 0,
+   "tpa": 0,
+   "fgm": 0,
+   "fga": 1,
+   "ftm": 0,
+   "fta": 0,
+   "to": 0,
+   "value": -0.81,
+   "z": {
+    "pts": -1.9,
+    "reb": -1.28,
+    "ast": -1.36,
+    "stl": -0.97,
+    "blk": 0.38,
+    "tpm": -1.09,
+    "fg": -0.27,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#E67673",
+    "ast": "#E8726E",
+    "stl": "#E08786",
+    "blk": "#A3CEBE",
+    "tpm": "#E2807F",
+    "fg": "#CEB1B7",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "1",
+    "ast": "0",
+    "stl": "0",
+    "blk": "1",
+    "tpm": "0",
+    "fg": "0/1",
+    "ft": "0/0"
+   },
+   "line": "0/1/0 1blk · 0-1 FG, 0-0 FT",
+   "compact": "0/1/0 1b 0-1",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": false,
+   "rank": null
+  },
+  {
+   "player_id": "4065804",
+   "name": "Sam Hauser",
+   "short": "S. Hauser",
+   "team": "BOS",
+   "opp": "SA",
+   "min": 13,
+   "pts": 2,
+   "reb": 3,
+   "ast": 0,
+   "stl": 1,
+   "blk": 0,
+   "tpm": 0,
+   "tpa": 4,
+   "fgm": 1,
+   "fga": 6,
+   "ftm": 0,
+   "fta": 0,
+   "to": 1,
+   "value": -0.83,
+   "z": {
+    "pts": -1.66,
+    "reb": -0.71,
+    "ast": -1.36,
+    "stl": -0.08,
+    "blk": -0.67,
+    "tpm": -1.09,
+    "fg": -1.04,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#EF625D",
+    "reb": "#DA9597",
+    "ast": "#E8726E",
+    "stl": "#C8C0C8",
+    "blk": "#D9989A",
+    "tpm": "#E2807F",
+    "fg": "#E18382",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "2",
+    "reb": "3",
+    "ast": "0",
+    "stl": "1",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "1/6",
+    "ft": "0/0"
+   },
+   "line": "2/3/0 1stl · 1-6 FG, 0-0 FT",
+   "compact": "2/3/0 1s 1-6",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": false,
+   "rank": null
+  },
+  {
+   "player_id": "6578",
+   "name": "Harrison Barnes",
+   "short": "H. Barnes",
+   "team": "SA",
+   "opp": "BOS",
+   "min": 14,
+   "pts": 0,
+   "reb": 2,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 0,
+   "tpa": 0,
+   "fgm": 0,
+   "fga": 0,
+   "ftm": 0,
+   "fta": 0,
+   "to": 0,
+   "value": -0.87,
+   "z": {
+    "pts": -1.9,
+    "reb": -0.99,
+    "ast": -1.36,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": -1.09,
+    "fg": 0.0,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#E08585",
+    "ast": "#E8726E",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#E2807F",
+    "fg": "#C4C9D2",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "2",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/0",
+    "ft": "0/0"
+   },
+   "line": "0/2/0 · 0-0 FG, 0-0 FT",
+   "compact": "0/2/0 0-0",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": false,
+   "rank": null
+  },
+  {
+   "player_id": "5105809",
+   "name": "Tarris Reed Jr.",
+   "short": "T. Reed Jr.",
+   "team": "SA",
+   "opp": "BOS",
+   "min": 9,
+   "pts": 0,
+   "reb": 2,
+   "ast": 0,
+   "stl": 0,
+   "blk": 0,
+   "tpm": 0,
+   "tpa": 0,
+   "fgm": 0,
+   "fga": 0,
+   "ftm": 0,
+   "fta": 0,
+   "to": 2,
+   "value": -0.87,
+   "z": {
+    "pts": -1.9,
+    "reb": -0.99,
+    "ast": -1.36,
+    "stl": -0.97,
+    "blk": -0.67,
+    "tpm": -1.09,
+    "fg": 0.0,
+    "ft": 0.0
+   },
+   "c": {
+    "pts": "#F35750",
+    "reb": "#E08585",
+    "ast": "#E8726E",
+    "stl": "#E08786",
+    "blk": "#D9989A",
+    "tpm": "#E2807F",
+    "fg": "#C4C9D2",
+    "ft": "#C4C9D2"
+   },
+   "s": {
+    "pts": "0",
+    "reb": "2",
+    "ast": "0",
+    "stl": "0",
+    "blk": "0",
+    "tpm": "0",
+    "fg": "0/0",
+    "ft": "0/0"
+   },
+   "line": "0/2/0 · 0-0 FG, 0-0 FT",
+   "compact": "0/2/0 0-0",
+   "mine": false,
+   "fa": true,
+   "fteam": null,
+   "qualified": false,
+   "rank": null
+  }
+ ],
+ "widget": {
+  "title": "Notte 11/12 · 1 partite",
+  "lines": [
+   " 1   V. Wembanyama SA  30/14/1 1s 2t 12-22  +0.29",
+   " 2   P. George BOS  22/6/5 1s 4t 8-17  +0.28",
+   " 3 + B. Scheierman BOS  14/10/2 1s 1b 4t 5-11  +0.24",
+   " 4   D. White BOS  19/4/2 1s 4t 5-13  +0.05",
+   " 5   J. Tatum BOS  14/18/7 5-21  -0.14",
+   " 6 + D. Vassell SA  13/6/3 3t 4-9  -0.26",
+   " 7 + C. Bryant SA  7/3/0 2b 1t 3-4  -0.32",
+   " 8 + J. Champagnie SA  5/5/3 1b 1t 2-5  -0.38",
+   "Flop: N. Queta BOS  7/5/3 1t 3-9  -0.79"
+  ],
+  "text": " 1   V. Wembanyama SA  30/14/1 1s 2t 12-22  +0.29\n 2   P. George BOS  22/6/5 1s 4t 8-17  +0.28\n 3 + B. Scheierman BOS  14/10/2 1s 1b 4t 5-11  +0.24\n 4   D. White BOS  19/4/2 1s 4t 5-13  +0.05\n 5   J. Tatum BOS  14/18/7 5-21  -0.14\n 6 + D. Vassell SA  13/6/3 3t 4-9  -0.26\n 7 + C. Bryant SA  7/3/0 2b 1t 3-4  -0.32\n 8 + J. Champagnie SA  5/5/3 1b 1t 2-5  -0.38\nFlop: N. Queta BOS  7/5/3 1t 3-9  -0.79"
+ }
+}
