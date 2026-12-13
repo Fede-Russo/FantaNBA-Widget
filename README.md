@@ -146,7 +146,7 @@ mostra la sezione attiva (`● TOP ○ FLOP ○ SQUADRE ○ SETTIMANA ○ MERCAT
 | `flop` | peggiori 12 della notte (almeno 20 minuti) |
 | `squadre` | matchup ufficiali ESPN della settimana: le 8 categorie di ogni squadra, in bianco quelle vinte, e il punteggio V-P(-N). Prima c'è il matchup della squadra scelta |
 | `settimana` | migliori 12 dall'inizio della settimana di matchup a ieri notte: totali, partite giocate (`3G`) e somma dei valori. Si aggiorna ogni mattina |
-| `mercato` | 4 free agent consigliati alla squadra scelta, in forma negli ultimi 14 giorni: medie a partita, **chi tagliare al loro posto**, in cosa cambia la squadra (`+BLK +REB -FT%`), partite rimaste nella settimana e guadagno a partita. In fondo la posizione della rosa nella lega per categoria, in rosso le priorità |
+| `mercato` | 4 free agent consigliati alla squadra scelta, in forma negli ultimi 14 giorni: medie a partita, **chi tagliare al loro posto**, in cosa cambia la squadra (`+BLK +REB -FT%`), partite sue e di chi esce nel resto della settimana e nelle due successive (`9 VS 7 PART.`) e guadagno. In fondo la posizione della rosa nella lega per categoria, in rosso le priorità |
 
 Indirizzi: `widget/<SIGLA>-<sezione>.png` (tema chiaro: `widget/<SIGLA>-<sezione>-light.png`),
 per la tua squadra senza Global `widget-<sezione>.png`. `widget/<SIGLA>.png` resta uguale alla
@@ -359,6 +359,12 @@ Nelle righe pronte: `★` = giocatore della squadra scelta, `+` = free agent;
 3. **Scambio**: per ogni free agent si prova a metterlo al posto di ciascun giocatore della rosa;
    si tiene lo scambio con il guadagno pesato più alto. I 4 free agent con il guadagno maggiore
    finiscono nel widget.
+   - **Partite**: il guadagno conta quante partite giocano i due nel resto della settimana di
+     matchup e nelle due successive (calendario ESPN). Una partita in più o in meno della media
+     vale per metà (`GAMES_FACTOR` in `fanta_nightly.py`): con 10 posti in formazione, nelle
+     serate piene qualcuno resta comunque in panchina. Nel widget, a destra della seconda riga:
+     `9 VS 7 PART.` = partite del free agent contro quelle di chi esce (bianco se ne ha di più,
+     rosso se ne ha di meno). A parità di partite il guadagno è quello a partita.
 
 4. **Limite dei centri**: al massimo 4 centri in rosa (`"max_centers"` in `config.json`),
    contati sulla posizione principale ESPN. Con la rosa già a 4 centri, un free agent centro

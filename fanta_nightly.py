@@ -647,21 +647,13 @@ def player_form(log: list[dict], b: dict, night: date, days: int = FORM_DAYS) ->
     return out
 
 
-def team_games_left(pro: list[dict] | None, log: list[dict], sp_night: int | None,
-                    night: date, week_end: date) -> tuple[dict[str, int], str] | None:
-    """Partite che restano a ogni squadra NBA nella settimana di matchup (o nella prossima,
-    se quella in corso è finita). Le squadre ESPN Fantasy si abbinano alle sigle dello
-    storico attraverso gli id delle partite."""
-    if not pro or not sp_night:
-        return None
+def _pro_team_abbrevs(pro: list[dict], log: list[dict]) -> dict[str, dict]:
+    """Squadre ESPN Fantasy abbinate alle sigle dello storico attraverso gli id delle partite:
+    {sigla: proGamesByScoringPeriod}."""
     teams_by_game: dict[str, set[str]] = {}
     for r in log:
         teams_by_game.setdefault(str(r["game_id"]), set()).add(r["team"])
-    days_left = (week_end - night).days
-    first, last, label = sp_night + 1, sp_night + days_left, "SETT."
-    if days_left <= 0:
-        first, last, label = sp_night + 1, sp_night + 7, "PROSS. 7 GG"
-    left: dict[str, int] = {}
+    out: dict[str, dict] = {}
     for t in pro:
         games = t.get("proGamesByScoringPeriod") or {}
         votes: dict[str, int] = {}
@@ -669,12 +661,57 @@ def team_games_left(pro: list[dict] | None, log: list[dict], sp_night: int | Non
             for g in gl:
                 for abbr in teams_by_game.get(str(g.get("id")), ()):
                     votes[abbr] = votes.get(abbr, 0) + 1
-        if not votes:
-            continue
-        abbr = max(votes, key=votes.get)
-        left[abbr] = sum(len(gl) for sp, gl in games.items()
-                         if str(sp).isdigit() and first <= int(sp) <= last)
-    return left, label
+        if votes:
+            out[max(votes, key=votes.get)] = games
+    return out
+
+
+def _count_games(games: dict, first: int, last: int) -> int:
+    return sum(len(gl) for sp, gl in games.items() if str(sp).isdigit() and first <= int(sp) <= last)
+
+
+SCHEDULE_WEEKS = 2       # settimane intere dopo quella in corso considerate dal mercato
+GAMES_FACTOR = 0.5       # quota delle partite in più (o in meno) che conta davvero: con 10 posti
+                         # in formazione, nelle serate piene una partita in più finisce in panchina
+
+
+def team_games_ahead(pro: list[dict] | None, log: list[dict], sp_night: int | None,
+                     night: date, week_end: date, weeks: int = SCHEDULE_WEEKS) -> dict | None:
+    """Partite di ogni squadra NBA nel resto della settimana di matchup e nelle `weeks`
+    settimane successive: {"teams": {sigla: [resto, sett.+1, sett.+2]}, "labels": [...],
+    "avg": media delle partite totali, "days": giorni coperti}."""
+    if not pro or not sp_night:
+        return None
+    days_left = max(0, (week_end - night).days)
+    segs = []
+    if days_left:
+        segs.append((sp_night + 1, sp_night + days_left, "SETT."))
+    start = sp_night + days_left + 1
+    for k in range(weeks):
+        segs.append((start + 7 * k, start + 7 * k + 6, f"+{k + 1}"))
+    teams = {abbr: [_count_games(g, a, b) for a, b, _ in segs]
+             for abbr, g in _pro_team_abbrevs(pro, log).items()}
+    if not teams:
+        return None
+    return {"teams": teams, "labels": [s[2] for s in segs],
+            "avg": sum(sum(v) for v in teams.values()) / len(teams),
+            "days": segs[-1][1] - segs[0][0] + 1}
+
+
+def schedule_gain(w: dict, z_add: dict, z_drop: dict, zero_z: dict | None,
+                  g_add: int | None, g_drop: int | None, g_avg: float | None) -> float:
+    """Guadagno pesato di uno scambio, contando quante partite giocano i due nel periodo.
+
+    Ogni partita vale la differenza tra la resa del giocatore e una serata a zero; le partite
+    in più o in meno rispetto alla media contano per GAMES_FACTOR. A parità di partite (o senza
+    calendario) è la semplice differenza pesata delle resa a partita."""
+    n = len(CATEGORIES)
+    if not g_avg or zero_z is None:
+        return sum(w[c] * (z_add[c] - z_drop[c]) for c in CATEGORIES) / n
+    ea = g_avg + GAMES_FACTOR * ((g_avg if g_add is None else g_add) - g_avg)
+    ed = g_avg + GAMES_FACTOR * ((g_avg if g_drop is None else g_drop) - g_avg)
+    return sum(w[c] * (ea * (z_add[c] - zero_z[c]) - ed * (z_drop[c] - zero_z[c]))
+               for c in CATEGORIES) / (n * g_avg)
 
 
 def _cat_weight(rank: int, n: int) -> float:
@@ -801,17 +838,25 @@ def team_profiles(form: dict[str, dict], rosters: dict[int, list[dict]],
 
 
 def market_for_team(tid: int, form: dict[str, dict], league: dict, profile: dict,
-                    games_left: tuple[dict[str, int], str] | None, n: int = 4,
-                    free_agents: dict[str, dict] | None = None, max_centers: int = 4) -> dict:
+                    schedule: dict | None, n: int = 4,
+                    free_agents: dict[str, dict] | None = None, max_centers: int = 4,
+                    zero_z: dict | None = None) -> dict:
     """Free agent consigliati per una squadra: per ognuno il giocatore da tagliare che dà il
-    guadagno maggiore (impatto a partita pesato sui bisogni della squadra).
+    guadagno maggiore (impatto pesato sui bisogni della squadra e sulle partite che i due
+    giocano nel resto della settimana e nelle due successive, da `team_games_ahead`).
 
     Limite di ruolo: al massimo `max_centers` centri in rosa (posizione principale ESPN).
     Con la rosa già piena di centri, un free agent centro si può prendere solo al posto di un
     altro centro. Con `free_agents` (lista ESPN) si escludono gli infortunati e si segnalano
     i giocatori in waiver."""
     w = profile["weight"]
-    left, left_label = games_left if games_left else ({}, "")
+    sched = (schedule or {}).get("teams", {})
+    g_avg = (schedule or {}).get("avg")
+
+    def games(team):
+        g = sched.get(team)
+        return sum(g) if g is not None else None
+
     roster = league["rosters"].get(tid, [])
     centers = sum(1 for p in roster if p.get("pos") == CENTER_POSITION)
     drops = [(p, form[p["pid"]]) for p in roster if p["pid"] in form and p["slot"] != IR_SLOT]
@@ -829,7 +874,7 @@ def market_for_team(tid: int, form: dict[str, dict], league: dict, profile: dict
         for p, d in drops:
             if is_center and centers - (p.get("pos") == CENTER_POSITION) + 1 > max_centers:
                 continue                     # sarebbe un centro di troppo
-            gain = sum(w[c] * (f["z"][c] - d["z"][c]) for c in CATEGORIES) / len(CATEGORIES)
+            gain = schedule_gain(w, f["z"], d["z"], zero_z, games(f["team"]), games(d["team"]), g_avg)
             if best is None or gain > best[0]:
                 best = (gain, p, d)
         if best and best[0] > 0:
@@ -847,16 +892,17 @@ def market_for_team(tid: int, form: dict[str, dict], league: dict, profile: dict
             "ft_pct": rec["ftm"] / rec["fta"] if rec["fta"] else None,
             "z": {c: round(v, 2) for c, v in rec["z"].items()},
             "value": round(f["value"], 2),
-            "games_left": left.get(f["team"]),
+            "games": sched.get(f["team"]),
             "drop": {"player_id": d["player_id"], "name": d["name"], "short": d["short"],
                      "team": d["team"], "value": round(d["value"], 2), "injury": p["injury"],
-                     "games_left": left.get(d["team"])},
+                     "games": sched.get(d["team"])},
             "gain": round(gain, 2),
             "delta": delta,
             "center": bool(info and info["pos"] == CENTER_POSITION),
             "waivers": bool(info and info["status"] == "WAIVERS"),
         })
-    return {"picks": out, "profile": profile, "games_label": left_label,
+    return {"picks": out, "profile": profile,
+            "games_labels": (schedule or {}).get("labels"), "games_days": (schedule or {}).get("days"),
             "days": FORM_DAYS, "centers": centers, "max_centers": max_centers,
             "positions_known": free_agents is not None}
 
@@ -1166,7 +1212,11 @@ def cmd_run(args: argparse.Namespace) -> int:
     market: dict[int, dict] = {}
     if league and league.get("rosters"):
         form = player_form(log, baselines, night)
-        games_left = team_games_left(pro, log, sp_night, night, week_end)
+        schedule = team_games_ahead(pro, log, sp_night, night, week_end)
+        if schedule:
+            print(f"Calendario: {schedule['days']} giorni ({' / '.join(schedule['labels'])}), "
+                  f"media {schedule['avg']:.1f} partite a squadra")
+        zero_z = z_scores({k: 0 for k in INT_FIELDS}, baselines)
         profiles = team_profiles(form, league["rosters"], category_noise(log, baselines))
         free_agents = None
         try:
@@ -1180,8 +1230,8 @@ def cmd_run(args: argparse.Namespace) -> int:
         for t in league_teams:
             if t["id"] in profiles:
                 market[t["id"]] = market_for_team(
-                    t["id"], form, league, profiles[t["id"]], games_left,
-                    free_agents=free_agents, max_centers=cfg.get("max_centers", 4))
+                    t["id"], form, league, profiles[t["id"]], schedule,
+                    free_agents=free_agents, max_centers=cfg.get("max_centers", 4), zero_z=zero_z)
         mine_market = market.get(league["my_team_id"])
         if mine_market:
             print(f"Centri in rosa: {mine_market['centers']}/{mine_market['max_centers']}")
@@ -1189,8 +1239,11 @@ def cmd_run(args: argparse.Namespace) -> int:
             if "p_cat" in pr:
                 print(f"Matchup: vittoria stimata {pr['p_win']:.0%}; per categoria " + ", ".join(
                     f"{c} {pr['p_cat'][c]:.0%} (peso {pr['weight'][c]})" for c in CATEGORIES))
-            print("Mercato:", "; ".join(f"{m['short']} al posto di {m['drop']['short']} ({m['gain']:+.2f})"
-                                        for m in mine_market["picks"]) or "nessun consiglio")
+            def gl(g):
+                return f" {'+'.join(map(str, g))} partite" if g else ""
+            print("Mercato:", "; ".join(
+                f"{m['short']}{gl(m['games'])} al posto di {m['drop']['short']}{gl(m['drop']['games'])} "
+                f"({m['gain']:+.2f})" for m in mine_market["picks"]) or "nessun consiglio")
     if matchups:
         by_id = {t["id"]: t for t in league_teams}
         for m in matchups["games"]:

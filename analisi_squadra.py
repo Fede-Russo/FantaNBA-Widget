@@ -9,7 +9,8 @@ Per ogni squadra della lega (in particolare la tua):
      dura solo fino al rientro della stella (es. Dosunmu senza Edwards);
   4. proietta il valore a partita sulle prossime `--giorni` (default 21): forma attuale finché il
      compagno è fuori, resa "con lui" dopo il rientro, e partite perse per i propri infortuni;
-  5. propone gli scambi con i free agent (guadagno pesato sulle categorie che servono alla squadra,
+  5. propone gli scambi con i free agent (guadagno pesato sulle categorie che servono alla squadra
+     e sulle partite che i due giocatori hanno nel resto della settimana e nelle due successive,
      limite dei centri, waiver segnalati).
 
 Risultati: docs/analisi.html (la tua squadra), docs/analisi/<SIGLA>.html, docs/analisi.json,
@@ -212,10 +213,11 @@ def project(pid: str, form: dict, hist: History, injuries: dict, today: date, ho
 # ---------------------------------------------------------------- analisi di una squadra
 
 def analyse_team(tid: int, league: dict, form: dict, hist: History, injuries: dict,
-                 free_agents: dict | None, profile: dict, games_left, today: date, horizon: int,
-                 max_centers: int, zero_z: dict) -> dict:
+                 free_agents: dict | None, profile: dict, schedule: dict | None, today: date,
+                 horizon: int, max_centers: int, zero_z: dict) -> dict:
     w = profile["weight"]
-    left = (games_left or ({}, ""))[0]
+    sched = (schedule or {}).get("teams", {})
+    g_avg = (schedule or {}).get("avg")
     roster = league["rosters"].get(tid, [])
     centers = sum(1 for p in roster if p.get("pos") == fn.CENTER_POSITION)
 
@@ -229,7 +231,7 @@ def analyse_team(tid: int, league: dict, form: dict, hist: History, injuries: di
         pr = project(p["pid"], form, hist, injuries, today, horizon, zero_z)
         mine.append({**info(p["pid"], p["name"]), "pos_c": p.get("pos") == fn.CENTER_POSITION,
                      "ir": p["slot"] == fn.IR_SLOT, "espn_injury": p.get("injury"),
-                     "games_left": left.get(form[p["pid"]]["team"]) if p["pid"] in form else None,
+                     "games": sched.get(form[p["pid"]]["team"]) if p["pid"] in form else None,
                      "proj": pr})
     # free agent candidati
     fas = []
@@ -246,10 +248,12 @@ def analyse_team(tid: int, league: dict, form: dict, hist: History, injuries: di
         if pr and pr["availability"] > 0.3:
             fas.append({**info(pid), "proj": pr, "pos_c": bool(fa and fa["pos"] == fn.CENTER_POSITION),
                         "waivers": bool(fa and fa["status"] == "WAIVERS"),
-                        "games_left": left.get(f["team"])})
+                        "games": sched.get(f["team"])})
 
     def gain(fa, d):
-        return sum(w[c] * (fa["proj"]["z"][c] - d["proj"]["z"][c]) for c in CATS) / len(CATS)
+        return fn.schedule_gain(w, fa["proj"]["z"], d["proj"]["z"], zero_z,
+                                sum(fa["games"]) if fa["games"] is not None else None,
+                                sum(d["games"]) if d["games"] is not None else None, g_avg)
 
     droppable = [m for m in mine if m["proj"] and not m["ir"]]
     moves = []
@@ -283,7 +287,8 @@ def analyse_team(tid: int, league: dict, form: dict, hist: History, injuries: di
     watch = sorted((fa for fa in fas if fa["proj"]["context"]),
                    key=lambda fa: -abs(fa["proj"]["context"]["delta"]))[:8]
     return {"team_id": tid, "profile": profile, "centers": centers, "max_centers": max_centers,
-            "roster": mine, "moves": moves[:10], "watch": watch}
+            "roster": mine, "moves": moves[:10], "watch": watch,
+            "games_labels": (schedule or {}).get("labels"), "games_days": (schedule or {}).get("days")}
 
 
 # ---------------------------------------------------------------- uscite
@@ -299,7 +304,8 @@ def _cats(delta: dict) -> str:
 
 
 def text_report(team_name: str, a: dict, horizon: int) -> str:
-    out = [f"== Analisi {team_name} (prossimi {horizon} giorni) · centri {a['centers']}/{a['max_centers']}"]
+    out = [f"== Analisi {team_name} (prossimi {horizon} giorni) · centri {a['centers']}/{a['max_centers']}"
+           + (f" · partite contate: {_glabel(a)}" if a.get("games_labels") else "")]
     out.append("Rosa (valore atteso a partita · ora):")
     for m in a["roster"]:
         p = m["proj"]
@@ -314,9 +320,11 @@ def text_report(team_name: str, a: dict, horizon: int) -> str:
     out.append("Mosse consigliate:")
     for mv in a["moves"][:6]:
         alts = ", ".join(f"{x['short']} {_fmt(x['gain'])}" for x in mv["alternatives"])
+        gm = (f" · partite {_gfmt(mv['fa']['games'])} contro {_gfmt(mv['drop']['games'])}"
+              if mv["fa"].get("games") is not None and mv["drop"].get("games") is not None else "")
         out.append(f"  {mv['fa']['short']} ({mv['fa']['team']}{', C' if mv['fa']['pos_c'] else ''}"
                    f"{', WAIVER' if mv['fa']['waivers'] else ''}) al posto di {mv['drop']['short']}: "
-                   f"{_fmt(mv['gain'])} {_cats(mv['delta'])}" + (f" · in alternativa: {alts}" if alts else ""))
+                   f"{_fmt(mv['gain'])} {_cats(mv['delta'])}{gm}" + (f" · in alternativa: {alts}" if alts else ""))
         for n in mv["fa"]["proj"]["notes"]:
             out.append(f"      - {n}")
     return "\n".join(out)
@@ -337,6 +345,16 @@ table{border-collapse:collapse;width:100%;font-size:13px}td,th{padding:4px 2px;t
 
 def _cls(v: float) -> str:
     return "pos" if v >= 0.05 else "neg" if v <= -0.05 else "mut"
+
+
+def _gfmt(g: list[int] | None) -> str:
+    return f"{sum(g)} ({'+'.join(map(str, g))})" if g else "–"
+
+
+def _glabel(a: dict) -> str:
+    labels = a.get("games_labels") or []
+    names = {"SETT.": "resto della settimana", "+1": "prossima", "+2": "quella dopo"}
+    return " + ".join(names.get(x, x) for x in labels) or "prossime settimane"
 
 
 def html_report(team_name: str, a: dict, horizon: int, night: str, generated: str, others: list) -> str:
@@ -368,6 +386,9 @@ def html_report(team_name: str, a: dict, horizon: int, night: str, generated: st
              "partenza: lì un free agent può anche peggiorare le cose senza danni. "
              f"Centri in rosa: {a['centers']}/{a['max_centers']}.</div></div>")
     h.append("<h2>Mosse consigliate</h2>")
+    if a.get("games_labels"):
+        h.append(f"<div class=note>Partite contate: {e(_glabel(a))} ({a['games_days']} giorni), "
+                 "tra parentesi settimana per settimana.</div>")
     if not a["moves"]:
         h.append("<div class=card mut>Nessun free agent migliora la squadra.</div>")
     for mv in a["moves"][:8]:
@@ -375,11 +396,13 @@ def html_report(team_name: str, a: dict, horizon: int, night: str, generated: st
         tags = (" <span class=tag>C</span>" if fa["pos_c"] else "") + \
                (" <span class='tag red'>WAIVER</span>" if fa["waivers"] else "")
         alts = ", ".join(f"{e(x['short'])} {_fmt(x['gain'])}" for x in mv["alternatives"])
-        gl = f" · {fa['games_left']} partite rimaste" if fa.get("games_left") is not None else ""
+        gl = (f"<div class=note>Partite: {e(fa['short'])} <b>{_gfmt(fa['games'])}</b>, "
+              f"{e(d['short'])} <b>{_gfmt(d['games'])}</b></div>"
+              if fa.get("games") is not None and d.get("games") is not None else "")
         h.append(f"<div class=card><div class=row><span><span class=name>{e(fa['short'])}</span> "
                  f"<span class=mut>{e(fa['team'])}</span>{tags}</span>"
                  f"<span class='v {_cls(mv['gain'])}'>{_fmt(mv['gain'])}</span></div>"
-                 f"<div class=cats>al posto di <b>{e(d['short'])}</b> · {e(_cats(mv['delta']))}{gl}</div>"
+                 f"<div class=cats>al posto di <b>{e(d['short'])}</b> · {e(_cats(mv['delta']))}</div>{gl}"
                  + (f"<div class=note>In alternativa al posto di: {alts}</div>" if alts else "")
                  + "".join(f"<div class=note>• {e(n)}</div>" for n in fa["proj"]["notes"]) + "</div>")
     h.append("<h2>La tua rosa</h2>")
@@ -396,6 +419,8 @@ def html_report(team_name: str, a: dict, horizon: int, night: str, generated: st
                  f"<span><span class='v {_cls(p['value'])}'>{_fmt(p['value'])}</span> "
                  f"<span class=mut>ora {_fmt(p['value_now'])}</span></span></div>"
                  + "".join(f"<div class=note>• {e(n)}</div>" for n in p["notes"])
+                 + (f"<div class=note>Partite: <b>{_gfmt(m['games'])}</b></div>"
+                    if m.get("games") is not None and not m["ir"] else "")
                  + (f"<div class=note>Miglior free agent al suo posto: {e(best['short'])} ({e(best['team'])}) "
                     f"<span class='{_cls(best['gain'])}'>{_fmt(best['gain'])}</span></div>" if best else "")
                  + "</div>")
@@ -412,7 +437,10 @@ def html_report(team_name: str, a: dict, horizon: int, night: str, generated: st
              f"nei prossimi {horizon} giorni: tiene conto della data di rientro stimata da ESPN per gli "
              "infortunati (la propria e quella dei compagni) e di come cambia il rendimento quando un "
              "compagno importante è assente. «ora» è la forma attuale (60% ultimi 14 giorni, 40% stagione). "
-             "Il guadagno delle mosse è pesato sulle categorie che servono alla squadra. Le date di rientro "
+             "Il guadagno delle mosse è pesato sulle categorie che servono alla squadra e tiene conto delle "
+             "partite che i due giocatori hanno nel resto della settimana e nelle due successive: ogni "
+             "partita in più o in meno della media conta per metà, perché nelle serate piene non tutti "
+             "entrano in formazione. Le date di rientro "
              "ESPN sono stime e spesso slittano.</div>")
     if others:
         h.append("<h2>Altre squadre</h2><div class=card>" + " · ".join(
@@ -452,11 +480,11 @@ def main() -> int:
         free_agents = fn.fetch_free_agents(season)
     except (RuntimeError, KeyError, TypeError, ValueError, AttributeError) as err:
         print(f"Attenzione: free agent ESPN non disponibili ({err!r})", file=sys.stderr)
-    games_left = None
+    schedule = None
     try:
         pro = fn.fetch_pro_schedule(season)
         sp = fn.scoring_period_of(pro, {r["game_id"] for r in log if r["date"] == night.isoformat()})
-        games_left = fn.team_games_left(pro, log, sp, night, fn._week_bounds(night)[1])
+        schedule = fn.team_games_ahead(pro, log, sp, night, fn._week_bounds(night)[1])
     except RuntimeError as err:
         print(f"Attenzione: calendario ESPN non disponibile ({err})", file=sys.stderr)
 
@@ -484,7 +512,7 @@ def main() -> int:
         if tid not in profiles:
             continue
         results[tid] = analyse_team(tid, league, form, hist, injuries, free_agents, profiles[tid],
-                                    games_left, today, horizon, max_c, zero_z)
+                                    schedule, today, horizon, max_c, zero_z)
     for tid, a in results.items():
         others = [(keys[o], f"{keys[o]}.html") for o in results if o != tid]
         (outdir / f"{keys[tid]}.html").write_text(
@@ -499,10 +527,11 @@ def main() -> int:
     def slim(a):
         def pl(m):
             p = m.get("proj") or {}
-            return {k: m.get(k) for k in ("short", "team", "pos_c", "games_left", "best_fa", "waivers", "ir")} | {
+            return {k: m.get(k) for k in ("short", "team", "pos_c", "games", "best_fa", "waivers", "ir")} | {
                 "value": round(p["value"], 2) if p else None, "value_now": round(p["value_now"], 2) if p else None,
                 "availability": p.get("availability"), "notes": p.get("notes", []), "context": p.get("context")}
         return {"centers": a["centers"], "max_centers": a["max_centers"], "profile": a["profile"],
+                "games_labels": a["games_labels"], "games_days": a["games_days"],
                 "roster": [pl(m) for m in a["roster"]],
                 "moves": [{"fa": pl(mv["fa"]), "drop": mv["drop"]["short"], "gain": mv["gain"],
                            "delta": mv["delta"], "alternatives": mv["alternatives"]} for mv in a["moves"]],

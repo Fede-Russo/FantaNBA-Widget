@@ -470,8 +470,11 @@ def _section_market(d, th, f, c):
         right = []
         if p.get("waivers"):
             right.append(("WAIVER", th["accent"]))
-        if p.get("games_left") is not None:
-            right.append((f"{p['games_left']}G {m.get('games_label', '')}".strip(), th["muted"]))
+        g, gd = p.get("games"), (p.get("drop") or {}).get("games")
+        if g is not None and gd is not None:
+            # partite nel resto della settimana e nelle due successive: lui contro chi esce
+            col = th["fg"] if sum(g) > sum(gd) else th["neg"] if sum(g) < sum(gd) else th["muted"]
+            right.append((f"{sum(g)} VS {sum(gd)} PART.", col))
         xr = W - PAD
         for txt, col in reversed(right):
             _text(d, (xr, y2), txt, f["small"], col, "rs")
@@ -518,8 +521,10 @@ def _subtitle(section: str, c: dict) -> str:
     if section in ("top", "flop"):
         return f"{c['games']} PARTITE · AGG. {c['updated']}"
     if section == "mercato":
-        days = (c.get("market") or {}).get("days", 14)
-        return f"FREE AGENT · FORMA ULTIMI {days} GIORNI"
+        mk = c.get("market") or {}
+        if mk.get("games_days"):
+            return f"FORMA ULTIMI {mk.get('days', 14)} GG · PARTITE PROSSIMI {mk['games_days']} GG"
+        return f"FREE AGENT · FORMA ULTIMI {mk.get('days', 14)} GIORNI"
     m, week = c.get("matchups"), c.get("week") or {}
     if section == "squadre":
         if not m:
