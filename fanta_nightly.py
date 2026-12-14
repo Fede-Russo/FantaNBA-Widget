@@ -378,8 +378,18 @@ def fetch_matchups(season: int, night: date, sp_night: int | None) -> dict | Non
               f"punti {(cs.get('scoreByStat') or {}).get('0', {}).get('score')}")
     if not games:
         return None
+    # Calendario delle settimane successive: per ognuna, le coppie di squadre (id ESPN).
+    upcoming: dict[int, list[list]] = {}
+    for m in schedule:
+        p = m.get("matchupPeriodId")
+        if not isinstance(p, int) or p <= period:
+            continue
+        h, a = (m.get("home") or {}).get("teamId"), (m.get("away") or {}).get("teamId")
+        if h is not None:
+            upcoming.setdefault(p, []).append([h, a])
     return {"source": "espn", "period": period, "start": start.isoformat(),
-            "end": end.isoformat(), "games": games}
+            "end": end.isoformat(), "games": games,
+            "upcoming": [{"period": p, "pairs": upcoming[p]} for p in sorted(upcoming)]}
 
 
 # ---------------------------------------------------------------- storico stagionale
