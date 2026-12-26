@@ -1,0 +1,9074 @@
+{
+ "night": "2026-12-25",
+ "horizon": 21,
+ "generated": "26/12 14:14",
+ "teams": {
+  "URBA": {
+   "centers": 1,
+   "max_centers": 4,
+   "profile": {
+    "rank": {
+     "pts": 2,
+     "reb": 5,
+     "ast": 3,
+     "stl": 2,
+     "blk": 2,
+     "tpm": 4,
+     "fg": 8,
+     "ft": 3
+    },
+    "n": 8,
+    "weight": {
+     "pts": 1.1,
+     "reb": 1.5,
+     "ast": 0.82,
+     "stl": 1.33,
+     "blk": 0.8,
+     "tpm": 0.94,
+     "fg": 0.2,
+     "ft": 1.3
+    },
+    "p_cat": {
+     "pts": 0.84,
+     "reb": 0.41,
+     "ast": 0.73,
+     "stl": 0.73,
+     "blk": 0.8,
+     "tpm": 0.58,
+     "fg": 0.27,
+     "ft": 0.6
+    },
+    "p_win": 0.77,
+    "status": {
+     "pts": "bilico",
+     "reb": "bilico",
+     "ast": "bilico",
+     "stl": "bilico",
+     "blk": "bilico",
+     "tpm": "bilico",
+     "fg": "punt",
+     "ft": "bilico"
+    }
+   },
+   "games_labels": [
+    "SETT.",
+    "+1",
+    "+2"
+   ],
+   "games_days": 16,
+   "roster": [
+    {
+     "short": "V. Wembanyama",
+     "team": "SA",
+     "pos_c": true,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": -0.92
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.94,
+     "value_now": 0.94,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "J. Tatum",
+     "team": "BOS",
+     "pos_c": false,
+     "games": [
+      0,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": -0.44
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.57,
+     "value_now": 0.57,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "D. Avdija",
+     "team": "POR",
+     "pos_c": false,
+     "games": [
+      2,
+      2,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": -0.02
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.15,
+     "value_now": 0.05,
+     "availability": 1.0,
+     "notes": [
+      "rende di meno senza D. Lillard (OUT, rientro stimato 02/01): +0.05 a partita in 12 gare senza di lui, +0.20 in 16 con lui (35 contro 33 minuti)."
+     ],
+     "context": {
+      "mate": "D. Lillard",
+      "mate_status": "Out",
+      "mate_return": "2027-01-02",
+      "delta": -0.14,
+      "with": 0.2,
+      "without": 0.05,
+      "with_n": 16,
+      "without_n": 12
+     }
+    },
+    {
+     "short": "J. Morant",
+     "team": "POR",
+     "pos_c": false,
+     "games": [
+      2,
+      2,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.04
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.12,
+     "value_now": 0.12,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "A. Thompson",
+     "team": "DET",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": -0.09
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.1,
+     "value_now": 0.1,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "T. Maxey",
+     "team": "PHI",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.03
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.07,
+     "value_now": 0.07,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "C. Wilson",
+     "team": "CHI",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      5
+     ],
+     "best_fa": null,
+     "waivers": null,
+     "ir": true,
+     "value": 0.03,
+     "value_now": 0.03,
+     "availability": 1.0,
+     "notes": [
+      "OUT (Hand), rientro stimato 26/12."
+     ],
+     "context": null
+    },
+    {
+     "short": "C. Spencer",
+     "team": "MEM",
+     "pos_c": false,
+     "games": [
+      2,
+      2,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.11
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.02,
+     "value_now": 0.22,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza T. Jerome (OUT, rientro stimato 03/01): +0.26 a partita in 13 gare senza di lui, -0.13 in 19 con lui (31 contro 23 minuti).",
+      "minuti in crescita: 32 negli ultimi 14 giorni, 26 in stagione."
+     ],
+     "context": {
+      "mate": "T. Jerome",
+      "mate_status": "Out",
+      "mate_return": "2027-01-03",
+      "delta": 0.37,
+      "with": -0.13,
+      "without": 0.26,
+      "with_n": 19,
+      "without_n": 13
+     }
+    },
+    {
+     "short": "K. George",
+     "team": "WSH",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      3
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.13
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.02,
+     "value_now": 0.03,
+     "availability": 0.9,
+     "notes": [
+      "DAY-TO-DAY (Groin Soreness), rientro stimato 26/12."
+     ],
+     "context": null
+    },
+    {
+     "short": "B. Miller",
+     "team": "CHA",
+     "pos_c": false,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": -0.11
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.03,
+     "value_now": 0.03,
+     "availability": 1.0,
+     "notes": [
+      "rende di meno senza M. Diabate (OUT, rientro stimato 27/12): -0.34 a partita in 3 gare senza di lui, -0.03 in 24 con lui (29 contro 32 minuti)."
+     ],
+     "context": {
+      "mate": "M. Diabate",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": -0.31,
+      "with": -0.03,
+      "without": -0.34,
+      "with_n": 24,
+      "without_n": 3
+     }
+    },
+    {
+     "short": "C. White",
+     "team": "CHA",
+     "pos_c": false,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.03
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.07,
+     "value_now": -0.02,
+     "availability": 0.95,
+     "notes": [
+      "OUT (Groin), rientro stimato 27/12.",
+      "rende di meno senza M. Diabate (OUT, rientro stimato 27/12): -0.18 a partita in 4 gare senza di lui, -0.05 in 17 con lui (20 contro 27 minuti)."
+     ],
+     "context": {
+      "mate": "M. Diabate",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": -0.12,
+      "with": -0.05,
+      "without": -0.18,
+      "with_n": 17,
+      "without_n": 4
+     }
+    },
+    {
+     "short": "D. Garland",
+     "team": "LAC",
+     "pos_c": false,
+     "games": [
+      2,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.21
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.1,
+     "value_now": -0.08,
+     "availability": 0.95,
+     "notes": [
+      "OUT (Ankle Sprain), rientro stimato 27/12.",
+      "minuti in calo: 27 negli ultimi 14 giorni, 31 in stagione."
+     ],
+     "context": null
+    },
+    {
+     "short": "A. Dybantsa",
+     "team": "WSH",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      3
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.17
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.15,
+     "value_now": -0.15,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "J. Smith Jr.",
+     "team": "HOU",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.25
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.21,
+     "value_now": -0.19,
+     "availability": 0.95,
+     "notes": [
+      "OUT (Ankle Sprain), rientro stimato 27/12.",
+      "minuti in calo: 27 negli ultimi 14 giorni, 32 in stagione."
+     ],
+     "context": null
+    }
+   ],
+   "moves": [
+    {
+     "fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "pos_c": false,
+      "games": [
+       1,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.06,
+      "value_now": 0.06,
+      "availability": 1.0,
+      "notes": [
+       "OUT (Ankle Sprain), rientro stimato 26/12."
+      ],
+      "context": null
+     },
+     "drop": "J. Smith Jr.",
+     "gain": 0.25,
+     "delta": {
+      "pts": 0.07,
+      "reb": -0.95,
+      "ast": 1.15,
+      "stl": 0.98,
+      "blk": -0.66,
+      "tpm": 1.53,
+      "fg": 0.21,
+      "ft": -0.25
+     },
+     "alternatives": [
+      {
+       "short": "D. Garland",
+       "gain": 0.21
+      },
+      {
+       "short": "A. Dybantsa",
+       "gain": 0.17
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "A. Black",
+      "team": "ORL",
+      "pos_c": false,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.06,
+      "value_now": -0.06,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "J. Smith Jr.",
+     "gain": 0.22,
+     "delta": {
+      "pts": -0.02,
+      "reb": -0.58,
+      "ast": 0.98,
+      "stl": 1.0,
+      "blk": 0.17,
+      "tpm": 0.36,
+      "fg": -0.05,
+      "ft": -0.66
+     },
+     "alternatives": [
+      {
+       "short": "D. Garland",
+       "gain": 0.18
+      },
+      {
+       "short": "A. Dybantsa",
+       "gain": 0.14
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "J. Suggs",
+      "team": "ORL",
+      "pos_c": false,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.13,
+      "value_now": 0.17,
+      "availability": 1.0,
+      "notes": [
+       "rende di più senza F. Wagner (OUT, rientro stimato 29/12): +0.33 a partita in 6 gare senza di lui, -0.20 in 15 con lui (31 contro 28 minuti)."
+      ],
+      "context": {
+       "mate": "F. Wagner",
+       "mate_status": "Out",
+       "mate_return": "2026-12-29",
+       "delta": 0.51,
+       "with": -0.2,
+       "without": 0.33,
+       "with_n": 15,
+       "without_n": 6
+      }
+     },
+     "drop": "J. Smith Jr.",
+     "gain": 0.19,
+     "delta": {
+      "pts": -0.17,
+      "reb": -0.39,
+      "ast": 1.02,
+      "stl": 0.86,
+      "blk": -0.3,
+      "tpm": 0.4,
+      "fg": -0.29,
+      "ft": -0.51
+     },
+     "alternatives": [
+      {
+       "short": "D. Garland",
+       "gain": 0.15
+      },
+      {
+       "short": "A. Dybantsa",
+       "gain": 0.11
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "pos_c": true,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.12,
+      "value_now": -0.28,
+      "availability": 1.0,
+      "notes": [
+       "rende di meno senza F. Wagner (OUT, rientro stimato 29/12): -0.38 a partita in 5 gare senza di lui, -0.08 in 23 con lui (29 contro 32 minuti)."
+      ],
+      "context": {
+       "mate": "F. Wagner",
+       "mate_status": "Out",
+       "mate_return": "2026-12-29",
+       "delta": -0.29,
+       "with": -0.08,
+       "without": -0.38,
+       "with_n": 23,
+       "without_n": 5
+      }
+     },
+     "drop": "J. Smith Jr.",
+     "gain": 0.17,
+     "delta": {
+      "pts": -0.09,
+      "reb": 0.54,
+      "ast": -0.13,
+      "stl": 0.43,
+      "blk": 0.17,
+      "tpm": -0.1,
+      "fg": 0.57,
+      "ft": -0.68
+     },
+     "alternatives": [
+      {
+       "short": "D. Garland",
+       "gain": 0.12
+      },
+      {
+       "short": "A. Dybantsa",
+       "gain": 0.09
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "D. Sharpe",
+      "team": "BKN",
+      "pos_c": true,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.05,
+      "value_now": -0.05,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "J. Smith Jr.",
+     "gain": 0.17,
+     "delta": {
+      "pts": -0.45,
+      "reb": 0.5,
+      "ast": 0.56,
+      "stl": 0.63,
+      "blk": 0.67,
+      "tpm": -0.44,
+      "fg": 0.4,
+      "ft": -0.63
+     },
+     "alternatives": [
+      {
+       "short": "D. Garland",
+       "gain": 0.13
+      },
+      {
+       "short": "A. Dybantsa",
+       "gain": 0.1
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "M. Brown Jr.",
+      "team": "BKN",
+      "pos_c": false,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.08,
+      "value_now": -0.08,
+      "availability": 1.0,
+      "notes": [
+       "minuti in crescita: 32 negli ultimi 14 giorni, 27 in stagione."
+      ],
+      "context": null
+     },
+     "drop": "J. Smith Jr.",
+     "gain": 0.17,
+     "delta": {
+      "pts": 0.51,
+      "reb": -1.09,
+      "ast": 0.8,
+      "stl": 0.59,
+      "blk": -0.66,
+      "tpm": 1.31,
+      "fg": -0.36,
+      "ft": -0.07
+     },
+     "alternatives": [
+      {
+       "short": "D. Garland",
+       "gain": 0.13
+      },
+      {
+       "short": "A. Dybantsa",
+       "gain": 0.09
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "G. Allen",
+      "team": "CHA",
+      "pos_c": false,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.12,
+      "value_now": -0.15,
+      "availability": 0.9,
+      "notes": [
+       "DAY-TO-DAY (Knee Inflammation), rientro stimato 26/12.",
+       "rende di meno senza M. Diabate (OUT, rientro stimato 27/12): -0.30 a partita in 4 gare senza di lui, -0.07 in 21 con lui (22 contro 29 minuti)."
+      ],
+      "context": {
+       "mate": "M. Diabate",
+       "mate_status": "Out",
+       "mate_return": "2026-12-27",
+       "delta": -0.23,
+       "with": -0.07,
+       "without": -0.3,
+       "with_n": 21,
+       "without_n": 4
+      }
+     },
+     "drop": "J. Smith Jr.",
+     "gain": 0.14,
+     "delta": {
+      "pts": 0.11,
+      "reb": -0.99,
+      "ast": 0.38,
+      "stl": 0.61,
+      "blk": -0.44,
+      "tpm": 1.04,
+      "fg": 0.09,
+      "ft": -0.12
+     },
+     "alternatives": [
+      {
+       "short": "D. Garland",
+       "gain": 0.1
+      },
+      {
+       "short": "A. Dybantsa",
+       "gain": 0.06
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "J. Holiday",
+      "team": "POR",
+      "pos_c": false,
+      "games": [
+       2,
+       2,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.08,
+      "value_now": -0.08,
+      "availability": 1.0,
+      "notes": [
+       "minuti in crescita: 33 negli ultimi 14 giorni, 29 in stagione."
+      ],
+      "context": null
+     },
+     "drop": "J. Smith Jr.",
+     "gain": 0.14,
+     "delta": {
+      "pts": 0.02,
+      "reb": -0.68,
+      "ast": 1.19,
+      "stl": 1.41,
+      "blk": -0.38,
+      "tpm": 0.64,
+      "fg": -0.46,
+      "ft": -0.71
+     },
+     "alternatives": [
+      {
+       "short": "D. Garland",
+       "gain": 0.1
+      },
+      {
+       "short": "A. Dybantsa",
+       "gain": 0.06
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "J. Nurkic",
+      "team": "UTAH",
+      "pos_c": true,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.06,
+      "value_now": -0.12,
+      "availability": 0.9,
+      "notes": [
+       "DAY-TO-DAY (Foot), rientro stimato 26/12.",
+       "rende di meno senza D. Peterson (OUT, rientro stimato 30/12): -0.32 a partita in 4 gare senza di lui, +0.04 in 8 con lui (21 contro 21 minuti)."
+      ],
+      "context": {
+       "mate": "D. Peterson",
+       "mate_status": "Out",
+       "mate_return": "2026-12-30",
+       "delta": -0.33,
+       "with": 0.04,
+       "without": -0.32,
+       "with_n": 8,
+       "without_n": 4
+      }
+     },
+     "drop": "J. Smith Jr.",
+     "gain": 0.14,
+     "delta": {
+      "pts": -0.63,
+      "reb": 0.28,
+      "ast": 1.64,
+      "stl": 0.72,
+      "blk": -0.33,
+      "tpm": -0.28,
+      "fg": 0.48,
+      "ft": -0.74
+     },
+     "alternatives": [
+      {
+       "short": "D. Garland",
+       "gain": 0.09
+      },
+      {
+       "short": "A. Dybantsa",
+       "gain": 0.06
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "D. Jenkins",
+      "team": "DET",
+      "pos_c": false,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.03,
+      "value_now": -0.03,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "J. Smith Jr.",
+     "gain": 0.13,
+     "delta": {
+      "pts": 0.48,
+      "reb": -1.05,
+      "ast": 0.9,
+      "stl": 0.23,
+      "blk": -0.46,
+      "tpm": 1.29,
+      "fg": 0.24,
+      "ft": -0.25
+     },
+     "alternatives": [
+      {
+       "short": "D. Garland",
+       "gain": 0.08
+      },
+      {
+       "short": "A. Dybantsa",
+       "gain": 0.05
+      }
+     ]
+    }
+   ],
+   "watch": [
+    {
+     "short": "R. Rollins",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.26,
+     "value_now": 0.03,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): +0.30 a partita in 8 gare senza di lui, -0.30 in 22 con lui (32 contro 24 minuti)."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.58,
+      "with": -0.3,
+      "without": 0.3,
+      "with_n": 22,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "O. Dieng",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.68,
+     "value_now": -0.4,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): -0.11 a partita in 8 gare senza di lui, -0.73 in 14 con lui (24 contro 14 minuti)."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.58,
+      "with": -0.73,
+      "without": -0.11,
+      "with_n": 14,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "J. Suggs",
+     "team": "ORL",
+     "pos_c": false,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.13,
+     "value_now": 0.17,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza F. Wagner (OUT, rientro stimato 29/12): +0.33 a partita in 6 gare senza di lui, -0.20 in 15 con lui (31 contro 28 minuti)."
+     ],
+     "context": {
+      "mate": "F. Wagner",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.51,
+      "with": -0.2,
+      "without": 0.33,
+      "with_n": 15,
+      "without_n": 6
+     }
+    },
+    {
+     "short": "L. Dort",
+     "team": "ATL",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.27,
+     "value_now": -0.22,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza A. Wiggins (OUT, rientro stimato 10/01): +0.06 a partita in 3 gare senza di lui, -0.40 in 24 con lui (31 contro 25 minuti).",
+      "minuti in crescita: 31 negli ultimi 14 giorni, 26 in stagione."
+     ],
+     "context": {
+      "mate": "A. Wiggins",
+      "mate_status": "Out",
+      "mate_return": "2027-01-10",
+      "delta": 0.46,
+      "with": -0.4,
+      "without": 0.06,
+      "with_n": 24,
+      "without_n": 3
+     }
+    },
+    {
+     "short": "M. Johnson Jr.",
+     "team": "DAL",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.52,
+     "value_now": -0.3,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza P.J. Washington (OUT, rientro stimato 29/12): -0.15 a partita in 7 gare senza di lui, -0.56 in 21 con lui (25 contro 18 minuti).",
+      "minuti in crescita: 26 negli ultimi 14 giorni, 20 in stagione."
+     ],
+     "context": {
+      "mate": "P.J. Washington",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.4,
+      "with": -0.56,
+      "without": -0.15,
+      "with_n": 21,
+      "without_n": 7
+     }
+    },
+    {
+     "short": "J. Bouyea",
+     "team": "PHX",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.77,
+     "value_now": -0.55,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza C. Gillespie (OUT, rientro stimato 26/12): -0.37 a partita in 5 gare senza di lui, -0.79 in 12 con lui (21 contro 5 minuti).",
+      "minuti in crescita: 16 negli ultimi 14 giorni, 10 in stagione."
+     ],
+     "context": {
+      "mate": "C. Gillespie",
+      "mate_status": "Out",
+      "mate_return": "2026-12-26",
+      "delta": 0.4,
+      "with": -0.79,
+      "without": -0.37,
+      "with_n": 12,
+      "without_n": 5
+     }
+    },
+    {
+     "short": "G. Trent Jr.",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.72,
+     "value_now": -0.4,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): -0.34 a partita in 5 gare senza di lui, -0.78 in 9 con lui (21 contro 11 minuti).",
+      "minuti in crescita: 21 negli ultimi 14 giorni, 14 in stagione."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.4,
+      "with": -0.78,
+      "without": -0.34,
+      "with_n": 9,
+      "without_n": 5
+     }
+    },
+    {
+     "short": "N. Vucevic",
+     "team": "ORL",
+     "pos_c": true,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.6,
+     "value_now": -0.42,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza F. Wagner (OUT, rientro stimato 29/12): -0.24 a partita in 6 gare senza di lui, -0.64 in 20 con lui (23 contro 12 minuti).",
+      "minuti in crescita: 22 negli ultimi 14 giorni, 15 in stagione."
+     ],
+     "context": {
+      "mate": "F. Wagner",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.39,
+      "with": -0.64,
+      "without": -0.24,
+      "with_n": 20,
+      "without_n": 6
+     }
+    }
+   ]
+  },
+  "AZZ": {
+   "centers": 3,
+   "max_centers": 4,
+   "profile": {
+    "rank": {
+     "pts": 7,
+     "reb": 3,
+     "ast": 6,
+     "stl": 5,
+     "blk": 1,
+     "tpm": 7,
+     "fg": 6,
+     "ft": 2
+    },
+    "n": 8,
+    "weight": {
+     "pts": 0.25,
+     "reb": 2.6,
+     "ast": 0.3,
+     "stl": 2.36,
+     "blk": 0.14,
+     "tpm": 0.26,
+     "fg": 0.48,
+     "ft": 1.61
+    },
+    "p_cat": {
+     "pts": 0.18,
+     "reb": 0.64,
+     "ast": 0.24,
+     "stl": 0.51,
+     "blk": 0.98,
+     "tpm": 0.16,
+     "fg": 0.31,
+     "ft": 0.75
+    },
+    "p_win": 0.42,
+    "status": {
+     "pts": "punt",
+     "reb": "bilico",
+     "ast": "punt",
+     "stl": "bilico",
+     "blk": "sicura",
+     "tpm": "punt",
+     "fg": "punt",
+     "ft": "bilico"
+    }
+   },
+   "games_labels": [
+    "SETT.",
+    "+1",
+    "+2"
+   ],
+   "games_days": 16,
+   "roster": [
+    {
+     "short": "S. Gilgeous-Alexander",
+     "team": "OKC",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "gain": 0.03
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.42,
+     "value_now": 0.42,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza A. Mitchell (OUT, rientro stimato 01/10): +0.54 a partita in 6 gare senza di lui, +0.30 in 24 con lui (37 contro 34 minuti)."
+     ],
+     "context": {
+      "mate": "A. Mitchell",
+      "mate_status": "Out",
+      "mate_return": "2027-10-01",
+      "delta": 0.24,
+      "with": 0.3,
+      "without": 0.54,
+      "with_n": 24,
+      "without_n": 6
+     }
+    },
+    {
+     "short": "D. Acuff Jr.",
+     "team": "SAC",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "gain": 0.4
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.06,
+     "value_now": 0.12,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza K. Murray (OUT, rientro stimato 31/12): +0.25 a partita in 12 gare senza di lui, +0.03 in 17 con lui (36 contro 37 minuti)."
+     ],
+     "context": {
+      "mate": "K. Murray",
+      "mate_status": "Out",
+      "mate_return": "2026-12-31",
+      "delta": 0.21,
+      "with": 0.03,
+      "without": 0.25,
+      "with_n": 17,
+      "without_n": 12
+     }
+    },
+    {
+     "short": "D. Clingan",
+     "team": "POR",
+     "pos_c": true,
+     "games": [
+      2,
+      2,
+      4
+     ],
+     "best_fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "gain": 0.03
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.06,
+     "value_now": -0.03,
+     "availability": 1.0,
+     "notes": [
+      "rende di meno senza D. Lillard (OUT, rientro stimato 02/01): +0.00 a partita in 12 gare senza di lui, +0.11 in 18 con lui (30 contro 26 minuti)."
+     ],
+     "context": {
+      "mate": "D. Lillard",
+      "mate_status": "Out",
+      "mate_return": "2027-01-02",
+      "delta": -0.1,
+      "with": 0.11,
+      "without": 0.0,
+      "with_n": 18,
+      "without_n": 12
+     }
+    },
+    {
+     "short": "J. Johnson",
+     "team": "ATL",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "gain": 0.07
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.05,
+     "value_now": 0.13,
+     "availability": 0.86,
+     "notes": [
+      "OUT (Ankle Sprain), rientro stimato 29/12."
+     ],
+     "context": null
+    },
+    {
+     "short": "A. Dosunmu",
+     "team": "MIN",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "gain": 0.35
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.02,
+     "value_now": 0.02,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza A. Edwards (OUT, rientro stimato 18/01): +0.07 a partita in 28 gare senza di lui, -0.27 in 4 con lui (34 contro 26 minuti)."
+     ],
+     "context": {
+      "mate": "A. Edwards",
+      "mate_status": "Out",
+      "mate_return": "2027-01-18",
+      "delta": 0.21,
+      "with": -0.27,
+      "without": 0.07,
+      "with_n": 4,
+      "without_n": 28
+     }
+    },
+    {
+     "short": "T. Young",
+     "team": "WSH",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      3
+     ],
+     "best_fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "gain": 0.47
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.01,
+     "value_now": 0.01,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "C. Holmgren",
+     "team": "OKC",
+     "pos_c": true,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "gain": 0.16
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.01,
+     "value_now": 0.22,
+     "availability": 0.67,
+     "notes": [
+      "OUT (Knee), rientro stimato 02/01."
+     ],
+     "context": null
+    },
+    {
+     "short": "T. Murphy III",
+     "team": "BKN",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "gain": 0.26
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.03,
+     "value_now": -0.03,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "A. Thompson",
+     "team": "HOU",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "gain": 0.37
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.05,
+     "value_now": -0.05,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "M. Porter Jr.",
+     "team": "NO",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "gain": 0.16
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.07,
+     "value_now": -0.07,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "L. Markkanen",
+     "team": "UTAH",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "gain": 0.33
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.09,
+     "value_now": -0.05,
+     "availability": 0.9,
+     "notes": [
+      "DAY-TO-DAY (Calf Bruise), rientro stimato 26/12."
+     ],
+     "context": null
+    },
+    {
+     "short": "C. Murray-Boyles",
+     "team": "TOR",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "gain": 0.1
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.13,
+     "value_now": 0.39,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza S. Barnes (OUT, rientro stimato 28/12): +0.23 a partita in 8 gare senza di lui, -0.21 in 16 con lui (26 contro 24 minuti).",
+      "minuti in crescita: 30 negli ultimi 14 giorni, 25 in stagione."
+     ],
+     "context": {
+      "mate": "S. Barnes",
+      "mate_status": "Out",
+      "mate_return": "2026-12-28",
+      "delta": 0.42,
+      "with": -0.21,
+      "without": 0.23,
+      "with_n": 16,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "K. Ware",
+     "team": "MIL",
+     "pos_c": true,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "gain": 0.24
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.19,
+     "value_now": -0.02,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): +0.20 a partita in 8 gare senza di lui, -0.21 in 24 con lui (31 contro 21 minuti).",
+      "minuti in crescita: 30 negli ultimi 14 giorni, 23 in stagione."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.4,
+      "with": -0.21,
+      "without": 0.2,
+      "with_n": 24,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "T. Haliburton",
+     "team": "IND",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": null,
+     "waivers": null,
+     "ir": true,
+     "value": -0.22,
+     "value_now": 0.26,
+     "availability": 0.33,
+     "notes": [
+      "OUT (Hamstring Strain), rientro stimato 09/01."
+     ],
+     "context": null
+    }
+   ],
+   "moves": [
+    {
+     "fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "pos_c": true,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.12,
+      "value_now": -0.28,
+      "availability": 1.0,
+      "notes": [
+       "rende di meno senza F. Wagner (OUT, rientro stimato 29/12): -0.38 a partita in 5 gare senza di lui, -0.08 in 23 con lui (29 contro 32 minuti)."
+      ],
+      "context": {
+       "mate": "F. Wagner",
+       "mate_status": "Out",
+       "mate_return": "2026-12-29",
+       "delta": -0.29,
+       "with": -0.08,
+       "without": -0.38,
+       "with_n": 23,
+       "without_n": 5
+      }
+     },
+     "drop": "T. Young",
+     "gain": 0.47,
+     "delta": {
+      "pts": -0.55,
+      "reb": 1.71,
+      "ast": -2.45,
+      "stl": -0.02,
+      "blk": 0.71,
+      "tpm": -0.74,
+      "fg": 1.05,
+      "ft": -0.73
+     },
+     "alternatives": [
+      {
+       "short": "D. Acuff Jr.",
+       "gain": 0.4
+      },
+      {
+       "short": "A. Thompson",
+       "gain": 0.37
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "D. Sharpe",
+      "team": "BKN",
+      "pos_c": true,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.05,
+      "value_now": -0.05,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "T. Young",
+     "gain": 0.47,
+     "delta": {
+      "pts": -0.9,
+      "reb": 1.68,
+      "ast": -1.77,
+      "stl": 0.18,
+      "blk": 1.2,
+      "tpm": -1.08,
+      "fg": 0.88,
+      "ft": -0.68
+     },
+     "alternatives": [
+      {
+       "short": "D. Acuff Jr.",
+       "gain": 0.4
+      },
+      {
+       "short": "A. Thompson",
+       "gain": 0.36
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "J. Nurkic",
+      "team": "UTAH",
+      "pos_c": true,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.06,
+      "value_now": -0.12,
+      "availability": 0.9,
+      "notes": [
+       "DAY-TO-DAY (Foot), rientro stimato 26/12.",
+       "rende di meno senza D. Peterson (OUT, rientro stimato 30/12): -0.32 a partita in 4 gare senza di lui, +0.04 in 8 con lui (21 contro 21 minuti)."
+      ],
+      "context": {
+       "mate": "D. Peterson",
+       "mate_status": "Out",
+       "mate_return": "2026-12-30",
+       "delta": -0.33,
+       "with": 0.04,
+       "without": -0.32,
+       "with_n": 8,
+       "without_n": 4
+      }
+     },
+     "drop": "T. Young",
+     "gain": 0.42,
+     "delta": {
+      "pts": -1.09,
+      "reb": 1.46,
+      "ast": -0.68,
+      "stl": 0.27,
+      "blk": 0.21,
+      "tpm": -0.92,
+      "fg": 0.96,
+      "ft": -0.79
+     },
+     "alternatives": [
+      {
+       "short": "D. Acuff Jr.",
+       "gain": 0.36
+      },
+      {
+       "short": "A. Thompson",
+       "gain": 0.32
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "T. Harris",
+      "team": "SA",
+      "pos_c": false,
+      "games": [
+       1,
+       4,
+       3
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.19,
+      "value_now": -0.19,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "T. Young",
+     "gain": 0.34,
+     "delta": {
+      "pts": -0.86,
+      "reb": 1.19,
+      "ast": -2.32,
+      "stl": 0.42,
+      "blk": 0.37,
+      "tpm": -0.67,
+      "fg": 0.67,
+      "ft": -0.35
+     },
+     "alternatives": [
+      {
+       "short": "D. Acuff Jr.",
+       "gain": 0.28
+      },
+      {
+       "short": "A. Thompson",
+       "gain": 0.24
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "P. Reed",
+      "team": "DET",
+      "pos_c": true,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.26,
+      "value_now": -0.26,
+      "availability": 1.0,
+      "notes": [
+       "minuti in calo: 18 negli ultimi 14 giorni, 24 in stagione."
+      ],
+      "context": null
+     },
+     "drop": "T. Young",
+     "gain": 0.31,
+     "delta": {
+      "pts": -0.84,
+      "reb": 1.16,
+      "ast": -2.48,
+      "stl": 0.22,
+      "blk": 0.61,
+      "tpm": -1.19,
+      "fg": 0.75,
+      "ft": -0.42
+     },
+     "alternatives": [
+      {
+       "short": "D. Acuff Jr.",
+       "gain": 0.24
+      },
+      {
+       "short": "A. Thompson",
+       "gain": 0.21
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "J. Suggs",
+      "team": "ORL",
+      "pos_c": false,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.13,
+      "value_now": 0.17,
+      "availability": 1.0,
+      "notes": [
+       "rende di più senza F. Wagner (OUT, rientro stimato 29/12): +0.33 a partita in 6 gare senza di lui, -0.20 in 15 con lui (31 contro 28 minuti)."
+      ],
+      "context": {
+       "mate": "F. Wagner",
+       "mate_status": "Out",
+       "mate_return": "2026-12-29",
+       "delta": 0.51,
+       "with": -0.2,
+       "without": 0.33,
+       "with_n": 15,
+       "without_n": 6
+      }
+     },
+     "drop": "T. Young",
+     "gain": 0.31,
+     "delta": {
+      "pts": -0.62,
+      "reb": 0.79,
+      "ast": -1.3,
+      "stl": 0.41,
+      "blk": 0.24,
+      "tpm": -0.23,
+      "fg": 0.19,
+      "ft": -0.56
+     },
+     "alternatives": [
+      {
+       "short": "D. Acuff Jr.",
+       "gain": 0.25
+      },
+      {
+       "short": "A. Thompson",
+       "gain": 0.21
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "A. Black",
+      "team": "ORL",
+      "pos_c": false,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.06,
+      "value_now": -0.06,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "T. Young",
+     "gain": 0.28,
+     "delta": {
+      "pts": -0.48,
+      "reb": 0.6,
+      "ast": -1.34,
+      "stl": 0.55,
+      "blk": 0.7,
+      "tpm": -0.27,
+      "fg": 0.43,
+      "ft": -0.71
+     },
+     "alternatives": [
+      {
+       "short": "D. Acuff Jr.",
+       "gain": 0.22
+      },
+      {
+       "short": "A. Thompson",
+       "gain": 0.18
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "N. Queta",
+      "team": "BOS",
+      "pos_c": true,
+      "games": [
+       0,
+       4,
+       3
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.03,
+      "value_now": 0.03,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "T. Young",
+     "gain": 0.26,
+     "delta": {
+      "pts": -0.48,
+      "reb": 1.74,
+      "ast": -1.9,
+      "stl": -0.32,
+      "blk": 1.31,
+      "tpm": -0.81,
+      "fg": 1.3,
+      "ft": -0.66
+     },
+     "alternatives": [
+      {
+       "short": "D. Acuff Jr.",
+       "gain": 0.19
+      },
+      {
+       "short": "A. Thompson",
+       "gain": 0.16
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "T. Eason",
+      "team": "HOU",
+      "pos_c": false,
+      "games": [
+       1,
+       4,
+       3
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.01,
+      "value_now": 0.01,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "T. Young",
+     "gain": 0.26,
+     "delta": {
+      "pts": -0.51,
+      "reb": 0.85,
+      "ast": -2.31,
+      "stl": 0.4,
+      "blk": 1.22,
+      "tpm": -0.24,
+      "fg": 1.12,
+      "ft": -0.52
+     },
+     "alternatives": [
+      {
+       "short": "D. Acuff Jr.",
+       "gain": 0.2
+      },
+      {
+       "short": "A. Thompson",
+       "gain": 0.16
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "J. Holiday",
+      "team": "POR",
+      "pos_c": false,
+      "games": [
+       2,
+       2,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.08,
+      "value_now": -0.08,
+      "availability": 1.0,
+      "notes": [
+       "minuti in crescita: 33 negli ultimi 14 giorni, 29 in stagione."
+      ],
+      "context": null
+     },
+     "drop": "T. Young",
+     "gain": 0.24,
+     "delta": {
+      "pts": -0.43,
+      "reb": 0.5,
+      "ast": -1.13,
+      "stl": 0.96,
+      "blk": 0.15,
+      "tpm": -0.0,
+      "fg": 0.03,
+      "ft": -0.76
+     },
+     "alternatives": [
+      {
+       "short": "D. Acuff Jr.",
+       "gain": 0.17
+      },
+      {
+       "short": "A. Thompson",
+       "gain": 0.13
+      }
+     ]
+    }
+   ],
+   "watch": [
+    {
+     "short": "R. Rollins",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.26,
+     "value_now": 0.03,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): +0.30 a partita in 8 gare senza di lui, -0.30 in 22 con lui (32 contro 24 minuti)."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.58,
+      "with": -0.3,
+      "without": 0.3,
+      "with_n": 22,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "O. Dieng",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.68,
+     "value_now": -0.4,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): -0.11 a partita in 8 gare senza di lui, -0.73 in 14 con lui (24 contro 14 minuti)."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.58,
+      "with": -0.73,
+      "without": -0.11,
+      "with_n": 14,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "J. Suggs",
+     "team": "ORL",
+     "pos_c": false,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.13,
+     "value_now": 0.17,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza F. Wagner (OUT, rientro stimato 29/12): +0.33 a partita in 6 gare senza di lui, -0.20 in 15 con lui (31 contro 28 minuti)."
+     ],
+     "context": {
+      "mate": "F. Wagner",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.51,
+      "with": -0.2,
+      "without": 0.33,
+      "with_n": 15,
+      "without_n": 6
+     }
+    },
+    {
+     "short": "L. Dort",
+     "team": "ATL",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.27,
+     "value_now": -0.22,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza A. Wiggins (OUT, rientro stimato 10/01): +0.06 a partita in 3 gare senza di lui, -0.40 in 24 con lui (31 contro 25 minuti).",
+      "minuti in crescita: 31 negli ultimi 14 giorni, 26 in stagione."
+     ],
+     "context": {
+      "mate": "A. Wiggins",
+      "mate_status": "Out",
+      "mate_return": "2027-01-10",
+      "delta": 0.46,
+      "with": -0.4,
+      "without": 0.06,
+      "with_n": 24,
+      "without_n": 3
+     }
+    },
+    {
+     "short": "M. Johnson Jr.",
+     "team": "DAL",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.52,
+     "value_now": -0.3,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza P.J. Washington (OUT, rientro stimato 29/12): -0.15 a partita in 7 gare senza di lui, -0.56 in 21 con lui (25 contro 18 minuti).",
+      "minuti in crescita: 26 negli ultimi 14 giorni, 20 in stagione."
+     ],
+     "context": {
+      "mate": "P.J. Washington",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.4,
+      "with": -0.56,
+      "without": -0.15,
+      "with_n": 21,
+      "without_n": 7
+     }
+    },
+    {
+     "short": "J. Bouyea",
+     "team": "PHX",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.77,
+     "value_now": -0.55,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza C. Gillespie (OUT, rientro stimato 26/12): -0.37 a partita in 5 gare senza di lui, -0.79 in 12 con lui (21 contro 5 minuti).",
+      "minuti in crescita: 16 negli ultimi 14 giorni, 10 in stagione."
+     ],
+     "context": {
+      "mate": "C. Gillespie",
+      "mate_status": "Out",
+      "mate_return": "2026-12-26",
+      "delta": 0.4,
+      "with": -0.79,
+      "without": -0.37,
+      "with_n": 12,
+      "without_n": 5
+     }
+    },
+    {
+     "short": "G. Trent Jr.",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.72,
+     "value_now": -0.4,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): -0.34 a partita in 5 gare senza di lui, -0.78 in 9 con lui (21 contro 11 minuti).",
+      "minuti in crescita: 21 negli ultimi 14 giorni, 14 in stagione."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.4,
+      "with": -0.78,
+      "without": -0.34,
+      "with_n": 9,
+      "without_n": 5
+     }
+    },
+    {
+     "short": "N. Vucevic",
+     "team": "ORL",
+     "pos_c": true,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.6,
+     "value_now": -0.42,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza F. Wagner (OUT, rientro stimato 29/12): -0.24 a partita in 6 gare senza di lui, -0.64 in 20 con lui (23 contro 12 minuti).",
+      "minuti in crescita: 22 negli ultimi 14 giorni, 15 in stagione."
+     ],
+     "context": {
+      "mate": "F. Wagner",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.39,
+      "with": -0.64,
+      "without": -0.24,
+      "with_n": 20,
+      "without_n": 6
+     }
+    }
+   ]
+  },
+  "EET": {
+   "centers": 3,
+   "max_centers": 4,
+   "profile": {
+    "rank": {
+     "pts": 5,
+     "reb": 1,
+     "ast": 7,
+     "stl": 3,
+     "blk": 5,
+     "tpm": 6,
+     "fg": 4,
+     "ft": 6
+    },
+    "n": 8,
+    "weight": {
+     "pts": 1.33,
+     "reb": 1.24,
+     "ast": 0.18,
+     "stl": 1.16,
+     "blk": 0.86,
+     "tpm": 0.2,
+     "fg": 1.54,
+     "ft": 1.49
+    },
+    "p_cat": {
+     "pts": 0.49,
+     "reb": 0.82,
+     "ast": 0.14,
+     "stl": 0.71,
+     "blk": 0.54,
+     "tpm": 0.24,
+     "fg": 0.49,
+     "ft": 0.39
+    },
+    "p_win": 0.45,
+    "status": {
+     "pts": "bilico",
+     "reb": "bilico",
+     "ast": "punt",
+     "stl": "bilico",
+     "blk": "bilico",
+     "tpm": "punt",
+     "fg": "bilico",
+     "ft": "bilico"
+    }
+   },
+   "games_labels": [
+    "SETT.",
+    "+1",
+    "+2"
+   ],
+   "games_days": 16,
+   "roster": [
+    {
+     "short": "A. Davis",
+     "team": "WSH",
+     "pos_c": true,
+     "games": [
+      2,
+      3,
+      3
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": -0.46
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.37,
+     "value_now": 0.47,
+     "availability": 0.9,
+     "notes": [
+      "DAY-TO-DAY (Back Soreness), rientro stimato 26/12."
+     ],
+     "context": null
+    },
+    {
+     "short": "L. James",
+     "team": "PHI",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.06
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.15,
+     "value_now": 0.24,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Embiid (OUT, rientro stimato 29/12): +0.30 a partita in 6 gare senza di lui, +0.13 in 18 con lui (33 contro 33 minuti)."
+     ],
+     "context": {
+      "mate": "J. Embiid",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.16,
+      "with": 0.13,
+      "without": 0.3,
+      "with_n": 18,
+      "without_n": 6
+     }
+    },
+    {
+     "short": "J. Embiid",
+     "team": "PHI",
+     "pos_c": true,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": -0.18
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.15,
+     "value_now": 0.25,
+     "availability": 0.86,
+     "notes": [
+      "OUT (Ankle Sprain), rientro stimato 29/12."
+     ],
+     "context": null
+    },
+    {
+     "short": "S. Barnes",
+     "team": "TOR",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": -0.11
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.11,
+     "value_now": 0.18,
+     "availability": 0.9,
+     "notes": [
+      "OUT (Knee), rientro stimato 28/12."
+     ],
+     "context": null
+    },
+    {
+     "short": "D. White",
+     "team": "BOS",
+     "pos_c": false,
+     "games": [
+      0,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.18
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.11,
+     "value_now": 0.11,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "B. Adebayo",
+     "team": "MIA",
+     "pos_c": true,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": -0.02
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.05,
+     "value_now": 0.05,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "O. Anunoby",
+     "team": "NY",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      3
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.16
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.01,
+     "value_now": -0.13,
+     "availability": 1.0,
+     "notes": [
+      "rende di meno senza L. Shamet (OUT, rientro stimato 27/12): -0.41 a partita in 4 gare senza di lui, +0.03 in 21 con lui (34 contro 34 minuti)."
+     ],
+     "context": {
+      "mate": "L. Shamet",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": -0.43,
+      "with": 0.03,
+      "without": -0.41,
+      "with_n": 21,
+      "without_n": 4
+     }
+    },
+    {
+     "short": "K. Irving",
+     "team": "DAL",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.22
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.01,
+     "value_now": 0.03,
+     "availability": 0.86,
+     "notes": [
+      "OUT (Knee Not Specified), rientro stimato 29/12.",
+      "rende di meno senza P.J. Washington (OUT, rientro stimato 29/12): -0.26 a partita in 3 gare senza di lui, +0.08 in 17 con lui (27 contro 31 minuti)."
+     ],
+     "context": {
+      "mate": "P.J. Washington",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": -0.33,
+      "with": 0.08,
+      "without": -0.26,
+      "with_n": 17,
+      "without_n": 3
+     }
+    },
+    {
+     "short": "F. VanVleet",
+     "team": "HOU",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.31
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.03,
+     "value_now": -0.03,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "E. Mobley",
+     "team": "CLE",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.28
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.12,
+     "value_now": -0.12,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "D. Lillard",
+     "team": "POR",
+     "pos_c": false,
+     "games": [
+      2,
+      2,
+      4
+     ],
+     "best_fa": null,
+     "waivers": null,
+     "ir": true,
+     "value": -0.15,
+     "value_now": 0.01,
+     "availability": 0.67,
+     "notes": [
+      "OUT (Calf Soreness), rientro stimato 02/01."
+     ],
+     "context": null
+    },
+    {
+     "short": "D. Harper",
+     "team": "SA",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.32
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.16,
+     "value_now": -0.16,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "N. Powell",
+     "team": "CHI",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      5
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.28
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.21,
+     "value_now": -0.11,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza C. Wilson (OUT, rientro stimato 26/12): -0.09 a partita in 12 gare senza di lui, -0.23 in 8 con lui (30 contro 29 minuti)."
+     ],
+     "context": {
+      "mate": "C. Wilson",
+      "mate_status": "Out",
+      "mate_return": "2026-12-26",
+      "delta": 0.12,
+      "with": -0.23,
+      "without": -0.09,
+      "with_n": 8,
+      "without_n": 12
+     }
+    },
+    {
+     "short": "M. Thybulle",
+     "team": "LAL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.37
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.29,
+     "value_now": -0.35,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza L. Doncic (OUT, rientro stimato 27/12): -0.09 a partita in 5 gare senza di lui, -0.29 in 25 con lui (27 contro 23 minuti)."
+     ],
+     "context": {
+      "mate": "L. Doncic",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.19,
+      "with": -0.29,
+      "without": -0.09,
+      "with_n": 25,
+      "without_n": 5
+     }
+    }
+   ],
+   "moves": [
+    {
+     "fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "pos_c": true,
+      "games": [
+       1,
+       4,
+       3
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.02,
+      "value_now": 0.02,
+      "availability": 1.0,
+      "notes": [
+       "rende di più senza Jal. Williams (OUT, rientro stimato 02/03): -0.07 a partita in 23 gare senza di lui, -0.62 in 3 con lui (26 contro 13 minuti).",
+       "minuti in crescita: 29 negli ultimi 14 giorni, 24 in stagione."
+      ],
+      "context": {
+       "mate": "Jal. Williams",
+       "mate_status": "Out",
+       "mate_return": "2027-03-02",
+       "delta": 0.31,
+       "with": -0.62,
+       "without": -0.07,
+       "with_n": 3,
+       "without_n": 23
+      }
+     },
+     "drop": "M. Thybulle",
+     "gain": 0.37,
+     "delta": {
+      "pts": 0.95,
+      "reb": 1.51,
+      "ast": 0.59,
+      "stl": -1.08,
+      "blk": 1.26,
+      "tpm": -0.78,
+      "fg": 1.11,
+      "ft": -1.08
+     },
+     "alternatives": [
+      {
+       "short": "D. Harper",
+       "gain": 0.32
+      },
+      {
+       "short": "F. VanVleet",
+       "gain": 0.31
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "pos_c": true,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.12,
+      "value_now": -0.28,
+      "availability": 1.0,
+      "notes": [
+       "rende di meno senza F. Wagner (OUT, rientro stimato 29/12): -0.38 a partita in 5 gare senza di lui, -0.08 in 23 con lui (29 contro 32 minuti)."
+      ],
+      "context": {
+       "mate": "F. Wagner",
+       "mate_status": "Out",
+       "mate_return": "2026-12-29",
+       "delta": -0.29,
+       "with": -0.08,
+       "without": -0.38,
+       "with_n": 23,
+       "without_n": 5
+      }
+     },
+     "drop": "M. Thybulle",
+     "gain": 0.35,
+     "delta": {
+      "pts": 0.71,
+      "reb": 1.76,
+      "ast": 0.15,
+      "stl": -1.09,
+      "blk": -0.04,
+      "tpm": -0.25,
+      "fg": 0.51,
+      "ft": -0.36
+     },
+     "alternatives": [
+      {
+       "short": "D. Harper",
+       "gain": 0.3
+      },
+      {
+       "short": "F. VanVleet",
+       "gain": 0.29
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "N. Queta",
+      "team": "BOS",
+      "pos_c": true,
+      "games": [
+       0,
+       4,
+       3
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.03,
+      "value_now": 0.03,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "M. Thybulle",
+     "gain": 0.3,
+     "delta": {
+      "pts": 0.78,
+      "reb": 1.79,
+      "ast": 0.69,
+      "stl": -1.39,
+      "blk": 0.57,
+      "tpm": -0.32,
+      "fg": 0.76,
+      "ft": -0.29
+     },
+     "alternatives": [
+      {
+       "short": "D. Harper",
+       "gain": 0.25
+      },
+      {
+       "short": "F. VanVleet",
+       "gain": 0.24
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "D. Sharpe",
+      "team": "BKN",
+      "pos_c": true,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.05,
+      "value_now": -0.05,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "M. Thybulle",
+     "gain": 0.3,
+     "delta": {
+      "pts": 0.36,
+      "reb": 1.73,
+      "ast": 0.83,
+      "stl": -0.89,
+      "blk": 0.46,
+      "tpm": -0.59,
+      "fg": 0.34,
+      "ft": -0.31
+     },
+     "alternatives": [
+      {
+       "short": "D. Harper",
+       "gain": 0.25
+      },
+      {
+       "short": "F. VanVleet",
+       "gain": 0.24
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "T. Eason",
+      "team": "HOU",
+      "pos_c": false,
+      "games": [
+       1,
+       4,
+       3
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.01,
+      "value_now": 0.01,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "M. Thybulle",
+     "gain": 0.3,
+     "delta": {
+      "pts": 0.75,
+      "reb": 0.9,
+      "ast": 0.28,
+      "stl": -0.67,
+      "blk": 0.48,
+      "tpm": 0.24,
+      "fg": 0.58,
+      "ft": -0.15
+     },
+     "alternatives": [
+      {
+       "short": "D. Harper",
+       "gain": 0.25
+      },
+      {
+       "short": "F. VanVleet",
+       "gain": 0.24
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "J. Hayes",
+      "team": "UTAH",
+      "pos_c": true,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.23,
+      "value_now": -0.32,
+      "availability": 1.0,
+      "notes": [
+       "rende di meno senza D. Peterson (OUT, rientro stimato 30/12): -0.48 a partita in 4 gare senza di lui, -0.20 in 23 con lui (20 contro 23 minuti)."
+      ],
+      "context": {
+       "mate": "D. Peterson",
+       "mate_status": "Out",
+       "mate_return": "2026-12-30",
+       "delta": -0.27,
+       "with": -0.2,
+       "without": -0.48,
+       "with_n": 23,
+       "without_n": 4
+      }
+     },
+     "drop": "M. Thybulle",
+     "gain": 0.22,
+     "delta": {
+      "pts": 0.46,
+      "reb": 1.1,
+      "ast": 0.23,
+      "stl": -1.21,
+      "blk": 0.21,
+      "tpm": -0.79,
+      "fg": 0.77,
+      "ft": -0.3
+     },
+     "alternatives": [
+      {
+       "short": "D. Harper",
+       "gain": 0.16
+      },
+      {
+       "short": "F. VanVleet",
+       "gain": 0.15
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "J. Poeltl",
+      "team": "TOR",
+      "pos_c": true,
+      "games": [
+       1,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.26,
+      "value_now": -0.24,
+      "availability": 1.0,
+      "notes": [
+       "OUT (Oblique Strain), rientro stimato 26/12.",
+       "rende di più senza S. Barnes (OUT, rientro stimato 28/12): +0.03 a partita in 7 gare senza di lui, -0.28 in 18 con lui (28 contro 25 minuti)."
+      ],
+      "context": {
+       "mate": "S. Barnes",
+       "mate_status": "Out",
+       "mate_return": "2026-12-28",
+       "delta": 0.3,
+       "with": -0.28,
+       "without": 0.03,
+       "with_n": 18,
+       "without_n": 7
+      }
+     },
+     "drop": "M. Thybulle",
+     "gain": 0.19,
+     "delta": {
+      "pts": 0.51,
+      "reb": 1.26,
+      "ast": 0.11,
+      "stl": -0.99,
+      "blk": -0.05,
+      "tpm": -0.79,
+      "fg": 0.68,
+      "ft": -0.54
+     },
+     "alternatives": [
+      {
+       "short": "D. Harper",
+       "gain": 0.13
+      },
+      {
+       "short": "F. VanVleet",
+       "gain": 0.12
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "Z. Edey",
+      "team": "MEM",
+      "pos_c": true,
+      "games": [
+       2,
+       2,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.23,
+      "value_now": -0.23,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "M. Thybulle",
+     "gain": 0.19,
+     "delta": {
+      "pts": 0.42,
+      "reb": 1.24,
+      "ast": 0.07,
+      "stl": -1.59,
+      "blk": 0.25,
+      "tpm": -0.72,
+      "fg": 0.68,
+      "ft": 0.12
+     },
+     "alternatives": [
+      {
+       "short": "D. Harper",
+       "gain": 0.14
+      },
+      {
+       "short": "F. VanVleet",
+       "gain": 0.13
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "P. Reed",
+      "team": "DET",
+      "pos_c": true,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.26,
+      "value_now": -0.26,
+      "availability": 1.0,
+      "notes": [
+       "minuti in calo: 18 negli ultimi 14 giorni, 24 in stagione."
+      ],
+      "context": null
+     },
+     "drop": "M. Thybulle",
+     "gain": 0.18,
+     "delta": {
+      "pts": 0.43,
+      "reb": 1.21,
+      "ast": 0.11,
+      "stl": -0.85,
+      "blk": -0.13,
+      "tpm": -0.71,
+      "fg": 0.21,
+      "ft": -0.05
+     },
+     "alternatives": [
+      {
+       "short": "D. Harper",
+       "gain": 0.12
+      },
+      {
+       "short": "F. VanVleet",
+       "gain": 0.11
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "A. Black",
+      "team": "ORL",
+      "pos_c": false,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.06,
+      "value_now": -0.06,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "M. Thybulle",
+     "gain": 0.18,
+     "delta": {
+      "pts": 0.78,
+      "reb": 0.65,
+      "ast": 1.25,
+      "stl": -0.52,
+      "blk": -0.04,
+      "tpm": 0.21,
+      "fg": -0.11,
+      "ft": -0.34
+     },
+     "alternatives": [
+      {
+       "short": "D. Harper",
+       "gain": 0.12
+      },
+      {
+       "short": "F. VanVleet",
+       "gain": 0.12
+      }
+     ]
+    }
+   ],
+   "watch": [
+    {
+     "short": "R. Rollins",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.26,
+     "value_now": 0.03,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): +0.30 a partita in 8 gare senza di lui, -0.30 in 22 con lui (32 contro 24 minuti)."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.58,
+      "with": -0.3,
+      "without": 0.3,
+      "with_n": 22,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "O. Dieng",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.68,
+     "value_now": -0.4,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): -0.11 a partita in 8 gare senza di lui, -0.73 in 14 con lui (24 contro 14 minuti)."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.58,
+      "with": -0.73,
+      "without": -0.11,
+      "with_n": 14,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "J. Suggs",
+     "team": "ORL",
+     "pos_c": false,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.13,
+     "value_now": 0.17,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza F. Wagner (OUT, rientro stimato 29/12): +0.33 a partita in 6 gare senza di lui, -0.20 in 15 con lui (31 contro 28 minuti)."
+     ],
+     "context": {
+      "mate": "F. Wagner",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.51,
+      "with": -0.2,
+      "without": 0.33,
+      "with_n": 15,
+      "without_n": 6
+     }
+    },
+    {
+     "short": "L. Dort",
+     "team": "ATL",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.27,
+     "value_now": -0.22,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza A. Wiggins (OUT, rientro stimato 10/01): +0.06 a partita in 3 gare senza di lui, -0.40 in 24 con lui (31 contro 25 minuti).",
+      "minuti in crescita: 31 negli ultimi 14 giorni, 26 in stagione."
+     ],
+     "context": {
+      "mate": "A. Wiggins",
+      "mate_status": "Out",
+      "mate_return": "2027-01-10",
+      "delta": 0.46,
+      "with": -0.4,
+      "without": 0.06,
+      "with_n": 24,
+      "without_n": 3
+     }
+    },
+    {
+     "short": "M. Johnson Jr.",
+     "team": "DAL",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.52,
+     "value_now": -0.3,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza P.J. Washington (OUT, rientro stimato 29/12): -0.15 a partita in 7 gare senza di lui, -0.56 in 21 con lui (25 contro 18 minuti).",
+      "minuti in crescita: 26 negli ultimi 14 giorni, 20 in stagione."
+     ],
+     "context": {
+      "mate": "P.J. Washington",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.4,
+      "with": -0.56,
+      "without": -0.15,
+      "with_n": 21,
+      "without_n": 7
+     }
+    },
+    {
+     "short": "J. Bouyea",
+     "team": "PHX",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.77,
+     "value_now": -0.55,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza C. Gillespie (OUT, rientro stimato 26/12): -0.37 a partita in 5 gare senza di lui, -0.79 in 12 con lui (21 contro 5 minuti).",
+      "minuti in crescita: 16 negli ultimi 14 giorni, 10 in stagione."
+     ],
+     "context": {
+      "mate": "C. Gillespie",
+      "mate_status": "Out",
+      "mate_return": "2026-12-26",
+      "delta": 0.4,
+      "with": -0.79,
+      "without": -0.37,
+      "with_n": 12,
+      "without_n": 5
+     }
+    },
+    {
+     "short": "G. Trent Jr.",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.72,
+     "value_now": -0.4,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): -0.34 a partita in 5 gare senza di lui, -0.78 in 9 con lui (21 contro 11 minuti).",
+      "minuti in crescita: 21 negli ultimi 14 giorni, 14 in stagione."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.4,
+      "with": -0.78,
+      "without": -0.34,
+      "with_n": 9,
+      "without_n": 5
+     }
+    },
+    {
+     "short": "N. Vucevic",
+     "team": "ORL",
+     "pos_c": true,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.6,
+     "value_now": -0.42,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza F. Wagner (OUT, rientro stimato 29/12): -0.24 a partita in 6 gare senza di lui, -0.64 in 20 con lui (23 contro 12 minuti).",
+      "minuti in crescita: 22 negli ultimi 14 giorni, 15 in stagione."
+     ],
+     "context": {
+      "mate": "F. Wagner",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.39,
+      "with": -0.64,
+      "without": -0.24,
+      "with_n": 20,
+      "without_n": 6
+     }
+    }
+   ]
+  },
+  "FCRB": {
+   "centers": 3,
+   "max_centers": 4,
+   "profile": {
+    "rank": {
+     "pts": 8,
+     "reb": 4,
+     "ast": 5,
+     "stl": 8,
+     "blk": 6,
+     "tpm": 8,
+     "fg": 5,
+     "ft": 7
+    },
+    "n": 8,
+    "weight": {
+     "pts": 0.19,
+     "reb": 2.57,
+     "ast": 1.36,
+     "stl": 0.31,
+     "blk": 0.29,
+     "tpm": 0.37,
+     "fg": 2.41,
+     "ft": 0.51
+    },
+    "p_cat": {
+     "pts": 0.03,
+     "reb": 0.56,
+     "ast": 0.49,
+     "stl": 0.08,
+     "blk": 0.25,
+     "tpm": 0.14,
+     "fg": 0.43,
+     "ft": 0.31
+    },
+    "p_win": 0.08,
+    "status": {
+     "pts": "punt",
+     "reb": "bilico",
+     "ast": "bilico",
+     "stl": "punt",
+     "blk": "punt",
+     "tpm": "punt",
+     "fg": "bilico",
+     "ft": "punt"
+    }
+   },
+   "games_labels": [
+    "SETT.",
+    "+1",
+    "+2"
+   ],
+   "games_days": 16,
+   "roster": [
+    {
+     "short": "C. Cunningham",
+     "team": "DET",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "J. Nurkic",
+      "team": "UTAH",
+      "gain": 0.13
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.34,
+     "value_now": 0.38,
+     "availability": 0.95,
+     "notes": [
+      "OUT (Knee), rientro stimato 27/12."
+     ],
+     "context": null
+    },
+    {
+     "short": "L. Ball",
+     "team": "MIN",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "J. Nurkic",
+      "team": "UTAH",
+      "gain": 0.33
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.28,
+     "value_now": 0.28,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza A. Edwards (OUT, rientro stimato 18/01): +0.20 a partita in 21 gare senza di lui, -0.08 in 4 con lui (31 contro 25 minuti)."
+     ],
+     "context": {
+      "mate": "A. Edwards",
+      "mate_status": "Out",
+      "mate_return": "2027-01-18",
+      "delta": 0.18,
+      "with": -0.08,
+      "without": 0.2,
+      "with_n": 4,
+      "without_n": 21
+     }
+    },
+    {
+     "short": "P. Banchero",
+     "team": "ORL",
+     "pos_c": false,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": null,
+     "ir": true,
+     "value": 0.13,
+     "value_now": 0.23,
+     "availability": 0.86,
+     "notes": [
+      "OUT (Ankle Sprain), rientro stimato 29/12."
+     ],
+     "context": null
+    },
+    {
+     "short": "T. Herro",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "J. Nurkic",
+      "team": "UTAH",
+      "gain": 0.54
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.05,
+     "value_now": -0.25,
+     "availability": 0.95,
+     "notes": [
+      "OUT (Back Spasms), rientro stimato 27/12.",
+      "rende di meno senza J. Jaquez Jr. (OUT, rientro stimato 27/12): -0.28 a partita in 3 gare senza di lui, +0.09 in 23 con lui (29 contro 32 minuti)."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": -0.37,
+      "with": 0.09,
+      "without": -0.28,
+      "with_n": 23,
+      "without_n": 3
+     }
+    },
+    {
+     "short": "I. Hartenstein",
+     "team": "OKC",
+     "pos_c": true,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "J. Nurkic",
+      "team": "UTAH",
+      "gain": -0.15
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.05,
+     "value_now": 0.05,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza A. Mitchell (OUT, rientro stimato 01/10): +0.28 a partita in 6 gare senza di lui, -0.15 in 23 con lui (32 contro 26 minuti).",
+      "minuti in crescita: 32 negli ultimi 14 giorni, 27 in stagione."
+     ],
+     "context": {
+      "mate": "A. Mitchell",
+      "mate_status": "Out",
+      "mate_return": "2027-10-01",
+      "delta": 0.42,
+      "with": -0.15,
+      "without": 0.28,
+      "with_n": 23,
+      "without_n": 6
+     }
+    },
+    {
+     "short": "J. Brown",
+     "team": "PHI",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "J. Nurkic",
+      "team": "UTAH",
+      "gain": 0.35
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.03,
+     "value_now": -0.28,
+     "availability": 1.0,
+     "notes": [
+      "rende di meno senza J. Embiid (OUT, rientro stimato 29/12): -0.36 a partita in 8 gare senza di lui, +0.12 in 12 con lui (31 contro 33 minuti)."
+     ],
+     "context": {
+      "mate": "J. Embiid",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": -0.44,
+      "with": 0.12,
+      "without": -0.36,
+      "with_n": 12,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "J. Giddey",
+     "team": "CHI",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      5
+     ],
+     "best_fa": {
+      "short": "J. Nurkic",
+      "team": "UTAH",
+      "gain": 0.11
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.0,
+     "value_now": -0.03,
+     "availability": 1.0,
+     "notes": [
+      "rende di meno senza J. Smith (OUT, rientro stimato 29/12): -0.20 a partita in 6 gare senza di lui, +0.01 in 22 con lui (28 contro 29 minuti)."
+     ],
+     "context": {
+      "mate": "J. Smith",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": -0.21,
+      "with": 0.01,
+      "without": -0.2,
+      "with_n": 22,
+      "without_n": 6
+     }
+    },
+    {
+     "short": "Z. Williamson",
+     "team": "NO",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": {
+      "short": "J. Nurkic",
+      "team": "UTAH",
+      "gain": 0.41
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.01,
+     "value_now": -0.01,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "P. Siakam",
+     "team": "IND",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "J. Nurkic",
+      "team": "UTAH",
+      "gain": 0.49
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.05,
+     "value_now": -0.05,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "I. Zubac",
+     "team": "IND",
+     "pos_c": true,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "J. Nurkic",
+      "team": "UTAH",
+      "gain": -0.09
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.16,
+     "value_now": -0.16,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "J. Hart",
+     "team": "NY",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      3
+     ],
+     "best_fa": {
+      "short": "J. Nurkic",
+      "team": "UTAH",
+      "gain": 0.51
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.18,
+     "value_now": -0.14,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza L. Shamet (OUT, rientro stimato 27/12): -0.01 a partita in 4 gare senza di lui, -0.19 in 22 con lui (35 contro 31 minuti)."
+     ],
+     "context": {
+      "mate": "L. Shamet",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.17,
+      "with": -0.19,
+      "without": -0.01,
+      "with_n": 22,
+      "without_n": 4
+     }
+    },
+    {
+     "short": "B. Ingram",
+     "team": "LAC",
+     "pos_c": false,
+     "games": [
+      2,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "J. Nurkic",
+      "team": "UTAH",
+      "gain": 0.68
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.22,
+     "value_now": -0.22,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "R. Gobert",
+     "team": "MIN",
+     "pos_c": true,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "J. Nurkic",
+      "team": "UTAH",
+      "gain": 0.08
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.32,
+     "value_now": -0.32,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "D. Murray",
+     "team": "PHX",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": {
+      "short": "J. Nurkic",
+      "team": "UTAH",
+      "gain": 0.83
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.47,
+     "value_now": -0.38,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza D. Brooks (OUT, rientro stimato 30/12): -0.32 a partita in 3 gare senza di lui, -0.52 in 5 con lui (27 contro 22 minuti)."
+     ],
+     "context": {
+      "mate": "D. Brooks",
+      "mate_status": "Out",
+      "mate_return": "2026-12-30",
+      "delta": 0.17,
+      "with": -0.52,
+      "without": -0.32,
+      "with_n": 5,
+      "without_n": 3
+     }
+    }
+   ],
+   "moves": [
+    {
+     "fa": {
+      "short": "J. Nurkic",
+      "team": "UTAH",
+      "pos_c": true,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.06,
+      "value_now": -0.12,
+      "availability": 0.9,
+      "notes": [
+       "DAY-TO-DAY (Foot), rientro stimato 26/12.",
+       "rende di meno senza D. Peterson (OUT, rientro stimato 30/12): -0.32 a partita in 4 gare senza di lui, +0.04 in 8 con lui (21 contro 21 minuti)."
+      ],
+      "context": {
+       "mate": "D. Peterson",
+       "mate_status": "Out",
+       "mate_return": "2026-12-30",
+       "delta": -0.33,
+       "with": 0.04,
+       "without": -0.32,
+       "with_n": 8,
+       "without_n": 4
+      }
+     },
+     "drop": "D. Murray",
+     "gain": 0.83,
+     "delta": {
+      "pts": -0.3,
+      "reb": 1.17,
+      "ast": 1.36,
+      "stl": 0.43,
+      "blk": 0.34,
+      "tpm": -0.11,
+      "fg": 0.67,
+      "ft": -0.31
+     },
+     "alternatives": [
+      {
+       "short": "B. Ingram",
+       "gain": 0.68
+      },
+      {
+       "short": "T. Herro",
+       "gain": 0.54
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "pos_c": true,
+      "games": [
+       1,
+       4,
+       3
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.02,
+      "value_now": 0.02,
+      "availability": 1.0,
+      "notes": [
+       "rende di più senza Jal. Williams (OUT, rientro stimato 02/03): -0.07 a partita in 23 gare senza di lui, -0.62 in 3 con lui (26 contro 13 minuti).",
+       "minuti in crescita: 29 negli ultimi 14 giorni, 24 in stagione."
+      ],
+      "context": {
+       "mate": "Jal. Williams",
+       "mate_status": "Out",
+       "mate_return": "2027-03-02",
+       "delta": 0.31,
+       "with": -0.62,
+       "without": -0.07,
+       "with_n": 3,
+       "without_n": 23
+      }
+     },
+     "drop": "D. Murray",
+     "gain": 0.76,
+     "delta": {
+      "pts": 0.48,
+      "reb": 1.18,
+      "ast": 0.03,
+      "stl": 0.15,
+      "blk": 2.14,
+      "tpm": -0.45,
+      "fg": 1.36,
+      "ft": -0.97
+     },
+     "alternatives": [
+      {
+       "short": "B. Ingram",
+       "gain": 0.61
+      },
+      {
+       "short": "T. Herro",
+       "gain": 0.47
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "pos_c": true,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.12,
+      "value_now": -0.28,
+      "availability": 1.0,
+      "notes": [
+       "rende di meno senza F. Wagner (OUT, rientro stimato 29/12): -0.38 a partita in 5 gare senza di lui, -0.08 in 23 con lui (29 contro 32 minuti)."
+      ],
+      "context": {
+       "mate": "F. Wagner",
+       "mate_status": "Out",
+       "mate_return": "2026-12-29",
+       "delta": -0.29,
+       "with": -0.08,
+       "without": -0.38,
+       "with_n": 23,
+       "without_n": 5
+      }
+     },
+     "drop": "D. Murray",
+     "gain": 0.73,
+     "delta": {
+      "pts": 0.24,
+      "reb": 1.43,
+      "ast": -0.41,
+      "stl": 0.15,
+      "blk": 0.84,
+      "tpm": 0.07,
+      "fg": 0.76,
+      "ft": -0.26
+     },
+     "alternatives": [
+      {
+       "short": "B. Ingram",
+       "gain": 0.58
+      },
+      {
+       "short": "T. Herro",
+       "gain": 0.44
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "D. Sharpe",
+      "team": "BKN",
+      "pos_c": true,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.05,
+      "value_now": -0.05,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "D. Murray",
+     "gain": 0.73,
+     "delta": {
+      "pts": -0.11,
+      "reb": 1.4,
+      "ast": 0.27,
+      "stl": 0.34,
+      "blk": 1.33,
+      "tpm": -0.27,
+      "fg": 0.59,
+      "ft": -0.2
+     },
+     "alternatives": [
+      {
+       "short": "B. Ingram",
+       "gain": 0.58
+      },
+      {
+       "short": "T. Herro",
+       "gain": 0.44
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "N. Queta",
+      "team": "BOS",
+      "pos_c": true,
+      "games": [
+       0,
+       4,
+       3
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.03,
+      "value_now": 0.03,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "D. Murray",
+     "gain": 0.71,
+     "delta": {
+      "pts": 0.31,
+      "reb": 1.45,
+      "ast": 0.13,
+      "stl": -0.16,
+      "blk": 1.44,
+      "tpm": 0.0,
+      "fg": 1.01,
+      "ft": -0.18
+     },
+     "alternatives": [
+      {
+       "short": "B. Ingram",
+       "gain": 0.56
+      },
+      {
+       "short": "T. Herro",
+       "gain": 0.42
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "J. Hayes",
+      "team": "UTAH",
+      "pos_c": true,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.23,
+      "value_now": -0.32,
+      "availability": 1.0,
+      "notes": [
+       "rende di meno senza D. Peterson (OUT, rientro stimato 30/12): -0.48 a partita in 4 gare senza di lui, -0.20 in 23 con lui (20 contro 23 minuti)."
+      ],
+      "context": {
+       "mate": "D. Peterson",
+       "mate_status": "Out",
+       "mate_return": "2026-12-30",
+       "delta": -0.27,
+       "with": -0.2,
+       "without": -0.48,
+       "with_n": 23,
+       "without_n": 4
+      }
+     },
+     "drop": "D. Murray",
+     "gain": 0.52,
+     "delta": {
+      "pts": -0.01,
+      "reb": 0.77,
+      "ast": -0.33,
+      "stl": 0.03,
+      "blk": 1.08,
+      "tpm": -0.46,
+      "fg": 1.02,
+      "ft": -0.19
+     },
+     "alternatives": [
+      {
+       "short": "B. Ingram",
+       "gain": 0.37
+      },
+      {
+       "short": "T. Herro",
+       "gain": 0.23
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "J. Poeltl",
+      "team": "TOR",
+      "pos_c": true,
+      "games": [
+       1,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.26,
+      "value_now": -0.24,
+      "availability": 1.0,
+      "notes": [
+       "OUT (Oblique Strain), rientro stimato 26/12.",
+       "rende di più senza S. Barnes (OUT, rientro stimato 28/12): +0.03 a partita in 7 gare senza di lui, -0.28 in 18 con lui (28 contro 25 minuti)."
+      ],
+      "context": {
+       "mate": "S. Barnes",
+       "mate_status": "Out",
+       "mate_return": "2026-12-28",
+       "delta": 0.3,
+       "with": -0.28,
+       "without": 0.03,
+       "with_n": 18,
+       "without_n": 7
+      }
+     },
+     "drop": "D. Murray",
+     "gain": 0.51,
+     "delta": {
+      "pts": 0.04,
+      "reb": 0.93,
+      "ast": -0.44,
+      "stl": 0.25,
+      "blk": 0.83,
+      "tpm": -0.46,
+      "fg": 0.92,
+      "ft": -0.44
+     },
+     "alternatives": [
+      {
+       "short": "B. Ingram",
+       "gain": 0.36
+      },
+      {
+       "short": "T. Herro",
+       "gain": 0.22
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "D. Gafford",
+      "team": "DAL",
+      "pos_c": true,
+      "games": [
+       1,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.16,
+      "value_now": -0.12,
+      "availability": 1.0,
+      "notes": [
+       "rende di più senza K. Irving (OUT, rientro stimato 29/12): -0.01 a partita in 9 gare senza di lui, -0.18 in 20 con lui (26 contro 24 minuti).",
+       "minuti in crescita: 29 negli ultimi 14 giorni, 25 in stagione."
+      ],
+      "context": {
+       "mate": "K. Irving",
+       "mate_status": "Out",
+       "mate_return": "2026-12-29",
+       "delta": 0.16,
+       "with": -0.18,
+       "without": -0.01,
+       "with_n": 20,
+       "without_n": 9
+      }
+     },
+     "drop": "D. Murray",
+     "gain": 0.49,
+     "delta": {
+      "pts": 0.02,
+      "reb": 0.67,
+      "ast": -0.13,
+      "stl": 0.2,
+      "blk": 1.54,
+      "tpm": -0.25,
+      "fg": 1.08,
+      "ft": -0.7
+     },
+     "alternatives": [
+      {
+       "short": "B. Ingram",
+       "gain": 0.33
+      },
+      {
+       "short": "T. Herro",
+       "gain": 0.2
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "Z. Edey",
+      "team": "MEM",
+      "pos_c": true,
+      "games": [
+       2,
+       2,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.23,
+      "value_now": -0.23,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "D. Murray",
+     "gain": 0.47,
+     "delta": {
+      "pts": -0.05,
+      "reb": 0.9,
+      "ast": -0.49,
+      "stl": -0.35,
+      "blk": 1.13,
+      "tpm": -0.39,
+      "fg": 0.93,
+      "ft": 0.23
+     },
+     "alternatives": [
+      {
+       "short": "B. Ingram",
+       "gain": 0.32
+      },
+      {
+       "short": "T. Herro",
+       "gain": 0.18
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "T. Eason",
+      "team": "HOU",
+      "pos_c": false,
+      "games": [
+       1,
+       4,
+       3
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.01,
+      "value_now": 0.01,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "D. Murray",
+     "gain": 0.44,
+     "delta": {
+      "pts": 0.28,
+      "reb": 0.56,
+      "ast": -0.28,
+      "stl": 0.56,
+      "blk": 1.35,
+      "tpm": 0.56,
+      "fg": 0.82,
+      "ft": -0.05
+     },
+     "alternatives": [
+      {
+       "short": "B. Ingram",
+       "gain": 0.29
+      },
+      {
+       "short": "T. Herro",
+       "gain": 0.15
+      }
+     ]
+    }
+   ],
+   "watch": [
+    {
+     "short": "R. Rollins",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.26,
+     "value_now": 0.03,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): +0.30 a partita in 8 gare senza di lui, -0.30 in 22 con lui (32 contro 24 minuti)."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.58,
+      "with": -0.3,
+      "without": 0.3,
+      "with_n": 22,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "O. Dieng",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.68,
+     "value_now": -0.4,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): -0.11 a partita in 8 gare senza di lui, -0.73 in 14 con lui (24 contro 14 minuti)."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.58,
+      "with": -0.73,
+      "without": -0.11,
+      "with_n": 14,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "J. Suggs",
+     "team": "ORL",
+     "pos_c": false,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.13,
+     "value_now": 0.17,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza F. Wagner (OUT, rientro stimato 29/12): +0.33 a partita in 6 gare senza di lui, -0.20 in 15 con lui (31 contro 28 minuti)."
+     ],
+     "context": {
+      "mate": "F. Wagner",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.51,
+      "with": -0.2,
+      "without": 0.33,
+      "with_n": 15,
+      "without_n": 6
+     }
+    },
+    {
+     "short": "L. Dort",
+     "team": "ATL",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.27,
+     "value_now": -0.22,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza A. Wiggins (OUT, rientro stimato 10/01): +0.06 a partita in 3 gare senza di lui, -0.40 in 24 con lui (31 contro 25 minuti).",
+      "minuti in crescita: 31 negli ultimi 14 giorni, 26 in stagione."
+     ],
+     "context": {
+      "mate": "A. Wiggins",
+      "mate_status": "Out",
+      "mate_return": "2027-01-10",
+      "delta": 0.46,
+      "with": -0.4,
+      "without": 0.06,
+      "with_n": 24,
+      "without_n": 3
+     }
+    },
+    {
+     "short": "M. Johnson Jr.",
+     "team": "DAL",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.52,
+     "value_now": -0.3,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza P.J. Washington (OUT, rientro stimato 29/12): -0.15 a partita in 7 gare senza di lui, -0.56 in 21 con lui (25 contro 18 minuti).",
+      "minuti in crescita: 26 negli ultimi 14 giorni, 20 in stagione."
+     ],
+     "context": {
+      "mate": "P.J. Washington",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.4,
+      "with": -0.56,
+      "without": -0.15,
+      "with_n": 21,
+      "without_n": 7
+     }
+    },
+    {
+     "short": "J. Bouyea",
+     "team": "PHX",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.77,
+     "value_now": -0.55,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza C. Gillespie (OUT, rientro stimato 26/12): -0.37 a partita in 5 gare senza di lui, -0.79 in 12 con lui (21 contro 5 minuti).",
+      "minuti in crescita: 16 negli ultimi 14 giorni, 10 in stagione."
+     ],
+     "context": {
+      "mate": "C. Gillespie",
+      "mate_status": "Out",
+      "mate_return": "2026-12-26",
+      "delta": 0.4,
+      "with": -0.79,
+      "without": -0.37,
+      "with_n": 12,
+      "without_n": 5
+     }
+    },
+    {
+     "short": "G. Trent Jr.",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.72,
+     "value_now": -0.4,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): -0.34 a partita in 5 gare senza di lui, -0.78 in 9 con lui (21 contro 11 minuti).",
+      "minuti in crescita: 21 negli ultimi 14 giorni, 14 in stagione."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.4,
+      "with": -0.78,
+      "without": -0.34,
+      "with_n": 9,
+      "without_n": 5
+     }
+    },
+    {
+     "short": "N. Vucevic",
+     "team": "ORL",
+     "pos_c": true,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.6,
+     "value_now": -0.42,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza F. Wagner (OUT, rientro stimato 29/12): -0.24 a partita in 6 gare senza di lui, -0.64 in 20 con lui (23 contro 12 minuti).",
+      "minuti in crescita: 22 negli ultimi 14 giorni, 15 in stagione."
+     ],
+     "context": {
+      "mate": "F. Wagner",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.39,
+      "with": -0.64,
+      "without": -0.24,
+      "with_n": 20,
+      "without_n": 6
+     }
+    }
+   ]
+  },
+  "JAPO": {
+   "centers": 4,
+   "max_centers": 4,
+   "profile": {
+    "rank": {
+     "pts": 6,
+     "reb": 8,
+     "ast": 1,
+     "stl": 1,
+     "blk": 7,
+     "tpm": 5,
+     "fg": 3,
+     "ft": 4
+    },
+    "n": 8,
+    "weight": {
+     "pts": 1.45,
+     "reb": 0.25,
+     "ast": 0.19,
+     "stl": 1.15,
+     "blk": 0.16,
+     "tpm": 1.29,
+     "fg": 1.83,
+     "ft": 1.67
+    },
+    "p_cat": {
+     "pts": 0.32,
+     "reb": 0.16,
+     "ast": 0.97,
+     "stl": 0.8,
+     "blk": 0.16,
+     "tpm": 0.39,
+     "fg": 0.5,
+     "ft": 0.48
+    },
+    "p_win": 0.43,
+    "status": {
+     "pts": "bilico",
+     "reb": "punt",
+     "ast": "sicura",
+     "stl": "bilico",
+     "blk": "punt",
+     "tpm": "bilico",
+     "fg": "bilico",
+     "ft": "bilico"
+    }
+   },
+   "games_labels": [
+    "SETT.",
+    "+1",
+    "+2"
+   ],
+   "games_days": 16,
+   "roster": [
+    {
+     "short": "J. Harden",
+     "team": "CLE",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": -0.1
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.33,
+     "value_now": 0.33,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "A. Sengun",
+     "team": "HOU",
+     "pos_c": true,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.03
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.33,
+     "value_now": 0.33,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "F. Wagner",
+     "team": "ORL",
+     "pos_c": false,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": -0.04
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.19,
+     "value_now": 0.3,
+     "availability": 0.86,
+     "notes": [
+      "OUT (Ankle Sprain), rientro stimato 29/12."
+     ],
+     "context": null
+    },
+    {
+     "short": "D. Booker",
+     "team": "PHX",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": -0.15
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.12,
+     "value_now": 0.16,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza C. Gillespie (OUT, rientro stimato 26/12): +0.30 a partita in 5 gare senza di lui, +0.11 in 25 con lui (35 contro 35 minuti)."
+     ],
+     "context": {
+      "mate": "C. Gillespie",
+      "mate_status": "Out",
+      "mate_return": "2026-12-26",
+      "delta": 0.18,
+      "with": 0.11,
+      "without": 0.3,
+      "with_n": 25,
+      "without_n": 5
+     }
+    },
+    {
+     "short": "D. Bane",
+     "team": "ORL",
+     "pos_c": false,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": -0.13
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.08,
+     "value_now": 0.18,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza F. Wagner (OUT, rientro stimato 29/12): +0.22 a partita in 6 gare senza di lui, +0.06 in 22 con lui (33 contro 35 minuti)."
+     ],
+     "context": {
+      "mate": "F. Wagner",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.15,
+      "with": 0.06,
+      "without": 0.22,
+      "with_n": 22,
+      "without_n": 6
+     }
+    },
+    {
+     "short": "D. Daniels",
+     "team": "ATL",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.29
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.06,
+     "value_now": 0.08,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Johnson (OUT, rientro stimato 29/12): +0.17 a partita in 8 gare senza di lui, +0.05 in 21 con lui (33 contro 32 minuti)."
+     ],
+     "context": {
+      "mate": "J. Johnson",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.12,
+      "with": 0.05,
+      "without": 0.17,
+      "with_n": 21,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "M. Bridges",
+     "team": "PHX",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.03
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.01,
+     "value_now": -0.01,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "Y. Lendeborg",
+     "team": "GS",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      3
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.44
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.02,
+     "value_now": -0.02,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "D. Mitchell",
+     "team": "MIA",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.39
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.05,
+     "value_now": -0.05,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "V. Edgecombe",
+     "team": "PHI",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.37
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.1,
+     "value_now": -0.1,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "J. Allen",
+     "team": "CLE",
+     "pos_c": true,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.44
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.13,
+     "value_now": -0.13,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "J. Duren",
+     "team": "DET",
+     "pos_c": true,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.36
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.13,
+     "value_now": -0.12,
+     "availability": 0.95,
+     "notes": [
+      "OUT (Hamstring), rientro stimato 27/12."
+     ],
+     "context": null
+    },
+    {
+     "short": "D. Queen",
+     "team": "NO",
+     "pos_c": true,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.55
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.2,
+     "value_now": -0.2,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "A. Edwards",
+     "team": "MIN",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": null,
+     "ir": true,
+     "value": -0.47,
+     "value_now": 0.5,
+     "availability": 0.0,
+     "notes": [
+      "OUT (Knee Surgery), rientro stimato 18/01."
+     ],
+     "context": null
+    }
+   ],
+   "moves": [
+    {
+     "fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "pos_c": false,
+      "games": [
+       1,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.06,
+      "value_now": 0.06,
+      "availability": 1.0,
+      "notes": [
+       "OUT (Ankle Sprain), rientro stimato 26/12."
+      ],
+      "context": null
+     },
+     "drop": "D. Queen",
+     "gain": 0.55,
+     "delta": {
+      "pts": 0.5,
+      "reb": -0.96,
+      "ast": 0.97,
+      "stl": 0.26,
+      "blk": -1.22,
+      "tpm": 2.01,
+      "fg": 0.05,
+      "ft": 0.48
+     },
+     "alternatives": [
+      {
+       "short": "J. Allen",
+       "gain": 0.44
+      },
+      {
+       "short": "Y. Lendeborg",
+       "gain": 0.44
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "D. Jenkins",
+      "team": "DET",
+      "pos_c": false,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.03,
+      "value_now": -0.03,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "D. Queen",
+     "gain": 0.48,
+     "delta": {
+      "pts": 0.91,
+      "reb": -1.06,
+      "ast": 0.71,
+      "stl": -0.5,
+      "blk": -1.02,
+      "tpm": 1.77,
+      "fg": 0.08,
+      "ft": 0.48
+     },
+     "alternatives": [
+      {
+       "short": "J. Allen",
+       "gain": 0.37
+      },
+      {
+       "short": "Y. Lendeborg",
+       "gain": 0.36
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "G. Allen",
+      "team": "CHA",
+      "pos_c": false,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.12,
+      "value_now": -0.15,
+      "availability": 0.9,
+      "notes": [
+       "DAY-TO-DAY (Knee Inflammation), rientro stimato 26/12.",
+       "rende di meno senza M. Diabate (OUT, rientro stimato 27/12): -0.30 a partita in 4 gare senza di lui, -0.07 in 21 con lui (22 contro 29 minuti)."
+      ],
+      "context": {
+       "mate": "M. Diabate",
+       "mate_status": "Out",
+       "mate_return": "2026-12-27",
+       "delta": -0.23,
+       "with": -0.07,
+       "without": -0.3,
+       "with_n": 21,
+       "without_n": 4
+      }
+     },
+     "drop": "D. Queen",
+     "gain": 0.45,
+     "delta": {
+      "pts": 0.54,
+      "reb": -0.99,
+      "ast": 0.19,
+      "stl": -0.11,
+      "blk": -1.0,
+      "tpm": 1.51,
+      "fg": -0.07,
+      "ft": 0.61
+     },
+     "alternatives": [
+      {
+       "short": "J. Allen",
+       "gain": 0.34
+      },
+      {
+       "short": "Y. Lendeborg",
+       "gain": 0.34
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "M. Brown Jr.",
+      "team": "BKN",
+      "pos_c": false,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.08,
+      "value_now": -0.08,
+      "availability": 1.0,
+      "notes": [
+       "minuti in crescita: 32 negli ultimi 14 giorni, 27 in stagione."
+      ],
+      "context": null
+     },
+     "drop": "D. Queen",
+     "gain": 0.43,
+     "delta": {
+      "pts": 0.94,
+      "reb": -1.09,
+      "ast": 0.61,
+      "stl": -0.14,
+      "blk": -1.22,
+      "tpm": 1.79,
+      "fg": -0.52,
+      "ft": 0.66
+     },
+     "alternatives": [
+      {
+       "short": "J. Allen",
+       "gain": 0.32
+      },
+      {
+       "short": "Y. Lendeborg",
+       "gain": 0.31
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "A. Nesmith",
+      "team": "IND",
+      "pos_c": false,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.16,
+      "value_now": -0.06,
+      "availability": 1.0,
+      "notes": [
+       "rende di più senza T. Haliburton (OUT, rientro stimato 09/01): -0.22 a partita in 20 gare senza di lui, -0.38 in 7 con lui (30 contro 26 minuti)."
+      ],
+      "context": {
+       "mate": "T. Haliburton",
+       "mate_status": "Out",
+       "mate_return": "2027-01-09",
+       "delta": 0.13,
+       "with": -0.38,
+       "without": -0.22,
+       "with_n": 7,
+       "without_n": 20
+      }
+     },
+     "drop": "D. Queen",
+     "gain": 0.42,
+     "delta": {
+      "pts": 0.83,
+      "reb": -1.0,
+      "ast": 0.0,
+      "stl": -0.43,
+      "blk": -1.07,
+      "tpm": 1.42,
+      "fg": 0.18,
+      "ft": 0.46
+     },
+     "alternatives": [
+      {
+       "short": "J. Allen",
+       "gain": 0.31
+      },
+      {
+       "short": "Y. Lendeborg",
+       "gain": 0.3
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "T. da Silva",
+      "team": "ORL",
+      "pos_c": false,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.2,
+      "value_now": -0.26,
+      "availability": 1.0,
+      "notes": [
+       "rende di meno senza F. Wagner (OUT, rientro stimato 29/12): -0.33 a partita in 6 gare senza di lui, -0.18 in 21 con lui (33 contro 30 minuti)."
+      ],
+      "context": {
+       "mate": "F. Wagner",
+       "mate_status": "Out",
+       "mate_return": "2026-12-29",
+       "delta": -0.14,
+       "with": -0.18,
+       "without": -0.33,
+       "with_n": 21,
+       "without_n": 6
+      }
+     },
+     "drop": "D. Queen",
+     "gain": 0.4,
+     "delta": {
+      "pts": 0.58,
+      "reb": -0.88,
+      "ast": -0.29,
+      "stl": -0.58,
+      "blk": -1.03,
+      "tpm": 1.92,
+      "fg": 0.05,
+      "ft": 0.28
+     },
+     "alternatives": [
+      {
+       "short": "J. Allen",
+       "gain": 0.29
+      },
+      {
+       "short": "Y. Lendeborg",
+       "gain": 0.29
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "O. Toppin",
+      "team": "IND",
+      "pos_c": false,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.17,
+      "value_now": -0.16,
+      "availability": 1.0,
+      "notes": [
+       "rende di meno senza T. Haliburton (OUT, rientro stimato 09/01): -0.40 a partita in 19 gare senza di lui, -0.15 in 8 con lui (19 contro 22 minuti)."
+      ],
+      "context": {
+       "mate": "T. Haliburton",
+       "mate_status": "Out",
+       "mate_return": "2027-01-09",
+       "delta": -0.21,
+       "with": -0.15,
+       "without": -0.4,
+       "with_n": 8,
+       "without_n": 19
+      }
+     },
+     "drop": "D. Queen",
+     "gain": 0.37,
+     "delta": {
+      "pts": 0.47,
+      "reb": -0.7,
+      "ast": -0.27,
+      "stl": -0.47,
+      "blk": -0.87,
+      "tpm": 1.22,
+      "fg": 0.5,
+      "ft": 0.37
+     },
+     "alternatives": [
+      {
+       "short": "J. Allen",
+       "gain": 0.27
+      },
+      {
+       "short": "Y. Lendeborg",
+       "gain": 0.26
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "D. Melton",
+      "team": "GS",
+      "pos_c": false,
+      "games": [
+       1,
+       3,
+       3
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.01,
+      "value_now": 0.03,
+      "availability": 0.95,
+      "notes": [
+       "OUT (Knee Soreness), rientro stimato 27/12."
+      ],
+      "context": null
+     },
+     "drop": "D. Queen",
+     "gain": 0.36,
+     "delta": {
+      "pts": 0.38,
+      "reb": -1.07,
+      "ast": 0.12,
+      "stl": 0.27,
+      "blk": -0.11,
+      "tpm": 1.58,
+      "fg": 0.13,
+      "ft": 0.39
+     },
+     "alternatives": [
+      {
+       "short": "J. Allen",
+       "gain": 0.25
+      },
+      {
+       "short": "Y. Lendeborg",
+       "gain": 0.24
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "D. Brooks",
+      "team": "PHX",
+      "pos_c": false,
+      "games": [
+       1,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.25,
+      "value_now": -0.19,
+      "availability": 0.81,
+      "notes": [
+       "OUT (Knee Strain), rientro stimato 30/12."
+      ],
+      "context": null
+     },
+     "drop": "D. Queen",
+     "gain": 0.35,
+     "delta": {
+      "pts": 0.87,
+      "reb": -1.15,
+      "ast": -0.1,
+      "stl": -0.35,
+      "blk": -1.16,
+      "tpm": 0.78,
+      "fg": 0.17,
+      "ft": 0.63
+     },
+     "alternatives": [
+      {
+       "short": "J. Allen",
+       "gain": 0.25
+      },
+      {
+       "short": "Y. Lendeborg",
+       "gain": 0.24
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "T. Eason",
+      "team": "HOU",
+      "pos_c": false,
+      "games": [
+       1,
+       4,
+       3
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.01,
+      "value_now": 0.01,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "D. Queen",
+     "gain": 0.34,
+     "delta": {
+      "pts": 0.37,
+      "reb": -0.34,
+      "ast": -0.18,
+      "stl": 0.13,
+      "blk": 0.12,
+      "tpm": 0.87,
+      "fg": 0.47,
+      "ft": 0.26
+     },
+     "alternatives": [
+      {
+       "short": "J. Allen",
+       "gain": 0.24
+      },
+      {
+       "short": "Y. Lendeborg",
+       "gain": 0.23
+      }
+     ]
+    }
+   ],
+   "watch": [
+    {
+     "short": "R. Rollins",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.26,
+     "value_now": 0.03,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): +0.30 a partita in 8 gare senza di lui, -0.30 in 22 con lui (32 contro 24 minuti)."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.58,
+      "with": -0.3,
+      "without": 0.3,
+      "with_n": 22,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "O. Dieng",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.68,
+     "value_now": -0.4,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): -0.11 a partita in 8 gare senza di lui, -0.73 in 14 con lui (24 contro 14 minuti)."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.58,
+      "with": -0.73,
+      "without": -0.11,
+      "with_n": 14,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "J. Suggs",
+     "team": "ORL",
+     "pos_c": false,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.13,
+     "value_now": 0.17,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza F. Wagner (OUT, rientro stimato 29/12): +0.33 a partita in 6 gare senza di lui, -0.20 in 15 con lui (31 contro 28 minuti)."
+     ],
+     "context": {
+      "mate": "F. Wagner",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.51,
+      "with": -0.2,
+      "without": 0.33,
+      "with_n": 15,
+      "without_n": 6
+     }
+    },
+    {
+     "short": "L. Dort",
+     "team": "ATL",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.27,
+     "value_now": -0.22,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza A. Wiggins (OUT, rientro stimato 10/01): +0.06 a partita in 3 gare senza di lui, -0.40 in 24 con lui (31 contro 25 minuti).",
+      "minuti in crescita: 31 negli ultimi 14 giorni, 26 in stagione."
+     ],
+     "context": {
+      "mate": "A. Wiggins",
+      "mate_status": "Out",
+      "mate_return": "2027-01-10",
+      "delta": 0.46,
+      "with": -0.4,
+      "without": 0.06,
+      "with_n": 24,
+      "without_n": 3
+     }
+    },
+    {
+     "short": "M. Johnson Jr.",
+     "team": "DAL",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.52,
+     "value_now": -0.3,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza P.J. Washington (OUT, rientro stimato 29/12): -0.15 a partita in 7 gare senza di lui, -0.56 in 21 con lui (25 contro 18 minuti).",
+      "minuti in crescita: 26 negli ultimi 14 giorni, 20 in stagione."
+     ],
+     "context": {
+      "mate": "P.J. Washington",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.4,
+      "with": -0.56,
+      "without": -0.15,
+      "with_n": 21,
+      "without_n": 7
+     }
+    },
+    {
+     "short": "J. Bouyea",
+     "team": "PHX",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.77,
+     "value_now": -0.55,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza C. Gillespie (OUT, rientro stimato 26/12): -0.37 a partita in 5 gare senza di lui, -0.79 in 12 con lui (21 contro 5 minuti).",
+      "minuti in crescita: 16 negli ultimi 14 giorni, 10 in stagione."
+     ],
+     "context": {
+      "mate": "C. Gillespie",
+      "mate_status": "Out",
+      "mate_return": "2026-12-26",
+      "delta": 0.4,
+      "with": -0.79,
+      "without": -0.37,
+      "with_n": 12,
+      "without_n": 5
+     }
+    },
+    {
+     "short": "G. Trent Jr.",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.72,
+     "value_now": -0.4,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): -0.34 a partita in 5 gare senza di lui, -0.78 in 9 con lui (21 contro 11 minuti).",
+      "minuti in crescita: 21 negli ultimi 14 giorni, 14 in stagione."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.4,
+      "with": -0.78,
+      "without": -0.34,
+      "with_n": 9,
+      "without_n": 5
+     }
+    },
+    {
+     "short": "N. Vucevic",
+     "team": "ORL",
+     "pos_c": true,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.6,
+     "value_now": -0.42,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza F. Wagner (OUT, rientro stimato 29/12): -0.24 a partita in 6 gare senza di lui, -0.64 in 20 con lui (23 contro 12 minuti).",
+      "minuti in crescita: 22 negli ultimi 14 giorni, 15 in stagione."
+     ],
+     "context": {
+      "mate": "F. Wagner",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.39,
+      "with": -0.64,
+      "without": -0.24,
+      "with_n": 20,
+      "without_n": 6
+     }
+    }
+   ]
+  },
+  "LLT": {
+   "centers": 2,
+   "max_centers": 4,
+   "profile": {
+    "rank": {
+     "pts": 4,
+     "reb": 2,
+     "ast": 8,
+     "stl": 6,
+     "blk": 3,
+     "tpm": 2,
+     "fg": 1,
+     "ft": 8
+    },
+    "n": 8,
+    "weight": {
+     "pts": 2.08,
+     "reb": 2.29,
+     "ast": 0.26,
+     "stl": 0.42,
+     "blk": 1.55,
+     "tpm": 0.69,
+     "fg": 0.53,
+     "ft": 0.18
+    },
+    "p_cat": {
+     "pts": 0.51,
+     "reb": 0.74,
+     "ast": 0.11,
+     "stl": 0.33,
+     "blk": 0.63,
+     "tpm": 0.87,
+     "fg": 0.93,
+     "ft": 0.1
+    },
+    "p_win": 0.57,
+    "status": {
+     "pts": "bilico",
+     "reb": "bilico",
+     "ast": "punt",
+     "stl": "punt",
+     "blk": "bilico",
+     "tpm": "sicura",
+     "fg": "sicura",
+     "ft": "punt"
+    }
+   },
+   "games_labels": [
+    "SETT.",
+    "+1",
+    "+2"
+   ],
+   "games_days": 16,
+   "roster": [
+    {
+     "short": "L. Doncic",
+     "team": "LAL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": -0.36
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.65,
+     "value_now": 0.71,
+     "availability": 0.95,
+     "notes": [
+      "OUT (Quadriceps), rientro stimato 27/12."
+     ],
+     "context": null
+    },
+    {
+     "short": "S. Curry",
+     "team": "GS",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      3
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.02
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.48,
+     "value_now": 0.48,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "G. Antetokounmpo",
+     "team": "MIA",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": -0.67
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.35,
+     "value_now": 0.35,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "W. Kessler",
+     "team": "LAL",
+     "pos_c": true,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": -0.35
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.14,
+     "value_now": 0.14,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "P. George",
+     "team": "BOS",
+     "pos_c": false,
+     "games": [
+      0,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.51
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.03,
+     "value_now": 0.03,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "D. Sabonis",
+     "team": "SAC",
+     "pos_c": true,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": -0.07
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.03,
+     "value_now": 0.03,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "Z. LaVine",
+     "team": "SAC",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.29
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.02,
+     "value_now": 0.02,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "D. Robinson",
+     "team": "DET",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.55
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.09,
+     "value_now": -0.18,
+     "availability": 1.0,
+     "notes": [
+      "rende di meno senza C. Cunningham (OUT, rientro stimato 27/12): -0.26 a partita in 11 gare senza di lui, -0.06 in 12 con lui (29 contro 31 minuti)."
+     ],
+     "context": {
+      "mate": "C. Cunningham",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": -0.18,
+      "with": -0.06,
+      "without": -0.26,
+      "with_n": 12,
+      "without_n": 11
+     }
+    },
+    {
+     "short": "A. Nembhard",
+     "team": "IND",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.73
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.12,
+     "value_now": -0.07,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza T. Haliburton (OUT, rientro stimato 09/01): -0.08 a partita in 19 gare senza di lui, -0.24 in 7 con lui (34 contro 30 minuti)."
+     ],
+     "context": {
+      "mate": "T. Haliburton",
+      "mate_status": "Out",
+      "mate_return": "2027-01-09",
+      "delta": 0.13,
+      "with": -0.24,
+      "without": -0.08,
+      "with_n": 7,
+      "without_n": 19
+     }
+    },
+    {
+     "short": "A. Bailey",
+     "team": "UTAH",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.42
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.12,
+     "value_now": -0.12,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "M. Bridges",
+     "team": "NY",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      3
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.72
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.24,
+     "value_now": -0.06,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza L. Shamet (OUT, rientro stimato 27/12): +0.10 a partita in 4 gare senza di lui, -0.26 in 27 con lui (37 contro 29 minuti).",
+      "minuti in crescita: 37 negli ultimi 14 giorni, 30 in stagione."
+     ],
+     "context": {
+      "mate": "L. Shamet",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.35,
+      "with": -0.26,
+      "without": 0.1,
+      "with_n": 27,
+      "without_n": 4
+     }
+    },
+    {
+     "short": "R. Barrett",
+     "team": "TOR",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.42
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.26,
+     "value_now": -0.26,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "A. Wiggins",
+     "team": "MIA",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 1.06
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.57,
+     "value_now": -0.57,
+     "availability": 1.0,
+     "notes": [
+      "minuti in calo: 19 negli ultimi 14 giorni, 24 in stagione."
+     ],
+     "context": null
+    }
+   ],
+   "moves": [
+    {
+     "fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "pos_c": true,
+      "games": [
+       1,
+       4,
+       3
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.02,
+      "value_now": 0.02,
+      "availability": 1.0,
+      "notes": [
+       "rende di più senza Jal. Williams (OUT, rientro stimato 02/03): -0.07 a partita in 23 gare senza di lui, -0.62 in 3 con lui (26 contro 13 minuti).",
+       "minuti in crescita: 29 negli ultimi 14 giorni, 24 in stagione."
+      ],
+      "context": {
+       "mate": "Jal. Williams",
+       "mate_status": "Out",
+       "mate_return": "2027-03-02",
+       "delta": 0.31,
+       "with": -0.62,
+       "without": -0.07,
+       "with_n": 3,
+       "without_n": 23
+      }
+     },
+     "drop": "A. Wiggins",
+     "gain": 1.06,
+     "delta": {
+      "pts": 0.85,
+      "reb": 1.62,
+      "ast": 0.62,
+      "stl": 0.07,
+      "blk": 1.9,
+      "tpm": -0.57,
+      "fg": 1.32,
+      "ft": -1.13
+     },
+     "alternatives": [
+      {
+       "short": "A. Nembhard",
+       "gain": 0.73
+      },
+      {
+       "short": "M. Bridges",
+       "gain": 0.72
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "pos_c": true,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.12,
+      "value_now": -0.28,
+      "availability": 1.0,
+      "notes": [
+       "rende di meno senza F. Wagner (OUT, rientro stimato 29/12): -0.38 a partita in 5 gare senza di lui, -0.08 in 23 con lui (29 contro 32 minuti)."
+      ],
+      "context": {
+       "mate": "F. Wagner",
+       "mate_status": "Out",
+       "mate_return": "2026-12-29",
+       "delta": -0.29,
+       "with": -0.08,
+       "without": -0.38,
+       "with_n": 23,
+       "without_n": 5
+      }
+     },
+     "drop": "A. Wiggins",
+     "gain": 0.99,
+     "delta": {
+      "pts": 0.61,
+      "reb": 1.87,
+      "ast": 0.18,
+      "stl": 0.07,
+      "blk": 0.6,
+      "tpm": -0.05,
+      "fg": 0.72,
+      "ft": -0.41
+     },
+     "alternatives": [
+      {
+       "short": "A. Nembhard",
+       "gain": 0.66
+      },
+      {
+       "short": "M. Bridges",
+       "gain": 0.65
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "N. Queta",
+      "team": "BOS",
+      "pos_c": true,
+      "games": [
+       0,
+       4,
+       3
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.03,
+      "value_now": 0.03,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "A. Wiggins",
+     "gain": 0.9,
+     "delta": {
+      "pts": 0.68,
+      "reb": 1.9,
+      "ast": 0.73,
+      "stl": -0.24,
+      "blk": 1.21,
+      "tpm": -0.11,
+      "fg": 0.97,
+      "ft": -0.34
+     },
+     "alternatives": [
+      {
+       "short": "A. Nembhard",
+       "gain": 0.57
+      },
+      {
+       "short": "M. Bridges",
+       "gain": 0.56
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "D. Sharpe",
+      "team": "BKN",
+      "pos_c": true,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.05,
+      "value_now": -0.05,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "A. Wiggins",
+     "gain": 0.9,
+     "delta": {
+      "pts": 0.25,
+      "reb": 1.84,
+      "ast": 0.86,
+      "stl": 0.26,
+      "blk": 1.1,
+      "tpm": -0.38,
+      "fg": 0.56,
+      "ft": -0.36
+     },
+     "alternatives": [
+      {
+       "short": "A. Nembhard",
+       "gain": 0.57
+      },
+      {
+       "short": "M. Bridges",
+       "gain": 0.56
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "T. Eason",
+      "team": "HOU",
+      "pos_c": false,
+      "games": [
+       1,
+       4,
+       3
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.01,
+      "value_now": 0.01,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "A. Wiggins",
+     "gain": 0.77,
+     "delta": {
+      "pts": 0.65,
+      "reb": 1.0,
+      "ast": 0.31,
+      "stl": 0.48,
+      "blk": 1.12,
+      "tpm": 0.45,
+      "fg": 0.79,
+      "ft": -0.2
+     },
+     "alternatives": [
+      {
+       "short": "A. Nembhard",
+       "gain": 0.44
+      },
+      {
+       "short": "M. Bridges",
+       "gain": 0.43
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "A. Black",
+      "team": "ORL",
+      "pos_c": false,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.06,
+      "value_now": -0.06,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "A. Wiggins",
+     "gain": 0.73,
+     "delta": {
+      "pts": 0.68,
+      "reb": 0.75,
+      "ast": 1.28,
+      "stl": 0.63,
+      "blk": 0.6,
+      "tpm": 0.42,
+      "fg": 0.11,
+      "ft": -0.39
+     },
+     "alternatives": [
+      {
+       "short": "A. Nembhard",
+       "gain": 0.4
+      },
+      {
+       "short": "M. Bridges",
+       "gain": 0.39
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "D. Gafford",
+      "team": "DAL",
+      "pos_c": true,
+      "games": [
+       1,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.16,
+      "value_now": -0.12,
+      "availability": 1.0,
+      "notes": [
+       "rende di più senza K. Irving (OUT, rientro stimato 29/12): -0.01 a partita in 9 gare senza di lui, -0.18 in 20 con lui (26 contro 24 minuti).",
+       "minuti in crescita: 29 negli ultimi 14 giorni, 25 in stagione."
+      ],
+      "context": {
+       "mate": "K. Irving",
+       "mate_status": "Out",
+       "mate_return": "2026-12-29",
+       "delta": 0.16,
+       "with": -0.18,
+       "without": -0.01,
+       "with_n": 20,
+       "without_n": 9
+      }
+     },
+     "drop": "A. Wiggins",
+     "gain": 0.69,
+     "delta": {
+      "pts": 0.39,
+      "reb": 1.12,
+      "ast": 0.46,
+      "stl": 0.12,
+      "blk": 1.3,
+      "tpm": -0.36,
+      "fg": 1.05,
+      "ft": -0.85
+     },
+     "alternatives": [
+      {
+       "short": "A. Nembhard",
+       "gain": 0.36
+      },
+      {
+       "short": "M. Bridges",
+       "gain": 0.35
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "J. Poeltl",
+      "team": "TOR",
+      "pos_c": true,
+      "games": [
+       1,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.26,
+      "value_now": -0.24,
+      "availability": 1.0,
+      "notes": [
+       "OUT (Oblique Strain), rientro stimato 26/12.",
+       "rende di più senza S. Barnes (OUT, rientro stimato 28/12): +0.03 a partita in 7 gare senza di lui, -0.28 in 18 con lui (28 contro 25 minuti)."
+      ],
+      "context": {
+       "mate": "S. Barnes",
+       "mate_status": "Out",
+       "mate_return": "2026-12-28",
+       "delta": 0.3,
+       "with": -0.28,
+       "without": 0.03,
+       "with_n": 18,
+       "without_n": 7
+      }
+     },
+     "drop": "A. Wiggins",
+     "gain": 0.67,
+     "delta": {
+      "pts": 0.41,
+      "reb": 1.37,
+      "ast": 0.15,
+      "stl": 0.17,
+      "blk": 0.59,
+      "tpm": -0.58,
+      "fg": 0.89,
+      "ft": -0.59
+     },
+     "alternatives": [
+      {
+       "short": "A. Nembhard",
+       "gain": 0.34
+      },
+      {
+       "short": "M. Bridges",
+       "gain": 0.33
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "J. Hayes",
+      "team": "UTAH",
+      "pos_c": true,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.23,
+      "value_now": -0.32,
+      "availability": 1.0,
+      "notes": [
+       "rende di meno senza D. Peterson (OUT, rientro stimato 30/12): -0.48 a partita in 4 gare senza di lui, -0.20 in 23 con lui (20 contro 23 minuti)."
+      ],
+      "context": {
+       "mate": "D. Peterson",
+       "mate_status": "Out",
+       "mate_return": "2026-12-30",
+       "delta": -0.27,
+       "with": -0.2,
+       "without": -0.48,
+       "with_n": 23,
+       "without_n": 4
+      }
+     },
+     "drop": "A. Wiggins",
+     "gain": 0.67,
+     "delta": {
+      "pts": 0.35,
+      "reb": 1.21,
+      "ast": 0.27,
+      "stl": -0.05,
+      "blk": 0.85,
+      "tpm": -0.58,
+      "fg": 0.99,
+      "ft": -0.35
+     },
+     "alternatives": [
+      {
+       "short": "A. Nembhard",
+       "gain": 0.34
+      },
+      {
+       "short": "M. Bridges",
+       "gain": 0.33
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "J. Suggs",
+      "team": "ORL",
+      "pos_c": false,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.13,
+      "value_now": 0.17,
+      "availability": 1.0,
+      "notes": [
+       "rende di più senza F. Wagner (OUT, rientro stimato 29/12): +0.33 a partita in 6 gare senza di lui, -0.20 in 15 con lui (31 contro 28 minuti)."
+      ],
+      "context": {
+       "mate": "F. Wagner",
+       "mate_status": "Out",
+       "mate_return": "2026-12-29",
+       "delta": 0.51,
+       "with": -0.2,
+       "without": 0.33,
+       "with_n": 15,
+       "without_n": 6
+      }
+     },
+     "drop": "A. Wiggins",
+     "gain": 0.64,
+     "delta": {
+      "pts": 0.53,
+      "reb": 0.94,
+      "ast": 1.32,
+      "stl": 0.49,
+      "blk": 0.13,
+      "tpm": 0.46,
+      "fg": -0.14,
+      "ft": -0.24
+     },
+     "alternatives": [
+      {
+       "short": "A. Nembhard",
+       "gain": 0.31
+      },
+      {
+       "short": "M. Bridges",
+       "gain": 0.3
+      }
+     ]
+    }
+   ],
+   "watch": [
+    {
+     "short": "R. Rollins",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.26,
+     "value_now": 0.03,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): +0.30 a partita in 8 gare senza di lui, -0.30 in 22 con lui (32 contro 24 minuti)."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.58,
+      "with": -0.3,
+      "without": 0.3,
+      "with_n": 22,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "O. Dieng",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.68,
+     "value_now": -0.4,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): -0.11 a partita in 8 gare senza di lui, -0.73 in 14 con lui (24 contro 14 minuti)."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.58,
+      "with": -0.73,
+      "without": -0.11,
+      "with_n": 14,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "J. Suggs",
+     "team": "ORL",
+     "pos_c": false,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.13,
+     "value_now": 0.17,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza F. Wagner (OUT, rientro stimato 29/12): +0.33 a partita in 6 gare senza di lui, -0.20 in 15 con lui (31 contro 28 minuti)."
+     ],
+     "context": {
+      "mate": "F. Wagner",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.51,
+      "with": -0.2,
+      "without": 0.33,
+      "with_n": 15,
+      "without_n": 6
+     }
+    },
+    {
+     "short": "L. Dort",
+     "team": "ATL",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.27,
+     "value_now": -0.22,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza A. Wiggins (OUT, rientro stimato 10/01): +0.06 a partita in 3 gare senza di lui, -0.40 in 24 con lui (31 contro 25 minuti).",
+      "minuti in crescita: 31 negli ultimi 14 giorni, 26 in stagione."
+     ],
+     "context": {
+      "mate": "A. Wiggins",
+      "mate_status": "Out",
+      "mate_return": "2027-01-10",
+      "delta": 0.46,
+      "with": -0.4,
+      "without": 0.06,
+      "with_n": 24,
+      "without_n": 3
+     }
+    },
+    {
+     "short": "M. Johnson Jr.",
+     "team": "DAL",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.52,
+     "value_now": -0.3,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza P.J. Washington (OUT, rientro stimato 29/12): -0.15 a partita in 7 gare senza di lui, -0.56 in 21 con lui (25 contro 18 minuti).",
+      "minuti in crescita: 26 negli ultimi 14 giorni, 20 in stagione."
+     ],
+     "context": {
+      "mate": "P.J. Washington",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.4,
+      "with": -0.56,
+      "without": -0.15,
+      "with_n": 21,
+      "without_n": 7
+     }
+    },
+    {
+     "short": "J. Bouyea",
+     "team": "PHX",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.77,
+     "value_now": -0.55,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza C. Gillespie (OUT, rientro stimato 26/12): -0.37 a partita in 5 gare senza di lui, -0.79 in 12 con lui (21 contro 5 minuti).",
+      "minuti in crescita: 16 negli ultimi 14 giorni, 10 in stagione."
+     ],
+     "context": {
+      "mate": "C. Gillespie",
+      "mate_status": "Out",
+      "mate_return": "2026-12-26",
+      "delta": 0.4,
+      "with": -0.79,
+      "without": -0.37,
+      "with_n": 12,
+      "without_n": 5
+     }
+    },
+    {
+     "short": "G. Trent Jr.",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.72,
+     "value_now": -0.4,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): -0.34 a partita in 5 gare senza di lui, -0.78 in 9 con lui (21 contro 11 minuti).",
+      "minuti in crescita: 21 negli ultimi 14 giorni, 14 in stagione."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.4,
+      "with": -0.78,
+      "without": -0.34,
+      "with_n": 9,
+      "without_n": 5
+     }
+    },
+    {
+     "short": "N. Vucevic",
+     "team": "ORL",
+     "pos_c": true,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.6,
+     "value_now": -0.42,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza F. Wagner (OUT, rientro stimato 29/12): -0.24 a partita in 6 gare senza di lui, -0.64 in 20 con lui (23 contro 12 minuti).",
+      "minuti in crescita: 22 negli ultimi 14 giorni, 15 in stagione."
+     ],
+     "context": {
+      "mate": "F. Wagner",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.39,
+      "with": -0.64,
+      "without": -0.24,
+      "with_n": 20,
+      "without_n": 6
+     }
+    }
+   ]
+  },
+  "CANI": {
+   "centers": 4,
+   "max_centers": 4,
+   "profile": {
+    "rank": {
+     "pts": 1,
+     "reb": 7,
+     "ast": 4,
+     "stl": 4,
+     "blk": 4,
+     "tpm": 1,
+     "fg": 2,
+     "ft": 1
+    },
+    "n": 8,
+    "weight": {
+     "pts": 0.72,
+     "reb": 1.39,
+     "ast": 1.02,
+     "stl": 1.48,
+     "blk": 1.08,
+     "tpm": 0.65,
+     "fg": 1.29,
+     "ft": 0.37
+    },
+    "p_cat": {
+     "pts": 0.91,
+     "reb": 0.32,
+     "ast": 0.56,
+     "stl": 0.57,
+     "blk": 0.56,
+     "tpm": 0.87,
+     "fg": 0.77,
+     "ft": 0.96
+    },
+    "p_win": 0.89,
+    "status": {
+     "pts": "sicura",
+     "reb": "bilico",
+     "ast": "bilico",
+     "stl": "bilico",
+     "blk": "bilico",
+     "tpm": "sicura",
+     "fg": "bilico",
+     "ft": "sicura"
+    }
+   },
+   "games_labels": [
+    "SETT.",
+    "+1",
+    "+2"
+   ],
+   "games_days": 16,
+   "roster": [
+    {
+     "short": "C. Flagg",
+     "team": "DAL",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "A. Black",
+      "team": "ORL",
+      "gain": -0.52
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.64,
+     "value_now": 0.94,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza K. Irving (OUT, rientro stimato 29/12): +0.83 a partita in 8 gare senza di lui, +0.58 in 20 con lui (37 contro 34 minuti)."
+     ],
+     "context": {
+      "mate": "K. Irving",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.25,
+      "with": 0.58,
+      "without": 0.83,
+      "with_n": 20,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "J. Murray",
+     "team": "DEN",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "A. Black",
+      "team": "ORL",
+      "gain": -0.34
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.57,
+     "value_now": 0.55,
+     "availability": 1.0,
+     "notes": [
+      "rende di meno senza R. Hachimura (OUT, rientro stimato 27/12): +0.46 a partita in 25 gare senza di lui, +0.66 in 3 con lui (36 contro 32 minuti)."
+     ],
+     "context": {
+      "mate": "R. Hachimura",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": -0.11,
+      "with": 0.66,
+      "without": 0.46,
+      "with_n": 3,
+      "without_n": 25
+     }
+    },
+    {
+     "short": "K. Towns",
+     "team": "NY",
+     "pos_c": true,
+     "games": [
+      1,
+      3,
+      3
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": -0.19
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.4,
+     "value_now": 0.39,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza L. Shamet (OUT, rientro stimato 27/12): +0.56 a partita in 4 gare senza di lui, +0.40 in 25 con lui (36 contro 33 minuti)."
+     ],
+     "context": {
+      "mate": "L. Shamet",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.16,
+      "with": 0.4,
+      "without": 0.56,
+      "with_n": 25,
+      "without_n": 4
+     }
+    },
+    {
+     "short": "D. Mitchell",
+     "team": "CLE",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "A. Black",
+      "team": "ORL",
+      "gain": -0.1
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.27,
+     "value_now": 0.27,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "B. Podziemski",
+     "team": "GS",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      3
+     ],
+     "best_fa": {
+      "short": "A. Black",
+      "team": "ORL",
+      "gain": 0.11
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.1,
+     "value_now": 0.1,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "K. George",
+     "team": "UTAH",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "A. Black",
+      "team": "ORL",
+      "gain": 0.05
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.05,
+     "value_now": 0.05,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "K. Durant",
+     "team": "HOU",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "A. Black",
+      "team": "ORL",
+      "gain": 0.15
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.04,
+     "value_now": 0.04,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "O. Okongwu",
+     "team": "ATL",
+     "pos_c": true,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.15
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.02,
+     "value_now": 0.16,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Johnson (OUT, rientro stimato 29/12): +0.30 a partita in 8 gare senza di lui, -0.07 in 21 con lui (30 contro 31 minuti)."
+     ],
+     "context": {
+      "mate": "J. Johnson",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.36,
+      "with": -0.07,
+      "without": 0.3,
+      "with_n": 21,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "N. Alexander-Walker",
+     "team": "ATL",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "A. Black",
+      "team": "ORL",
+      "gain": 0.22
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.03,
+     "value_now": 0.09,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Johnson (OUT, rientro stimato 29/12): +0.25 a partita in 8 gare senza di lui, -0.06 in 21 con lui (32 contro 32 minuti)."
+     ],
+     "context": {
+      "mate": "J. Johnson",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.3,
+      "with": -0.06,
+      "without": 0.25,
+      "with_n": 21,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "A. Sarr",
+     "team": "WSH",
+     "pos_c": true,
+     "games": [
+      2,
+      3,
+      3
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.28
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.1,
+     "value_now": -0.1,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "T. Jerome",
+     "team": "MEM",
+     "pos_c": false,
+     "games": [
+      2,
+      2,
+      4
+     ],
+     "best_fa": null,
+     "waivers": null,
+     "ir": true,
+     "value": -0.14,
+     "value_now": 0.07,
+     "availability": 0.62,
+     "notes": [
+      "OUT (Hamstring Strain), rientro stimato 03/01."
+     ],
+     "context": null
+    },
+    {
+     "short": "M. Buzelis",
+     "team": "CHI",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      5
+     ],
+     "best_fa": {
+      "short": "A. Black",
+      "team": "ORL",
+      "gain": 0.35
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.22,
+     "value_now": -0.01,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza C. Wilson (OUT, rientro stimato 26/12): +0.03 a partita in 20 gare senza di lui, -0.27 in 10 con lui (29 contro 26 minuti)."
+     ],
+     "context": {
+      "mate": "C. Wilson",
+      "mate_status": "Out",
+      "mate_return": "2026-12-26",
+      "delta": 0.25,
+      "with": -0.27,
+      "without": 0.03,
+      "with_n": 10,
+      "without_n": 20
+     }
+    },
+    {
+     "short": "J. Jackson Jr.",
+     "team": "UTAH",
+     "pos_c": true,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "gain": 0.4
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.24,
+     "value_now": -0.31,
+     "availability": 1.0,
+     "notes": [
+      "rende di meno senza D. Peterson (OUT, rientro stimato 30/12): -0.35 a partita in 4 gare senza di lui, -0.20 in 5 con lui (18 contro 24 minuti)."
+     ],
+     "context": {
+      "mate": "D. Peterson",
+      "mate_status": "Out",
+      "mate_return": "2026-12-30",
+      "delta": -0.12,
+      "with": -0.2,
+      "without": -0.35,
+      "with_n": 5,
+      "without_n": 4
+     }
+    },
+    {
+     "short": "J. Jaquez Jr.",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "A. Black",
+      "team": "ORL",
+      "gain": 0.35
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.25,
+     "value_now": -0.23,
+     "availability": 0.95,
+     "notes": [
+      "OUT (Ankle Inflammation), rientro stimato 27/12."
+     ],
+     "context": null
+    }
+   ],
+   "moves": [
+    {
+     "fa": {
+      "short": "A. Mara",
+      "team": "OKC",
+      "pos_c": true,
+      "games": [
+       1,
+       4,
+       3
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.02,
+      "value_now": 0.02,
+      "availability": 1.0,
+      "notes": [
+       "rende di più senza Jal. Williams (OUT, rientro stimato 02/03): -0.07 a partita in 23 gare senza di lui, -0.62 in 3 con lui (26 contro 13 minuti).",
+       "minuti in crescita: 29 negli ultimi 14 giorni, 24 in stagione."
+      ],
+      "context": {
+       "mate": "Jal. Williams",
+       "mate_status": "Out",
+       "mate_return": "2027-03-02",
+       "delta": 0.31,
+       "with": -0.62,
+       "without": -0.07,
+       "with_n": 3,
+       "without_n": 23
+      }
+     },
+     "drop": "J. Jackson Jr.",
+     "gain": 0.4,
+     "delta": {
+      "pts": -0.05,
+      "reb": 0.93,
+      "ast": 0.35,
+      "stl": 0.14,
+      "blk": 1.21,
+      "tpm": -0.6,
+      "fg": 0.95,
+      "ft": -0.84
+     },
+     "alternatives": [
+      {
+       "short": "A. Sarr",
+       "gain": 0.28
+      },
+      {
+       "short": "O. Okongwu",
+       "gain": 0.15
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "A. Black",
+      "team": "ORL",
+      "pos_c": false,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.06,
+      "value_now": -0.06,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "J. Jaquez Jr.",
+     "gain": 0.35,
+     "delta": {
+      "pts": -0.21,
+      "reb": -0.05,
+      "ast": 0.59,
+      "stl": 0.77,
+      "blk": 0.72,
+      "tpm": 0.02,
+      "fg": -0.29,
+      "ft": -0.04
+     },
+     "alternatives": [
+      {
+       "short": "M. Buzelis",
+       "gain": 0.35
+      },
+      {
+       "short": "J. Jackson Jr.",
+       "gain": 0.28
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "D. Sharpe",
+      "team": "BKN",
+      "pos_c": true,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.05,
+      "value_now": -0.05,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "J. Jackson Jr.",
+     "gain": 0.34,
+     "delta": {
+      "pts": -0.64,
+      "reb": 1.15,
+      "ast": 0.59,
+      "stl": 0.33,
+      "blk": 0.4,
+      "tpm": -0.41,
+      "fg": 0.18,
+      "ft": -0.07
+     },
+     "alternatives": [
+      {
+       "short": "A. Sarr",
+       "gain": 0.21
+      },
+      {
+       "short": "O. Okongwu",
+       "gain": 0.09
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "J. Nurkic",
+      "team": "UTAH",
+      "pos_c": true,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.06,
+      "value_now": -0.12,
+      "availability": 0.9,
+      "notes": [
+       "DAY-TO-DAY (Foot), rientro stimato 26/12.",
+       "rende di meno senza D. Peterson (OUT, rientro stimato 30/12): -0.32 a partita in 4 gare senza di lui, +0.04 in 8 con lui (21 contro 21 minuti)."
+      ],
+      "context": {
+       "mate": "D. Peterson",
+       "mate_status": "Out",
+       "mate_return": "2026-12-30",
+       "delta": -0.33,
+       "with": 0.04,
+       "without": -0.32,
+       "with_n": 8,
+       "without_n": 4
+      }
+     },
+     "drop": "J. Jackson Jr.",
+     "gain": 0.32,
+     "delta": {
+      "pts": -0.83,
+      "reb": 0.92,
+      "ast": 1.68,
+      "stl": 0.42,
+      "blk": -0.59,
+      "tpm": -0.25,
+      "fg": 0.25,
+      "ft": -0.18
+     },
+     "alternatives": [
+      {
+       "short": "A. Sarr",
+       "gain": 0.2
+      },
+      {
+       "short": "O. Okongwu",
+       "gain": 0.07
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "T. Eason",
+      "team": "HOU",
+      "pos_c": false,
+      "games": [
+       1,
+       4,
+       3
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.01,
+      "value_now": 0.01,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "J. Jaquez Jr.",
+     "gain": 0.31,
+     "delta": {
+      "pts": -0.24,
+      "reb": 0.2,
+      "ast": -0.38,
+      "stl": 0.62,
+      "blk": 1.24,
+      "tpm": 0.05,
+      "fg": 0.39,
+      "ft": 0.14
+     },
+     "alternatives": [
+      {
+       "short": "M. Buzelis",
+       "gain": 0.31
+      },
+      {
+       "short": "J. Jackson Jr.",
+       "gain": 0.25
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "pos_c": false,
+      "games": [
+       1,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.06,
+      "value_now": 0.06,
+      "availability": 1.0,
+      "notes": [
+       "OUT (Ankle Sprain), rientro stimato 26/12."
+      ],
+      "context": null
+     },
+     "drop": "J. Jaquez Jr.",
+     "gain": 0.3,
+     "delta": {
+      "pts": -0.11,
+      "reb": -0.42,
+      "ast": 0.77,
+      "stl": 0.75,
+      "blk": -0.11,
+      "tpm": 1.19,
+      "fg": -0.03,
+      "ft": 0.37
+     },
+     "alternatives": [
+      {
+       "short": "M. Buzelis",
+       "gain": 0.3
+      },
+      {
+       "short": "J. Jackson Jr.",
+       "gain": 0.24
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "pos_c": true,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.12,
+      "value_now": -0.28,
+      "availability": 1.0,
+      "notes": [
+       "rende di meno senza F. Wagner (OUT, rientro stimato 29/12): -0.38 a partita in 5 gare senza di lui, -0.08 in 23 con lui (29 contro 32 minuti)."
+      ],
+      "context": {
+       "mate": "F. Wagner",
+       "mate_status": "Out",
+       "mate_return": "2026-12-29",
+       "delta": -0.29,
+       "with": -0.08,
+       "without": -0.38,
+       "with_n": 23,
+       "without_n": 5
+      }
+     },
+     "drop": "J. Jackson Jr.",
+     "gain": 0.29,
+     "delta": {
+      "pts": -0.29,
+      "reb": 1.18,
+      "ast": -0.09,
+      "stl": 0.13,
+      "blk": -0.09,
+      "tpm": -0.07,
+      "fg": 0.34,
+      "ft": -0.13
+     },
+     "alternatives": [
+      {
+       "short": "A. Sarr",
+       "gain": 0.17
+      },
+      {
+       "short": "O. Okongwu",
+       "gain": 0.04
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "N. Queta",
+      "team": "BOS",
+      "pos_c": true,
+      "games": [
+       0,
+       4,
+       3
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.03,
+      "value_now": 0.03,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "J. Jackson Jr.",
+     "gain": 0.25,
+     "delta": {
+      "pts": -0.22,
+      "reb": 1.2,
+      "ast": 0.46,
+      "stl": -0.17,
+      "blk": 0.51,
+      "tpm": -0.14,
+      "fg": 0.59,
+      "ft": -0.05
+     },
+     "alternatives": [
+      {
+       "short": "A. Sarr",
+       "gain": 0.13
+      },
+      {
+       "short": "O. Okongwu",
+       "gain": 0.0
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "J. Suggs",
+      "team": "ORL",
+      "pos_c": false,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.13,
+      "value_now": 0.17,
+      "availability": 1.0,
+      "notes": [
+       "rende di più senza F. Wagner (OUT, rientro stimato 29/12): +0.33 a partita in 6 gare senza di lui, -0.20 in 15 con lui (31 contro 28 minuti)."
+      ],
+      "context": {
+       "mate": "F. Wagner",
+       "mate_status": "Out",
+       "mate_return": "2026-12-29",
+       "delta": 0.51,
+       "with": -0.2,
+       "without": 0.33,
+       "with_n": 15,
+       "without_n": 6
+      }
+     },
+     "drop": "J. Jaquez Jr.",
+     "gain": 0.25,
+     "delta": {
+      "pts": -0.35,
+      "reb": 0.14,
+      "ast": 0.63,
+      "stl": 0.63,
+      "blk": 0.25,
+      "tpm": 0.06,
+      "fg": -0.53,
+      "ft": 0.1
+     },
+     "alternatives": [
+      {
+       "short": "M. Buzelis",
+       "gain": 0.25
+      },
+      {
+       "short": "J. Jackson Jr.",
+       "gain": 0.18
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "J. Holiday",
+      "team": "POR",
+      "pos_c": false,
+      "games": [
+       2,
+       2,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.08,
+      "value_now": -0.08,
+      "availability": 1.0,
+      "notes": [
+       "minuti in crescita: 33 negli ultimi 14 giorni, 29 in stagione."
+      ],
+      "context": null
+     },
+     "drop": "J. Jaquez Jr.",
+     "gain": 0.21,
+     "delta": {
+      "pts": -0.16,
+      "reb": -0.15,
+      "ast": 0.81,
+      "stl": 1.18,
+      "blk": 0.17,
+      "tpm": 0.3,
+      "fg": -0.7,
+      "ft": -0.09
+     },
+     "alternatives": [
+      {
+       "short": "M. Buzelis",
+       "gain": 0.2
+      },
+      {
+       "short": "J. Jackson Jr.",
+       "gain": 0.14
+      }
+     ]
+    }
+   ],
+   "watch": [
+    {
+     "short": "R. Rollins",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.26,
+     "value_now": 0.03,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): +0.30 a partita in 8 gare senza di lui, -0.30 in 22 con lui (32 contro 24 minuti)."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.58,
+      "with": -0.3,
+      "without": 0.3,
+      "with_n": 22,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "O. Dieng",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.68,
+     "value_now": -0.4,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): -0.11 a partita in 8 gare senza di lui, -0.73 in 14 con lui (24 contro 14 minuti)."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.58,
+      "with": -0.73,
+      "without": -0.11,
+      "with_n": 14,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "J. Suggs",
+     "team": "ORL",
+     "pos_c": false,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.13,
+     "value_now": 0.17,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza F. Wagner (OUT, rientro stimato 29/12): +0.33 a partita in 6 gare senza di lui, -0.20 in 15 con lui (31 contro 28 minuti)."
+     ],
+     "context": {
+      "mate": "F. Wagner",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.51,
+      "with": -0.2,
+      "without": 0.33,
+      "with_n": 15,
+      "without_n": 6
+     }
+    },
+    {
+     "short": "L. Dort",
+     "team": "ATL",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.27,
+     "value_now": -0.22,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza A. Wiggins (OUT, rientro stimato 10/01): +0.06 a partita in 3 gare senza di lui, -0.40 in 24 con lui (31 contro 25 minuti).",
+      "minuti in crescita: 31 negli ultimi 14 giorni, 26 in stagione."
+     ],
+     "context": {
+      "mate": "A. Wiggins",
+      "mate_status": "Out",
+      "mate_return": "2027-01-10",
+      "delta": 0.46,
+      "with": -0.4,
+      "without": 0.06,
+      "with_n": 24,
+      "without_n": 3
+     }
+    },
+    {
+     "short": "M. Johnson Jr.",
+     "team": "DAL",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.52,
+     "value_now": -0.3,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza P.J. Washington (OUT, rientro stimato 29/12): -0.15 a partita in 7 gare senza di lui, -0.56 in 21 con lui (25 contro 18 minuti).",
+      "minuti in crescita: 26 negli ultimi 14 giorni, 20 in stagione."
+     ],
+     "context": {
+      "mate": "P.J. Washington",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.4,
+      "with": -0.56,
+      "without": -0.15,
+      "with_n": 21,
+      "without_n": 7
+     }
+    },
+    {
+     "short": "J. Bouyea",
+     "team": "PHX",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.77,
+     "value_now": -0.55,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza C. Gillespie (OUT, rientro stimato 26/12): -0.37 a partita in 5 gare senza di lui, -0.79 in 12 con lui (21 contro 5 minuti).",
+      "minuti in crescita: 16 negli ultimi 14 giorni, 10 in stagione."
+     ],
+     "context": {
+      "mate": "C. Gillespie",
+      "mate_status": "Out",
+      "mate_return": "2026-12-26",
+      "delta": 0.4,
+      "with": -0.79,
+      "without": -0.37,
+      "with_n": 12,
+      "without_n": 5
+     }
+    },
+    {
+     "short": "G. Trent Jr.",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.72,
+     "value_now": -0.4,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): -0.34 a partita in 5 gare senza di lui, -0.78 in 9 con lui (21 contro 11 minuti).",
+      "minuti in crescita: 21 negli ultimi 14 giorni, 14 in stagione."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.4,
+      "with": -0.78,
+      "without": -0.34,
+      "with_n": 9,
+      "without_n": 5
+     }
+    },
+    {
+     "short": "N. Vucevic",
+     "team": "ORL",
+     "pos_c": true,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.6,
+     "value_now": -0.42,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza F. Wagner (OUT, rientro stimato 29/12): -0.24 a partita in 6 gare senza di lui, -0.64 in 20 con lui (23 contro 12 minuti).",
+      "minuti in crescita: 22 negli ultimi 14 giorni, 15 in stagione."
+     ],
+     "context": {
+      "mate": "F. Wagner",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.39,
+      "with": -0.64,
+      "without": -0.24,
+      "with_n": 20,
+      "without_n": 6
+     }
+    }
+   ]
+  },
+  "TC": {
+   "centers": 2,
+   "max_centers": 4,
+   "profile": {
+    "rank": {
+     "pts": 3,
+     "reb": 6,
+     "ast": 2,
+     "stl": 7,
+     "blk": 8,
+     "tpm": 3,
+     "fg": 7,
+     "ft": 5
+    },
+    "n": 8,
+    "weight": {
+     "pts": 1.23,
+     "reb": 1.99,
+     "ast": 0.91,
+     "stl": 0.32,
+     "blk": 0.14,
+     "tpm": 0.97,
+     "fg": 0.4,
+     "ft": 2.03
+    },
+    "p_cat": {
+     "pts": 0.72,
+     "reb": 0.35,
+     "ast": 0.75,
+     "stl": 0.27,
+     "blk": 0.09,
+     "tpm": 0.74,
+     "fg": 0.31,
+     "ft": 0.41
+    },
+    "p_win": 0.4,
+    "status": {
+     "pts": "bilico",
+     "reb": "bilico",
+     "ast": "bilico",
+     "stl": "punt",
+     "blk": "punt",
+     "tpm": "bilico",
+     "fg": "punt",
+     "ft": "bilico"
+    }
+   },
+   "games_labels": [
+    "SETT.",
+    "+1",
+    "+2"
+   ],
+   "games_days": 16,
+   "roster": [
+    {
+     "short": "N. Jokic",
+     "team": "DEN",
+     "pos_c": true,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": -0.43
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.45,
+     "value_now": 0.49,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza R. Hachimura (OUT, rientro stimato 27/12): +0.66 a partita in 26 gare senza di lui, +0.27 in 3 con lui (36 contro 32 minuti)."
+     ],
+     "context": {
+      "mate": "R. Hachimura",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.21,
+      "with": 0.27,
+      "without": 0.66,
+      "with_n": 3,
+      "without_n": 26
+     }
+    },
+    {
+     "short": "A. Reaves",
+     "team": "LAL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": -0.29
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.21,
+     "value_now": 0.21,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "C. Coward",
+     "team": "MEM",
+     "pos_c": false,
+     "games": [
+      2,
+      2,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": -0.19
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.14,
+     "value_now": 0.3,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza T. Jerome (OUT, rientro stimato 03/01): +0.36 a partita in 13 gare senza di lui, +0.03 in 18 con lui (30 contro 29 minuti)."
+     ],
+     "context": {
+      "mate": "T. Jerome",
+      "mate_status": "Out",
+      "mate_return": "2027-01-03",
+      "delta": 0.31,
+      "with": 0.03,
+      "without": 0.36,
+      "with_n": 18,
+      "without_n": 13
+     }
+    },
+    {
+     "short": "J. McDaniels",
+     "team": "MIN",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.02
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.07,
+     "value_now": 0.07,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "S. Castle",
+     "team": "SA",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.18
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.05,
+     "value_now": 0.05,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "J. Randle",
+     "team": "BKN",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": -0.15
+     },
+     "waivers": null,
+     "ir": false,
+     "value": 0.0,
+     "value_now": 0.0,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "I. Quickley",
+     "team": "TOR",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": -0.05
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.02,
+     "value_now": 0.03,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Poeltl (OUT, rientro stimato 26/12): +0.23 a partita in 5 gare senza di lui, -0.02 in 22 con lui (31 contro 32 minuti)."
+     ],
+     "context": {
+      "mate": "J. Poeltl",
+      "mate_status": "Out",
+      "mate_return": "2026-12-26",
+      "delta": 0.24,
+      "with": -0.02,
+      "without": 0.23,
+      "with_n": 22,
+      "without_n": 5
+     }
+    },
+    {
+     "short": "J. Brunson",
+     "team": "NY",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      3
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.12
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.02,
+     "value_now": -0.02,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    },
+    {
+     "short": "C. Boozer",
+     "team": "MEM",
+     "pos_c": false,
+     "games": [
+      2,
+      2,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": -0.13
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.03,
+     "value_now": -0.18,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza T. Jerome (OUT, rientro stimato 03/01): +0.23 a partita in 7 gare senza di lui, +0.06 in 11 con lui (26 contro 32 minuti)."
+     ],
+     "context": {
+      "mate": "T. Jerome",
+      "mate_status": "Out",
+      "mate_return": "2027-01-03",
+      "delta": 0.16,
+      "with": 0.06,
+      "without": 0.23,
+      "with_n": 11,
+      "without_n": 7
+     }
+    },
+    {
+     "short": "N. Reid",
+     "team": "CHA",
+     "pos_c": true,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": -0.11
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.07,
+     "value_now": 0.03,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza M. Diabate (OUT, rientro stimato 27/12): +0.15 a partita in 4 gare senza di lui, -0.08 in 25 con lui (33 contro 33 minuti)."
+     ],
+     "context": {
+      "mate": "M. Diabate",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.22,
+      "with": -0.08,
+      "without": 0.15,
+      "with_n": 25,
+      "without_n": 4
+     }
+    },
+    {
+     "short": "J. McCain",
+     "team": "OKC",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.13
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.08,
+     "value_now": -0.08,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza A. Mitchell (OUT, rientro stimato 01/10): -0.01 a partita in 6 gare senza di lui, -0.28 in 25 con lui (32 contro 28 minuti)."
+     ],
+     "context": {
+      "mate": "A. Mitchell",
+      "mate_status": "Out",
+      "mate_return": "2027-10-01",
+      "delta": 0.27,
+      "with": -0.28,
+      "without": -0.01,
+      "with_n": 25,
+      "without_n": 6
+     }
+    },
+    {
+     "short": "M. Diabate",
+     "team": "CHA",
+     "pos_c": false,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.09
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.17,
+     "value_now": -0.16,
+     "availability": 0.95,
+     "notes": [
+      "OUT (Concussion), rientro stimato 27/12."
+     ],
+     "context": null
+    },
+    {
+     "short": "K. Thompson",
+     "team": "MIA",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "gain": 0.36
+     },
+     "waivers": null,
+     "ir": false,
+     "value": -0.2,
+     "value_now": -0.2,
+     "availability": 1.0,
+     "notes": [],
+     "context": null
+    }
+   ],
+   "moves": [
+    {
+     "fa": {
+      "short": "C. Gillespie",
+      "team": "PHX",
+      "pos_c": false,
+      "games": [
+       1,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.06,
+      "value_now": 0.06,
+      "availability": 1.0,
+      "notes": [
+       "OUT (Ankle Sprain), rientro stimato 26/12."
+      ],
+      "context": null
+     },
+     "drop": "K. Thompson",
+     "gain": 0.36,
+     "delta": {
+      "pts": 0.06,
+      "reb": 0.35,
+      "ast": 1.18,
+      "stl": 0.58,
+      "blk": -0.92,
+      "tpm": 0.26,
+      "fg": 0.42,
+      "ft": 0.06
+     },
+     "alternatives": [
+      {
+       "short": "S. Castle",
+       "gain": 0.18
+      },
+      {
+       "short": "J. McCain",
+       "gain": 0.13
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "M. Brown Jr.",
+      "team": "BKN",
+      "pos_c": false,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.08,
+      "value_now": -0.08,
+      "availability": 1.0,
+      "notes": [
+       "minuti in crescita: 32 negli ultimi 14 giorni, 27 in stagione."
+      ],
+      "context": null
+     },
+     "drop": "K. Thompson",
+     "gain": 0.33,
+     "delta": {
+      "pts": 0.5,
+      "reb": 0.22,
+      "ast": 0.83,
+      "stl": 0.18,
+      "blk": -0.92,
+      "tpm": 0.04,
+      "fg": -0.15,
+      "ft": 0.24
+     },
+     "alternatives": [
+      {
+       "short": "S. Castle",
+       "gain": 0.15
+      },
+      {
+       "short": "J. McCain",
+       "gain": 0.1
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "D. Jenkins",
+      "team": "DET",
+      "pos_c": false,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.03,
+      "value_now": -0.03,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "K. Thompson",
+     "gain": 0.32,
+     "delta": {
+      "pts": 0.47,
+      "reb": 0.25,
+      "ast": 0.93,
+      "stl": -0.18,
+      "blk": -0.71,
+      "tpm": 0.03,
+      "fg": 0.45,
+      "ft": 0.06
+     },
+     "alternatives": [
+      {
+       "short": "S. Castle",
+       "gain": 0.13
+      },
+      {
+       "short": "J. McCain",
+       "gain": 0.09
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "W. Carter Jr.",
+      "team": "ORL",
+      "pos_c": true,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.12,
+      "value_now": -0.28,
+      "availability": 1.0,
+      "notes": [
+       "rende di meno senza F. Wagner (OUT, rientro stimato 29/12): -0.38 a partita in 5 gare senza di lui, -0.08 in 23 con lui (29 contro 32 minuti)."
+      ],
+      "context": {
+       "mate": "F. Wagner",
+       "mate_status": "Out",
+       "mate_return": "2026-12-29",
+       "delta": -0.29,
+       "with": -0.08,
+       "without": -0.38,
+       "with_n": 23,
+       "without_n": 5
+      }
+     },
+     "drop": "K. Thompson",
+     "gain": 0.32,
+     "delta": {
+      "pts": -0.1,
+      "reb": 1.84,
+      "ast": -0.09,
+      "stl": 0.03,
+      "blk": -0.09,
+      "tpm": -1.37,
+      "fg": 0.78,
+      "ft": -0.37
+     },
+     "alternatives": [
+      {
+       "short": "S. Castle",
+       "gain": 0.13
+      },
+      {
+       "short": "J. McCain",
+       "gain": 0.09
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "J. Nurkic",
+      "team": "UTAH",
+      "pos_c": true,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.06,
+      "value_now": -0.12,
+      "availability": 0.9,
+      "notes": [
+       "DAY-TO-DAY (Foot), rientro stimato 26/12.",
+       "rende di meno senza D. Peterson (OUT, rientro stimato 30/12): -0.32 a partita in 4 gare senza di lui, +0.04 in 8 con lui (21 contro 21 minuti)."
+      ],
+      "context": {
+       "mate": "D. Peterson",
+       "mate_status": "Out",
+       "mate_return": "2026-12-30",
+       "delta": -0.33,
+       "with": 0.04,
+       "without": -0.32,
+       "with_n": 8,
+       "without_n": 4
+      }
+     },
+     "drop": "K. Thompson",
+     "gain": 0.28,
+     "delta": {
+      "pts": -0.64,
+      "reb": 1.59,
+      "ast": 1.67,
+      "stl": 0.31,
+      "blk": -0.58,
+      "tpm": -1.55,
+      "fg": 0.69,
+      "ft": -0.42
+     },
+     "alternatives": [
+      {
+       "short": "S. Castle",
+       "gain": 0.09
+      },
+      {
+       "short": "J. McCain",
+       "gain": 0.05
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "J. Suggs",
+      "team": "ORL",
+      "pos_c": false,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.13,
+      "value_now": 0.17,
+      "availability": 1.0,
+      "notes": [
+       "rende di più senza F. Wagner (OUT, rientro stimato 29/12): +0.33 a partita in 6 gare senza di lui, -0.20 in 15 con lui (31 contro 28 minuti)."
+      ],
+      "context": {
+       "mate": "F. Wagner",
+       "mate_status": "Out",
+       "mate_return": "2026-12-29",
+       "delta": 0.51,
+       "with": -0.2,
+       "without": 0.33,
+       "with_n": 15,
+       "without_n": 6
+      }
+     },
+     "drop": "K. Thompson",
+     "gain": 0.27,
+     "delta": {
+      "pts": -0.18,
+      "reb": 0.91,
+      "ast": 1.05,
+      "stl": 0.46,
+      "blk": -0.55,
+      "tpm": -0.87,
+      "fg": -0.08,
+      "ft": -0.2
+     },
+     "alternatives": [
+      {
+       "short": "S. Castle",
+       "gain": 0.09
+      },
+      {
+       "short": "J. McCain",
+       "gain": 0.04
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "G. Allen",
+      "team": "CHA",
+      "pos_c": false,
+      "games": [
+       2,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.12,
+      "value_now": -0.15,
+      "availability": 0.9,
+      "notes": [
+       "DAY-TO-DAY (Knee Inflammation), rientro stimato 26/12.",
+       "rende di meno senza M. Diabate (OUT, rientro stimato 27/12): -0.30 a partita in 4 gare senza di lui, -0.07 in 21 con lui (22 contro 29 minuti)."
+      ],
+      "context": {
+       "mate": "M. Diabate",
+       "mate_status": "Out",
+       "mate_return": "2026-12-27",
+       "delta": -0.23,
+       "with": -0.07,
+       "without": -0.3,
+       "with_n": 21,
+       "without_n": 4
+      }
+     },
+     "drop": "K. Thompson",
+     "gain": 0.27,
+     "delta": {
+      "pts": 0.1,
+      "reb": 0.32,
+      "ast": 0.41,
+      "stl": 0.21,
+      "blk": -0.7,
+      "tpm": -0.23,
+      "fg": 0.31,
+      "ft": 0.19
+     },
+     "alternatives": [
+      {
+       "short": "S. Castle",
+       "gain": 0.09
+      },
+      {
+       "short": "J. McCain",
+       "gain": 0.05
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "D. Sharpe",
+      "team": "BKN",
+      "pos_c": true,
+      "games": [
+       2,
+       3,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.05,
+      "value_now": -0.05,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "K. Thompson",
+     "gain": 0.26,
+     "delta": {
+      "pts": -0.46,
+      "reb": 1.81,
+      "ast": 0.59,
+      "stl": 0.23,
+      "blk": 0.41,
+      "tpm": -1.71,
+      "fg": 0.61,
+      "ft": -0.31
+     },
+     "alternatives": [
+      {
+       "short": "S. Castle",
+       "gain": 0.07
+      },
+      {
+       "short": "J. McCain",
+       "gain": 0.03
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "N. Queta",
+      "team": "BOS",
+      "pos_c": true,
+      "games": [
+       0,
+       4,
+       3
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": 0.03,
+      "value_now": 0.03,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "K. Thompson",
+     "gain": 0.24,
+     "delta": {
+      "pts": -0.03,
+      "reb": 1.87,
+      "ast": 0.45,
+      "stl": -0.27,
+      "blk": 0.52,
+      "tpm": -1.44,
+      "fg": 1.03,
+      "ft": -0.29
+     },
+     "alternatives": [
+      {
+       "short": "S. Castle",
+       "gain": 0.06
+      },
+      {
+       "short": "J. McCain",
+       "gain": 0.02
+      }
+     ]
+    },
+    {
+     "fa": {
+      "short": "J. Fears",
+      "team": "NO",
+      "pos_c": false,
+      "games": [
+       1,
+       4,
+       4
+      ],
+      "best_fa": null,
+      "waivers": true,
+      "ir": null,
+      "value": -0.11,
+      "value_now": -0.11,
+      "availability": 1.0,
+      "notes": [],
+      "context": null
+     },
+     "drop": "K. Thompson",
+     "gain": 0.24,
+     "delta": {
+      "pts": 0.18,
+      "reb": 0.6,
+      "ast": 1.08,
+      "stl": 0.34,
+      "blk": -0.47,
+      "tpm": -1.18,
+      "fg": 0.02,
+      "ft": 0.12
+     },
+     "alternatives": [
+      {
+       "short": "S. Castle",
+       "gain": 0.06
+      },
+      {
+       "short": "J. McCain",
+       "gain": 0.01
+      }
+     ]
+    }
+   ],
+   "watch": [
+    {
+     "short": "R. Rollins",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.26,
+     "value_now": 0.03,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): +0.30 a partita in 8 gare senza di lui, -0.30 in 22 con lui (32 contro 24 minuti)."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.58,
+      "with": -0.3,
+      "without": 0.3,
+      "with_n": 22,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "O. Dieng",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.68,
+     "value_now": -0.4,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): -0.11 a partita in 8 gare senza di lui, -0.73 in 14 con lui (24 contro 14 minuti)."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.58,
+      "with": -0.73,
+      "without": -0.11,
+      "with_n": 14,
+      "without_n": 8
+     }
+    },
+    {
+     "short": "J. Suggs",
+     "team": "ORL",
+     "pos_c": false,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.13,
+     "value_now": 0.17,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza F. Wagner (OUT, rientro stimato 29/12): +0.33 a partita in 6 gare senza di lui, -0.20 in 15 con lui (31 contro 28 minuti)."
+     ],
+     "context": {
+      "mate": "F. Wagner",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.51,
+      "with": -0.2,
+      "without": 0.33,
+      "with_n": 15,
+      "without_n": 6
+     }
+    },
+    {
+     "short": "L. Dort",
+     "team": "ATL",
+     "pos_c": false,
+     "games": [
+      2,
+      3,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.27,
+     "value_now": -0.22,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza A. Wiggins (OUT, rientro stimato 10/01): +0.06 a partita in 3 gare senza di lui, -0.40 in 24 con lui (31 contro 25 minuti).",
+      "minuti in crescita: 31 negli ultimi 14 giorni, 26 in stagione."
+     ],
+     "context": {
+      "mate": "A. Wiggins",
+      "mate_status": "Out",
+      "mate_return": "2027-01-10",
+      "delta": 0.46,
+      "with": -0.4,
+      "without": 0.06,
+      "with_n": 24,
+      "without_n": 3
+     }
+    },
+    {
+     "short": "M. Johnson Jr.",
+     "team": "DAL",
+     "pos_c": false,
+     "games": [
+      1,
+      3,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.52,
+     "value_now": -0.3,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza P.J. Washington (OUT, rientro stimato 29/12): -0.15 a partita in 7 gare senza di lui, -0.56 in 21 con lui (25 contro 18 minuti).",
+      "minuti in crescita: 26 negli ultimi 14 giorni, 20 in stagione."
+     ],
+     "context": {
+      "mate": "P.J. Washington",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.4,
+      "with": -0.56,
+      "without": -0.15,
+      "with_n": 21,
+      "without_n": 7
+     }
+    },
+    {
+     "short": "J. Bouyea",
+     "team": "PHX",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.77,
+     "value_now": -0.55,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza C. Gillespie (OUT, rientro stimato 26/12): -0.37 a partita in 5 gare senza di lui, -0.79 in 12 con lui (21 contro 5 minuti).",
+      "minuti in crescita: 16 negli ultimi 14 giorni, 10 in stagione."
+     ],
+     "context": {
+      "mate": "C. Gillespie",
+      "mate_status": "Out",
+      "mate_return": "2026-12-26",
+      "delta": 0.4,
+      "with": -0.79,
+      "without": -0.37,
+      "with_n": 12,
+      "without_n": 5
+     }
+    },
+    {
+     "short": "G. Trent Jr.",
+     "team": "MIL",
+     "pos_c": false,
+     "games": [
+      1,
+      4,
+      3
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.72,
+     "value_now": -0.4,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza J. Jaquez Jr. (OUT, rientro stimato 27/12): -0.34 a partita in 5 gare senza di lui, -0.78 in 9 con lui (21 contro 11 minuti).",
+      "minuti in crescita: 21 negli ultimi 14 giorni, 14 in stagione."
+     ],
+     "context": {
+      "mate": "J. Jaquez Jr.",
+      "mate_status": "Out",
+      "mate_return": "2026-12-27",
+      "delta": 0.4,
+      "with": -0.78,
+      "without": -0.34,
+      "with_n": 9,
+      "without_n": 5
+     }
+    },
+    {
+     "short": "N. Vucevic",
+     "team": "ORL",
+     "pos_c": true,
+     "games": [
+      2,
+      4,
+      4
+     ],
+     "best_fa": null,
+     "waivers": true,
+     "ir": null,
+     "value": -0.6,
+     "value_now": -0.42,
+     "availability": 1.0,
+     "notes": [
+      "rende di più senza F. Wagner (OUT, rientro stimato 29/12): -0.24 a partita in 6 gare senza di lui, -0.64 in 20 con lui (23 contro 12 minuti).",
+      "minuti in crescita: 22 negli ultimi 14 giorni, 15 in stagione."
+     ],
+     "context": {
+      "mate": "F. Wagner",
+      "mate_status": "Out",
+      "mate_return": "2026-12-29",
+      "delta": 0.39,
+      "with": -0.64,
+      "without": -0.24,
+      "with_n": 20,
+      "without_n": 6
+     }
+    }
+   ]
+  }
+ }
+}
