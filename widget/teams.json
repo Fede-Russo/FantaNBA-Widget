@@ -1,0 +1,149 @@
+{
+ "site": "https://fede-russo.github.io/FantaNBA-Widget/",
+ "teams": [
+  {
+   "key": "URBA",
+   "id": 3,
+   "name": "1man 1legend",
+   "abbrev": "URBA",
+   "mine": false,
+   "file": "widget/URBA.json",
+   "url": "https://fede-russo.github.io/FantaNBA-Widget/widget/URBA.json",
+   "image": "https://fede-russo.github.io/FantaNBA-Widget/widget/URBA.png",
+   "images": {
+    "top": "https://fede-russo.github.io/FantaNBA-Widget/widget/URBA-top.png",
+    "flop": "https://fede-russo.github.io/FantaNBA-Widget/widget/URBA-flop.png",
+    "squadre": "https://fede-russo.github.io/FantaNBA-Widget/widget/URBA-squadre.png",
+    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/widget/URBA-settimana.png",
+    "mercato": "https://fede-russo.github.io/FantaNBA-Widget/widget/URBA-mercato.png"
+   },
+   "page": "https://fede-russo.github.io/FantaNBA-Widget/?squadra=URBA"
+  },
+  {
+   "key": "AZZ",
+   "id": 4,
+   "name": "Ce l'ho Duren",
+   "abbrev": "AZZ",
+   "mine": true,
+   "file": "widget/AZZ.json",
+   "url": "https://fede-russo.github.io/FantaNBA-Widget/widget/AZZ.json",
+   "image": "https://fede-russo.github.io/FantaNBA-Widget/widget/AZZ.png",
+   "images": {
+    "top": "https://fede-russo.github.io/FantaNBA-Widget/widget/AZZ-top.png",
+    "flop": "https://fede-russo.github.io/FantaNBA-Widget/widget/AZZ-flop.png",
+    "squadre": "https://fede-russo.github.io/FantaNBA-Widget/widget/AZZ-squadre.png",
+    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/widget/AZZ-settimana.png",
+    "mercato": "https://fede-russo.github.io/FantaNBA-Widget/widget/AZZ-mercato.png"
+   },
+   "page": "https://fede-russo.github.io/FantaNBA-Widget/?squadra=AZZ"
+  },
+  {
+   "key": "EET",
+   "id": 10,
+   "name": "Edoardo's Excellent Team",
+   "abbrev": "EET",
+   "mine": false,
+   "file": "widget/EET.json",
+   "url": "https://fede-russo.github.io/FantaNBA-Widget/widget/EET.json",
+   "image": "https://fede-russo.github.io/FantaNBA-Widget/widget/EET.png",
+   "images": {
+    "top": "https://fede-russo.github.io/FantaNBA-Widget/widget/EET-top.png",
+    "flop": "https://fede-russo.github.io/FantaNBA-Widget/widget/EET-flop.png",
+    "squadre": "https://fede-russo.github.io/FantaNBA-Widget/widget/EET-squadre.png",
+    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/widget/EET-settimana.png",
+    "mercato": "https://fede-russo.github.io/FantaNBA-Widget/widget/EET-mercato.png"
+   },
+   "page": "https://fede-russo.github.io/FantaNBA-Widget/?squadra=EET"
+  },
+  {
+   "key": "FCRB",
+   "id": 8,
+   "name": "FC Rutti di Bosco",
+   "abbrev": "FCRB",
+   "mine": false,
+   "file": "widget/FCRB.json",
+   "url": "https://fede-russo.github.io/FantaNBA-Widget/widget/FCRB.json",
+   "image": "https://fede-russo.github.io/FantaNBA-Widget/widget/FCRB.png",
+   "images": {
+    "top": "https://fede-russo.github.io/FantaNBA-Widget/widget/FCRB-top.png",
+    "flop": "https://fede-russo.github.io/FantaNBA-Widget/widget/FCRB-flop.png",
+    "squadre": "https://fede-russo.github.io/FantaNBA-Widget/widget/FCRB-squadre.png",
+    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/widget/FCRB-settimana.png",
+    "mercato": "https://fede-russo.github.io/FantaNBA-Widget/widget/FCRB-mercato.png"
+   },
+   "page": "https://fede-russo.github.io/FantaNBA-Widget/?squadra=FCRB"
+  },
+  {
+   "key": "JAPO",
+   "id": 9,
+   "name": "JaPonsacco gan Squad",
+   "abbrev": "JaPo",
+   "mine": false,
+   "file": "widget/JAPO.json",
+   "url": "https://fede-russo.github.io/FantaNBA-Widget/widget/JAPO.json",
+   "image": "https://fede-russo.github.io/FantaNBA-Widget/widget/JAPO.png",
+   "images": {
+    "top": "https://fede-russo.github.io/FantaNBA-Widget/widget/JAPO-top.png",
+    "flop": "https://fede-russo.github.io/FantaNBA-Widget/widget/JAPO-flop.png",
+    "squadre": "https://fede-russo.github.io/FantaNBA-Widget/widget/JAPO-squadre.png",
+    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/widget/JAPO-settimana.png",
+    "mercato": "https://fede-russo.github.io/FantaNBA-Widget/widget/JAPO-mercato.png"
+   },
+   "page": "https://fede-russo.github.io/FantaNBA-Widget/?squadra=JAPO"
+  },
+  {
+   "key": "LLT",
+   "id": 7,
+   "name": "Luka's Loud Team",
+   "abbrev": "LLT",
+   "mine": false,
+   "file": "widget/LLT.json",
+   "url": "https://fede-russo.github.io/FantaNBA-Widget/widget/LLT.json",
+   "image": "https://fede-russo.github.io/FantaNBA-Widget/widget/LLT.png",
+   "images": {
+    "top": "https://fede-russo.github.io/FantaNBA-Widget/widget/LLT-top.png",
+    "flop": "https://fede-russo.github.io/FantaNBA-Widget/widget/LLT-flop.png",
+    "squadre": "https://fede-russo.github.io/FantaNBA-Widget/widget/LLT-squadre.png",
+    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/widget/LLT-settimana.png",
+    "mercato": "https://fede-russo.github.io/FantaNBA-Widget/widget/LLT-mercato.png"
+   },
+   "page": "https://fede-russo.github.io/FantaNBA-Widget/?squadra=LLT"
+  },
+  {
+   "key": "CANI",
+   "id": 1,
+   "name": "Team Cani",
+   "abbrev": "CANI",
+   "mine": false,
+   "file": "widget/CANI.json",
+   "url": "https://fede-russo.github.io/FantaNBA-Widget/widget/CANI.json",
+   "image": "https://fede-russo.github.io/FantaNBA-Widget/widget/CANI.png",
+   "images": {
+    "top": "https://fede-russo.github.io/FantaNBA-Widget/widget/CANI-top.png",
+    "flop": "https://fede-russo.github.io/FantaNBA-Widget/widget/CANI-flop.png",
+    "squadre": "https://fede-russo.github.io/FantaNBA-Widget/widget/CANI-squadre.png",
+    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/widget/CANI-settimana.png",
+    "mercato": "https://fede-russo.github.io/FantaNBA-Widget/widget/CANI-mercato.png"
+   },
+   "page": "https://fede-russo.github.io/FantaNBA-Widget/?squadra=CANI"
+  },
+  {
+   "key": "TC",
+   "id": 6,
+   "name": "TeamCulo",
+   "abbrev": "TC",
+   "mine": false,
+   "file": "widget/TC.json",
+   "url": "https://fede-russo.github.io/FantaNBA-Widget/widget/TC.json",
+   "image": "https://fede-russo.github.io/FantaNBA-Widget/widget/TC.png",
+   "images": {
+    "top": "https://fede-russo.github.io/FantaNBA-Widget/widget/TC-top.png",
+    "flop": "https://fede-russo.github.io/FantaNBA-Widget/widget/TC-flop.png",
+    "squadre": "https://fede-russo.github.io/FantaNBA-Widget/widget/TC-squadre.png",
+    "settimana": "https://fede-russo.github.io/FantaNBA-Widget/widget/TC-settimana.png",
+    "mercato": "https://fede-russo.github.io/FantaNBA-Widget/widget/TC-mercato.png"
+   },
+   "page": "https://fede-russo.github.io/FantaNBA-Widget/?squadra=TC"
+  }
+ ]
+}
